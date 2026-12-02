@@ -1,0 +1,38 @@
+{
+	"version": 1,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"preset": {
+		"format": 1,
+		"id": "7cf2ae89-bf40-5b41-a45e-533979e97e65",
+		"kind": "module",
+		"name": "Glacial Glide",
+		"author": "Ilario De Angelis",
+		"description": "Four seconds to get anywhere, on an exponential curve.",
+		"category": "Utility",
+		"tags": [
+			"Evolving",
+			"Generative"
+		],
+		"module_type": "NodeSlew",
+		"created": "2026-12-02T00:00:00Z",
+		"modified": "2026-12-02T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"Slew": {
+			"type": "NodeSlew",
+			"params": {
+				"rise_ms": 4000.0,
+				"fall_ms": 4000.0,
+				"shape": 1
+			},
+			"position_x": 96.0,
+			"position_y": 48.0
+		}
+	},
+	"connections": [],
+	"modulation_routes": []
+}

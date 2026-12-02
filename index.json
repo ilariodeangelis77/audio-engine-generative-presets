@@ -1,0 +1,414 @@
+{
+	"format": 1,
+	"id": "audio-engine-generative-presets",
+	"name": "Audio Engine Generative Presets",
+	"author": "Ilario De Angelis",
+	"description": "Patches that play themselves: rhythms, tunes and slow weather made from the Audio Engine's generative nodes. Load one and it starts.",
+	"homepage": "https://github.com/ilariodeangelis77/audio-engine-generative-presets",
+	"license": "CC-BY-4.0",
+	"updated": "2026-12-02T16:49:16Z",
+	"presets": [
+		{
+			"path": "Module Presets/D Dorian, Two Octaves.graph",
+			"id": "455fdc49-aceb-5918-acbe-464c25922957",
+			"version": 1,
+			"sha256": "986bc6ac2f5bc381d92442ee60d97ae1ac58f0d22649dcd14ae44bfe888c3531",
+			"size": 855,
+			"kind": "module",
+			"name": "D Dorian, Two Octaves",
+			"category": "Utility",
+			"tags": [
+				"Generative"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Module Presets/Glacial Glide.graph",
+			"id": "7cf2ae89-bf40-5b41-a45e-533979e97e65",
+			"version": 1,
+			"sha256": "a76166c158950a660d452b108497ec019a5020de4d81f2aca3f7d6372ca0745c",
+			"size": 801,
+			"kind": "module",
+			"name": "Glacial Glide",
+			"category": "Utility",
+			"tags": [
+				"Evolving",
+				"Generative"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Module Presets/Shuffled Sixteenths.graph",
+			"id": "64659bd6-b7cf-54bc-b2f8-5ed7f2737d4b",
+			"version": 1,
+			"sha256": "b3a75cbc9daa24ba01f89d385ff8bd9b266a5e5cff554fc2a2d1e1226660bfa9",
+			"size": 856,
+			"kind": "module",
+			"name": "Shuffled Sixteenths",
+			"category": "Utility",
+			"tags": [
+				"Tempo-synced",
+				"Generative"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Module Presets/Three in Four.graph",
+			"id": "c42d41ed-19cf-5b54-b834-1e95e23d7356",
+			"version": 1,
+			"sha256": "448e336882c1002cae98a4d0b66bc6ac0b57b42cc9f97595c01d4cb36768cfc9",
+			"size": 771,
+			"kind": "module",
+			"name": "Three in Four",
+			"category": "Utility",
+			"tags": [
+				"Generative"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Module Presets/Tresillo.graph",
+			"id": "110b9ebd-66ee-5c16-90a2-fd29ca14d7b3",
+			"version": 1,
+			"sha256": "6830c0b8a87f41450cac9c4b1a80f5fcb1e19eb02b50dfb3674bcbf8514bedb5",
+			"size": 787,
+			"kind": "module",
+			"name": "Tresillo",
+			"category": "Utility",
+			"tags": [
+				"Rhythmic",
+				"Generative"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Clockwork Rhythms/Euclid Kit.graph",
+			"id": "0779036e-ad63-50fa-b7ad-b76462e6d1a9",
+			"version": 2,
+			"sha256": "16a5f7bfc583bdb2ee19da5af38f19ef762f5d8d2cd293bf4bb321687cfffae5",
+			"size": 24221,
+			"kind": "patch",
+			"name": "Euclid Kit",
+			"category": "Drum & Percussion",
+			"tags": [
+				"Rhythmic",
+				"Tempo-synced",
+				"Generative"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Clockwork Rhythms/Logic Groove.graph",
+			"id": "fad292f7-4bb7-55af-a4af-7bbca08a56ac",
+			"version": 2,
+			"sha256": "0125b535fb954c580f1da2c7d979d0661af720adb7020f17cf08e79d3bdd3144",
+			"size": 10096,
+			"kind": "patch",
+			"name": "Logic Groove",
+			"category": "Drum & Percussion",
+			"tags": [
+				"Rhythmic",
+				"Tempo-synced",
+				"Generative"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Clockwork Rhythms/Polymeter Bells.graph",
+			"id": "7c951c55-6c38-5fa1-b72f-5e603202af62",
+			"version": 1,
+			"sha256": "19442af518d94c93e18aee62e1368d2e590f13e6b48cc62714a53c9a50d35c1b",
+			"size": 10467,
+			"kind": "patch",
+			"name": "Polymeter Bells",
+			"category": "Bell & Mallet",
+			"tags": [
+				"Evolving",
+				"Tempo-synced",
+				"Ambient",
+				"Generative"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Melody Machines/Canon in Lydian.graph",
+			"id": "7291b07c-f6f7-5985-9de1-d576bf0550f3",
+			"version": 2,
+			"sha256": "6a094c51a6cb3367fc6a492d9bb1ec2820387b61f5a3989c655881b244d16a9c",
+			"size": 7342,
+			"kind": "patch",
+			"name": "Canon in Lydian",
+			"category": "Arp & Sequence",
+			"tags": [
+				"Evolving",
+				"Tempo-synced",
+				"Generative"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Melody Machines/Ladder Steps.graph",
+			"id": "f3c92e54-1989-55eb-9eb3-142515f8d6b6",
+			"version": 1,
+			"sha256": "4306d01748eb0e2e33e4be981c74412826b28a6b8e4f265618f9727b843f0dfd",
+			"size": 11987,
+			"kind": "patch",
+			"name": "Ladder Steps",
+			"category": "Arp & Sequence",
+			"tags": [
+				"Bright",
+				"Tempo-synced",
+				"Generative"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Melody Machines/Turing Pluck.graph",
+			"id": "829a8a69-a459-598c-8d2f-837932718377",
+			"version": 2,
+			"sha256": "0f63331b2e2717bd4c168326398f1a047c80b4b7b61f8fbbce3167a307029834",
+			"size": 18024,
+			"kind": "patch",
+			"name": "Turing Pluck",
+			"category": "Pluck",
+			"tags": [
+				"Poly",
+				"Evolving",
+				"Tempo-synced",
+				"Generative",
+				"Lodestone"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Melody Machines/Two Hands.graph",
+			"id": "5a4500b7-6aff-535d-afcc-a33f24d059fa",
+			"version": 1,
+			"sha256": "e764692f2c978758c3198de00164bf534ddfdfdb08c6804502da4e024b0a539b",
+			"size": 14546,
+			"kind": "patch",
+			"name": "Two Hands",
+			"category": "Arp & Sequence",
+			"tags": [
+				"Dark",
+				"Tempo-synced",
+				"Generative"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Slow Systems/Glass Rain.graph",
+			"id": "daa063a7-a136-50f9-a4af-721d2947a9ae",
+			"version": 2,
+			"sha256": "ee54c4f755d7efc93458831c29b210484054c9b4d859f4fcbb0f49f5df3b5cb6",
+			"size": 10375,
+			"kind": "patch",
+			"name": "Glass Rain",
+			"category": "Bell & Mallet",
+			"tags": [
+				"Bright",
+				"Poly",
+				"Ambient",
+				"Generative"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Slow Systems/Tide Organ.graph",
+			"id": "2e9700fb-554c-52d2-a8c6-bb2b72c946f2",
+			"version": 2,
+			"sha256": "9bfed881e71c09c96ef8fa44e24f6d17a4e8c6e570fc8f89d48b241bc6c70eaa",
+			"size": 11108,
+			"kind": "patch",
+			"name": "Tide Organ",
+			"category": "Drone & Atmosphere",
+			"tags": [
+				"Warm",
+				"Evolving",
+				"Ambient",
+				"Generative"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Slow Systems/Weather Vane.graph",
+			"id": "a182e5c3-c756-5165-993c-d6c3fa2ec71d",
+			"version": 1,
+			"sha256": "1e2051ca3408ed453e670455143f23b5ad20418abcec281e9d6045738f2d8a66",
+			"size": 20555,
+			"kind": "patch",
+			"name": "Weather Vane",
+			"category": "FX & Texture",
+			"tags": [
+				"Noise",
+				"Evolving",
+				"Ambient",
+				"Generative",
+				"Lodestone"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Snippets/Coin-Thinned Clock.graph",
+			"id": "dedd6ce5-9015-5a1e-964b-580195878c2c",
+			"version": 1,
+			"sha256": "74b4da3bfb514699b3a7fbbe79c50b253de7e5168a49bcd7d4f39b2bc5a8696a",
+			"size": 1528,
+			"kind": "snippet",
+			"name": "Coin-Thinned Clock",
+			"category": "Arp & Sequence",
+			"tags": [
+				"Rhythmic",
+				"Tempo-synced",
+				"Generative"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Snippets/Key and Quantizer.graph",
+			"id": "30ed6ef9-cb64-5d1b-a8cf-90b924c629b7",
+			"version": 1,
+			"sha256": "e612b52b843d884b62f5fa05c5afff0173a2847f1458335bb2f41a0d837b92d7",
+			"size": 1455,
+			"kind": "snippet",
+			"name": "Key and Quantizer",
+			"category": "Utility",
+			"tags": [
+				"Generative"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Snippets/Wandering Control.graph",
+			"id": "04ae3e4e-fea4-5b2e-bf3e-e9e921503c99",
+			"version": 1,
+			"sha256": "5d5d6c02c0b2ba6c77c8c6ef7d16349991be1599fbd140bbd278f24002586a33",
+			"size": 1493,
+			"kind": "snippet",
+			"name": "Wandering Control",
+			"category": "Utility",
+			"tags": [
+				"Evolving",
+				"Generative"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		}
+	],
+	"files": [],
+	"art": {
+		"tile": {
+			"path": "art/tile.png",
+			"sha256": "c97eb520ca569b19c5ac14acf5b537cfd1ebc96579fe9e2f073cb0b7fb39bae6",
+			"size": 52437
+		},
+		"banner": {
+			"path": "art/banner.png",
+			"sha256": "c7f4afaf71544b20c34a2f4aaef61070c7cf2547812cae2d575839d09bf618bb",
+			"size": 111028,
+			"focus": [
+				0.75,
+				0.5
+			]
+		},
+		"accent": "#b5cf5a",
+		"credit": "Original art by Ilario De Angelis, drawn by make_demo_preset_repo.py from shapes and noise"
+	},
+	"packs": [
+		{
+			"id": "clockwork-rhythms",
+			"name": "Clockwork Rhythms",
+			"description": "Rhythms from Clock, Euclid, Counter, Logic and Chance nodes: they play as soon as they load.",
+			"folders": [
+				"Patches/Clockwork Rhythms"
+			],
+			"art": {
+				"tile": {
+					"path": "packs/clockwork-rhythms/tile.png",
+					"sha256": "4d08c7d1ea3b60c18ecf40a4a8657f9b3522acdc18a7a5274f8dad9254577489",
+					"size": 41279
+				},
+				"banner": {
+					"path": "packs/clockwork-rhythms/banner.png",
+					"sha256": "b8108b80b9e365d9ead1bb85c6f1060ce94ca38e7cba8b4981472f47ffd099c2",
+					"size": 102566,
+					"focus": [
+						0.71875,
+						0.5
+					]
+				},
+				"accent": "#ed6335",
+				"credit": "Original art by Ilario De Angelis, drawn by make_demo_preset_repo.py from shapes and noise"
+			}
+		},
+		{
+			"id": "melody-machines",
+			"name": "Melody Machines",
+			"description": "Tunes that write themselves: Steps, Shift Register, Sample & Hold, Key and Quantize.",
+			"folders": [
+				"Patches/Melody Machines"
+			],
+			"art": {
+				"tile": {
+					"path": "packs/melody-machines/tile.png",
+					"sha256": "a6ad2b7287b8a403ed3d7f65216224beca7dcf430553ff86f544417ed75459d5",
+					"size": 33137
+				},
+				"banner": {
+					"path": "packs/melody-machines/banner.png",
+					"sha256": "0a935b5268f4ff73035379000921cf5bc023fafa109c675941802595150d3bd1",
+					"size": 74153,
+					"focus": [
+						0.71875,
+						0.5
+					]
+				},
+				"accent": "#4fc4d1",
+				"credit": "Original art by Ilario De Angelis, drawn by make_demo_preset_repo.py from shapes and noise"
+			}
+		},
+		{
+			"id": "slow-systems",
+			"name": "Slow Systems",
+			"description": "Drones and weather that change slowly: Slew, Compare, Latch and Switch.",
+			"folders": [
+				"Patches/Slow Systems"
+			],
+			"art": {
+				"tile": {
+					"path": "packs/slow-systems/tile.png",
+					"sha256": "f0a608a3374bf84237f2d1ab8cf8c5bae2e6690277f6185badb0539e01542d43",
+					"size": 34243
+				},
+				"banner": {
+					"path": "packs/slow-systems/banner.png",
+					"sha256": "517d06f5a4295747f1941158e4f1d968f75f9a8feb2087b99eb7cbfa14c4de6f",
+					"size": 88293,
+					"focus": [
+						0.71875,
+						0.5
+					]
+				},
+				"accent": "#6fc082",
+				"credit": "Original art by Ilario De Angelis, drawn by make_demo_preset_repo.py from shapes and noise"
+			}
+		}
+	]
+}

@@ -1,0 +1,589 @@
+{
+	"version": 1,
+	"max_voices": 1,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"preset": {
+		"format": 1,
+		"id": "2e9700fb-554c-52d2-a8c6-bb2b72c946f2",
+		"kind": "patch",
+		"name": "Tide Organ",
+		"author": "Ilario De Angelis",
+		"description": "A D Dorian drone from a Key node: root, octave and fifth, with a top voice a Switch glides between the sixth and the seventh every two bars (a Latch flipped by a Counter of bars). A slewed random value breathes in the filter and the level.",
+		"category": "Drone & Atmosphere",
+		"tags": [
+			"Warm",
+			"Evolving",
+			"Ambient",
+			"Generative"
+		],
+		"created": "2026-12-02T00:00:00Z",
+		"modified": "2026-12-02T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"Key_Drone": {
+			"type": "NodeKey",
+			"params": {
+				"root": 2,
+				"scale": 4,
+				"octave": 2
+			},
+			"position_x": 96.0,
+			"position_y": 816.0
+		},
+		"NoteToHz_Root": {
+			"type": "NodeNoteToHz",
+			"params": {},
+			"position_x": 528.0,
+			"position_y": 432.0
+		},
+		"Oscillator_Root": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 2,
+				"transpose": 0.0,
+				"detune": -5.0,
+				"frequency": 0.0,
+				"retrig": false
+			},
+			"position_x": 960.0,
+			"position_y": 48.0
+		},
+		"Oscillator_Octave": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 2,
+				"transpose": 12.0,
+				"detune": 5.0,
+				"frequency": 0.0,
+				"retrig": false
+			},
+			"position_x": 960.0,
+			"position_y": 432.0
+		},
+		"Math_Fifth": {
+			"type": "NodeMath",
+			"params": {
+				"operator": 0,
+				"scale": 1.0,
+				"value": 7.0
+			},
+			"position_x": 528.0,
+			"position_y": 1200.0
+		},
+		"Quantize_Fifth": {
+			"type": "NodeQuantize",
+			"params": {
+				"input_mode": 1,
+				"range": 1,
+				"low_note": 0,
+				"transpose": 0,
+				"root": 0,
+				"scale": 3
+			},
+			"position_x": 960.0,
+			"position_y": 1200.0
+		},
+		"NoteToHz_Fifth": {
+			"type": "NodeNoteToHz",
+			"params": {},
+			"position_x": 1392.0,
+			"position_y": 1200.0
+		},
+		"Oscillator_Fifth": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 2,
+				"transpose": 0.0,
+				"detune": 3.0,
+				"frequency": 0.0,
+				"retrig": false
+			},
+			"position_x": 1824.0,
+			"position_y": 1200.0
+		},
+		"Clock_Bars": {
+			"type": "NodeClock",
+			"params": {
+				"rate": 6,
+				"tempo_source": 0,
+				"bpm": 60.0,
+				"swing": 0.0,
+				"gate": 0.5,
+				"run": 0
+			},
+			"position_x": 96.0,
+			"position_y": 1968.0
+		},
+		"Counter_TwoBars": {
+			"type": "NodeCounter",
+			"params": {
+				"length": 2,
+				"direction": 0
+			},
+			"position_x": 528.0,
+			"position_y": 1968.0
+		},
+		"Latch_Turn": {
+			"type": "NodeLatch",
+			"params": {
+				"mode": 0
+			},
+			"position_x": 960.0,
+			"position_y": 1968.0
+		},
+		"Math_Sixth": {
+			"type": "NodeMath",
+			"params": {
+				"operator": 0,
+				"scale": 1.0,
+				"value": 21.0
+			},
+			"position_x": 528.0,
+			"position_y": 1584.0
+		},
+		"Math_Seventh": {
+			"type": "NodeMath",
+			"params": {
+				"operator": 0,
+				"scale": 1.0,
+				"value": 22.0
+			},
+			"position_x": 960.0,
+			"position_y": 1584.0
+		},
+		"Switch_Top": {
+			"type": "NodeSwitch",
+			"params": {
+				"fade_ms": 90.0
+			},
+			"position_x": 1392.0,
+			"position_y": 1584.0
+		},
+		"Quantize_Top": {
+			"type": "NodeQuantize",
+			"params": {
+				"input_mode": 1,
+				"range": 1,
+				"low_note": 0,
+				"transpose": 0,
+				"root": 0,
+				"scale": 3
+			},
+			"position_x": 1824.0,
+			"position_y": 1584.0
+		},
+		"NoteToHz_Top": {
+			"type": "NodeNoteToHz",
+			"params": {},
+			"position_x": 2256.0,
+			"position_y": 1584.0
+		},
+		"Oscillator_Top": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 3,
+				"transpose": 0.0,
+				"detune": 0.0,
+				"frequency": 0.0,
+				"retrig": false
+			},
+			"position_x": 2688.0,
+			"position_y": 1584.0
+		},
+		"Gain_Top": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.1
+			},
+			"position_x": 3120.0,
+			"position_y": 1584.0
+		},
+		"Gain_Root": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.16
+			},
+			"position_x": 1392.0,
+			"position_y": 48.0
+		},
+		"Gain_Octave": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.1
+			},
+			"position_x": 1392.0,
+			"position_y": 432.0
+		},
+		"Gain_Fifth": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.12
+			},
+			"position_x": 2256.0,
+			"position_y": 1200.0
+		},
+		"Filter_Tone": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 0,
+				"cutoff": 700.0,
+				"resonance": 1.0,
+				"slope": 1,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 3552.0,
+			"position_y": 816.0
+		},
+		"Gain_Breath": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 1.0
+			},
+			"position_x": 3984.0,
+			"position_y": 816.0
+		},
+		"Clock_Breath": {
+			"type": "NodeClock",
+			"params": {
+				"rate": 6,
+				"tempo_source": 0,
+				"bpm": 60.0,
+				"swing": 0.0,
+				"gate": 0.5,
+				"run": 0
+			},
+			"position_x": 2688.0,
+			"position_y": 2352.0
+		},
+		"SampleHold_Breath": {
+			"type": "NodeSampleHold",
+			"params": {
+				"mode": 0,
+				"polarity": 0,
+				"seed": 31
+			},
+			"position_x": 3120.0,
+			"position_y": 2352.0
+		},
+		"Slew_Breath": {
+			"type": "NodeSlew",
+			"params": {
+				"rise_ms": 3000.0,
+				"fall_ms": 3000.0,
+				"shape": 1
+			},
+			"position_x": 3552.0,
+			"position_y": 2352.0
+		},
+		"Chorus_Slow": {
+			"type": "NodeChorus",
+			"params": {
+				"rate_hz": 0.2,
+				"depth_ms": 5.0,
+				"delay_ms": 18.0,
+				"mix": 0.3,
+				"feedback": 0.0
+			},
+			"position_x": 4416.0,
+			"position_y": 816.0
+		},
+		"Reverb_Hall": {
+			"type": "NodeReverb",
+			"params": {
+				"type": 2,
+				"size": 0.85,
+				"decay": 0.8,
+				"diffusion": 0.7,
+				"pre_delay": 20.0,
+				"motion": 0.2,
+				"mix": 0.45
+			},
+			"position_x": 4848.0,
+			"position_y": 816.0
+		},
+		"Output_Main": {
+			"type": "NodeOutput",
+			"params": {
+				"volume": 0.8
+			},
+			"position_x": 5280.0,
+			"position_y": 816.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "Key_Drone",
+			"from_port": 1,
+			"to_node": "NoteToHz_Root",
+			"to_port": 0
+		},
+		{
+			"from_node": "NoteToHz_Root",
+			"from_port": 0,
+			"to_node": "Oscillator_Root",
+			"to_port": 0
+		},
+		{
+			"from_node": "NoteToHz_Root",
+			"from_port": 0,
+			"to_node": "Oscillator_Octave",
+			"to_port": 0
+		},
+		{
+			"from_node": "Key_Drone",
+			"from_port": 1,
+			"to_node": "Math_Fifth",
+			"to_port": 0
+		},
+		{
+			"from_node": "Key_Drone",
+			"from_port": 0,
+			"to_node": "Quantize_Fifth",
+			"to_port": 2
+		},
+		{
+			"from_node": "Math_Fifth",
+			"from_port": 0,
+			"to_node": "Quantize_Fifth",
+			"to_port": 0
+		},
+		{
+			"from_node": "Quantize_Fifth",
+			"from_port": 0,
+			"to_node": "NoteToHz_Fifth",
+			"to_port": 0
+		},
+		{
+			"from_node": "NoteToHz_Fifth",
+			"from_port": 0,
+			"to_node": "Oscillator_Fifth",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Fifth",
+			"from_port": 0,
+			"to_node": "Gain_Fifth",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Fifth",
+			"from_port": 0,
+			"to_node": "Filter_Tone",
+			"to_port": 0
+		},
+		{
+			"from_node": "Clock_Bars",
+			"from_port": 1,
+			"to_node": "Counter_TwoBars",
+			"to_port": 0
+		},
+		{
+			"from_node": "Counter_TwoBars",
+			"from_port": 1,
+			"to_node": "Latch_Turn",
+			"to_port": 0
+		},
+		{
+			"from_node": "Key_Drone",
+			"from_port": 1,
+			"to_node": "Math_Sixth",
+			"to_port": 0
+		},
+		{
+			"from_node": "Key_Drone",
+			"from_port": 1,
+			"to_node": "Math_Seventh",
+			"to_port": 0
+		},
+		{
+			"from_node": "Math_Sixth",
+			"from_port": 0,
+			"to_node": "Switch_Top",
+			"to_port": 0
+		},
+		{
+			"from_node": "Math_Seventh",
+			"from_port": 0,
+			"to_node": "Switch_Top",
+			"to_port": 1
+		},
+		{
+			"from_node": "Latch_Turn",
+			"from_port": 0,
+			"to_node": "Switch_Top",
+			"to_port": 2
+		},
+		{
+			"from_node": "Key_Drone",
+			"from_port": 0,
+			"to_node": "Quantize_Top",
+			"to_port": 2
+		},
+		{
+			"from_node": "Switch_Top",
+			"from_port": 0,
+			"to_node": "Quantize_Top",
+			"to_port": 0
+		},
+		{
+			"from_node": "Quantize_Top",
+			"from_port": 0,
+			"to_node": "NoteToHz_Top",
+			"to_port": 0
+		},
+		{
+			"from_node": "NoteToHz_Top",
+			"from_port": 0,
+			"to_node": "Oscillator_Top",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Top",
+			"from_port": 0,
+			"to_node": "Gain_Top",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Top",
+			"from_port": 0,
+			"to_node": "Filter_Tone",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Root",
+			"from_port": 0,
+			"to_node": "Gain_Root",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Root",
+			"from_port": 0,
+			"to_node": "Filter_Tone",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Octave",
+			"from_port": 0,
+			"to_node": "Gain_Octave",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Octave",
+			"from_port": 0,
+			"to_node": "Filter_Tone",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Tone",
+			"from_port": 0,
+			"to_node": "Gain_Breath",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Breath",
+			"from_port": 0,
+			"to_node": "Chorus_Slow",
+			"to_port": 0
+		},
+		{
+			"from_node": "Chorus_Slow",
+			"from_port": 0,
+			"to_node": "Reverb_Hall",
+			"to_port": 0
+		},
+		{
+			"from_node": "Reverb_Hall",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		},
+		{
+			"from_node": "Clock_Breath",
+			"from_port": 1,
+			"to_node": "SampleHold_Breath",
+			"to_port": 1
+		},
+		{
+			"from_node": "SampleHold_Breath",
+			"from_port": 0,
+			"to_node": "Slew_Breath",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": [
+		{
+			"id": 1,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "Slew_Breath",
+			"source_port": 0,
+			"target_node": "Filter_Tone",
+			"target_port": 1,
+			"depth": 1200.0,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": 0.0,
+			"max_value": 1200.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#73c8ff",
+			"label": "breath opens the filter",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 2,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "Slew_Breath",
+			"source_port": 0,
+			"target_node": "Gain_Breath",
+			"target_port": 1,
+			"depth": 0.2,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": 0.0,
+			"max_value": 0.2,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#a9b36a",
+			"label": "breath swells",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		}
+	]
+}

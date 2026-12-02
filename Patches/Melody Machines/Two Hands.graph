@@ -1,0 +1,830 @@
+{
+	"version": 1,
+	"max_voices": 1,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"snapshots": {
+		"format": 1,
+		"list": [
+			{
+				"id": 1,
+				"name": "E minor",
+				"values": {
+					"Clock_Main": {
+						"rate": 18,
+						"tempo_source": 0,
+						"bpm": 100.0,
+						"swing": 0.0,
+						"gate": 0.5,
+						"run": 0
+					},
+					"Key_Shared": {
+						"root": 4,
+						"scale": 2,
+						"octave": 3
+					},
+					"Euclid_Bass": {
+						"hits": 5,
+						"steps": 16,
+						"rotate": 0
+					},
+					"Steps_Bass": {
+						"length": 5,
+						"direction": 0,
+						"seed": 1,
+						"values": [
+							0.0,
+							0.0,
+							0.43,
+							0.29,
+							0.57,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0
+						],
+						"gates": [
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0
+						]
+					},
+					"Quantize_Bass": {
+						"input_mode": 0,
+						"range": 1,
+						"low_note": 40,
+						"transpose": 0,
+						"root": 0,
+						"scale": 3
+					},
+					"Oscillator_Bass": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": 0.0,
+						"frequency": 0.0,
+						"retrig": false
+					},
+					"Oscillator_Sub": {
+						"waveform": 0,
+						"transpose": -12.0,
+						"detune": 0.0,
+						"frequency": 0.0,
+						"retrig": false
+					},
+					"Gain_Bass": {
+						"gain": 0.3
+					},
+					"Gain_Sub": {
+						"gain": 0.3
+					},
+					"Filter_Bass": {
+						"mode": 0,
+						"cutoff": 600.0,
+						"resonance": 1.4,
+						"slope": 1,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"ADSR_Bass": {
+						"attack_ms": 2.0,
+						"decay_ms": 180.0,
+						"sustain_lvl": 0.5,
+						"release_ms": 90.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Chance_Melody": {
+						"chance": 0.45,
+						"mode": 0,
+						"seed": 21
+					},
+					"SampleHold_Melody": {
+						"mode": 0,
+						"polarity": 0,
+						"seed": 37
+					},
+					"Quantize_Melody": {
+						"input_mode": 0,
+						"range": 2,
+						"low_note": 64,
+						"transpose": 0,
+						"root": 0,
+						"scale": 3
+					},
+					"Oscillator_Melody": {
+						"waveform": 3,
+						"transpose": 0.0,
+						"detune": 0.0,
+						"frequency": 0.0,
+						"retrig": false
+					},
+					"GateLength_Melody": {
+						"length_ms": 140.0,
+						"retrigger": 0
+					},
+					"ADSR_Melody": {
+						"attack_ms": 3.0,
+						"decay_ms": 260.0,
+						"sustain_lvl": 0.3,
+						"release_ms": 240.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Gain_Melody": {
+						"gain": 0.28
+					},
+					"Delay_Echo": {
+						"interval": 450.0,
+						"feedback": 0.4,
+						"mix": 0.3
+					},
+					"Reverb_Room": {
+						"type": 1,
+						"size": 0.5,
+						"decay": 0.45,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.18
+					},
+					"Output_Main": {
+						"volume": 0.8
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			},
+			{
+				"id": 2,
+				"name": "E Phrygian",
+				"values": {
+					"Clock_Main": {
+						"rate": 18,
+						"tempo_source": 0,
+						"bpm": 100.0,
+						"swing": 0.0,
+						"gate": 0.5,
+						"run": 0
+					},
+					"Key_Shared": {
+						"root": 4,
+						"scale": 6,
+						"octave": 3
+					},
+					"Euclid_Bass": {
+						"hits": 5,
+						"steps": 16,
+						"rotate": 0
+					},
+					"Steps_Bass": {
+						"length": 5,
+						"direction": 0,
+						"seed": 1,
+						"values": [
+							0.0,
+							0.0,
+							0.43,
+							0.29,
+							0.57,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0
+						],
+						"gates": [
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0
+						]
+					},
+					"Quantize_Bass": {
+						"input_mode": 0,
+						"range": 1,
+						"low_note": 40,
+						"transpose": 0,
+						"root": 0,
+						"scale": 3
+					},
+					"Oscillator_Bass": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": 0.0,
+						"frequency": 0.0,
+						"retrig": false
+					},
+					"Oscillator_Sub": {
+						"waveform": 0,
+						"transpose": -12.0,
+						"detune": 0.0,
+						"frequency": 0.0,
+						"retrig": false
+					},
+					"Gain_Bass": {
+						"gain": 0.3
+					},
+					"Gain_Sub": {
+						"gain": 0.3
+					},
+					"Filter_Bass": {
+						"mode": 0,
+						"cutoff": 600.0,
+						"resonance": 1.4,
+						"slope": 1,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"ADSR_Bass": {
+						"attack_ms": 2.0,
+						"decay_ms": 180.0,
+						"sustain_lvl": 0.5,
+						"release_ms": 90.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Chance_Melody": {
+						"chance": 0.65,
+						"mode": 0,
+						"seed": 21
+					},
+					"SampleHold_Melody": {
+						"mode": 0,
+						"polarity": 0,
+						"seed": 37
+					},
+					"Quantize_Melody": {
+						"input_mode": 0,
+						"range": 2,
+						"low_note": 64,
+						"transpose": 0,
+						"root": 0,
+						"scale": 3
+					},
+					"Oscillator_Melody": {
+						"waveform": 3,
+						"transpose": 0.0,
+						"detune": 0.0,
+						"frequency": 0.0,
+						"retrig": false
+					},
+					"GateLength_Melody": {
+						"length_ms": 140.0,
+						"retrigger": 0
+					},
+					"ADSR_Melody": {
+						"attack_ms": 3.0,
+						"decay_ms": 260.0,
+						"sustain_lvl": 0.3,
+						"release_ms": 240.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Gain_Melody": {
+						"gain": 0.28
+					},
+					"Delay_Echo": {
+						"interval": 450.0,
+						"feedback": 0.4,
+						"mix": 0.3
+					},
+					"Reverb_Room": {
+						"type": 1,
+						"size": 0.5,
+						"decay": 0.45,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.18
+					},
+					"Output_Main": {
+						"volume": 0.8
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			}
+		],
+		"excluded": [],
+		"last_id": 2,
+		"morph": {
+			"mode": "ab",
+			"a": 1,
+			"b": 2,
+			"position": 0.0,
+			"corners": [
+				1,
+				2,
+				0,
+				0
+			],
+			"x": 0.0,
+			"y": 0.0,
+			"driver": null
+		}
+	},
+	"preset": {
+		"format": 1,
+		"id": "5a4500b7-6aff-535d-afcc-a33f24d059fa",
+		"kind": "patch",
+		"name": "Two Hands",
+		"author": "Ilario De Angelis",
+		"description": "A bass line and a melody that share one Key node by its cable: the bass steps through five notes on a Euclid rhythm, the melody samples noise when a coin says so. Change the Key and both follow; snapshot B moves them from E minor to E Phrygian.",
+		"category": "Arp & Sequence",
+		"tags": [
+			"Dark",
+			"Tempo-synced",
+			"Generative"
+		],
+		"created": "2026-12-02T00:00:00Z",
+		"modified": "2026-12-02T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"Clock_Main": {
+			"type": "NodeClock",
+			"params": {
+				"rate": 18,
+				"tempo_source": 0,
+				"bpm": 100.0,
+				"swing": 0.0,
+				"gate": 0.5,
+				"run": 0
+			},
+			"position_x": 96.0,
+			"position_y": 1200.0
+		},
+		"Key_Shared": {
+			"type": "NodeKey",
+			"params": {
+				"root": 4,
+				"scale": 2,
+				"octave": 3
+			},
+			"position_x": 528.0,
+			"position_y": 1200.0
+		},
+		"Euclid_Bass": {
+			"type": "NodeEuclid",
+			"params": {
+				"hits": 5,
+				"steps": 16,
+				"rotate": 0
+			},
+			"position_x": 528.0,
+			"position_y": 432.0
+		},
+		"Steps_Bass": {
+			"type": "NodeSteps",
+			"params": {
+				"length": 5,
+				"direction": 0,
+				"seed": 1,
+				"values": [
+					0.0,
+					0.0,
+					0.43,
+					0.29,
+					0.57,
+					0.0,
+					0.0,
+					0.0,
+					0.0,
+					0.0,
+					0.0,
+					0.0,
+					0.0,
+					0.0,
+					0.0,
+					0.0
+				],
+				"gates": [
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0
+				]
+			},
+			"position_x": 960.0,
+			"position_y": 432.0
+		},
+		"Quantize_Bass": {
+			"type": "NodeQuantize",
+			"params": {
+				"input_mode": 0,
+				"range": 1,
+				"low_note": 40,
+				"transpose": 0,
+				"root": 0,
+				"scale": 3
+			},
+			"position_x": 1392.0,
+			"position_y": 432.0
+		},
+		"NoteToHz_Bass": {
+			"type": "NodeNoteToHz",
+			"params": {},
+			"position_x": 1824.0,
+			"position_y": 432.0
+		},
+		"Oscillator_Bass": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 2,
+				"transpose": 0.0,
+				"detune": 0.0,
+				"frequency": 0.0,
+				"retrig": false
+			},
+			"position_x": 2256.0,
+			"position_y": 432.0
+		},
+		"Oscillator_Sub": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 0,
+				"transpose": -12.0,
+				"detune": 0.0,
+				"frequency": 0.0,
+				"retrig": false
+			},
+			"position_x": 2256.0,
+			"position_y": 816.0
+		},
+		"Gain_Bass": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.3
+			},
+			"position_x": 2688.0,
+			"position_y": 432.0
+		},
+		"Gain_Sub": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.3
+			},
+			"position_x": 2688.0,
+			"position_y": 816.0
+		},
+		"Filter_Bass": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 0,
+				"cutoff": 600.0,
+				"resonance": 1.4,
+				"slope": 1,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 3120.0,
+			"position_y": 432.0
+		},
+		"ADSR_Bass": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 2.0,
+				"decay_ms": 180.0,
+				"sustain_lvl": 0.5,
+				"release_ms": 90.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 3552.0,
+			"position_y": 432.0
+		},
+		"Chance_Melody": {
+			"type": "NodeChance",
+			"params": {
+				"chance": 0.45,
+				"mode": 0,
+				"seed": 21
+			},
+			"position_x": 528.0,
+			"position_y": 1968.0
+		},
+		"SampleHold_Melody": {
+			"type": "NodeSampleHold",
+			"params": {
+				"mode": 0,
+				"polarity": 0,
+				"seed": 37
+			},
+			"position_x": 960.0,
+			"position_y": 1968.0
+		},
+		"Quantize_Melody": {
+			"type": "NodeQuantize",
+			"params": {
+				"input_mode": 0,
+				"range": 2,
+				"low_note": 64,
+				"transpose": 0,
+				"root": 0,
+				"scale": 3
+			},
+			"position_x": 1392.0,
+			"position_y": 1968.0
+		},
+		"NoteToHz_Melody": {
+			"type": "NodeNoteToHz",
+			"params": {},
+			"position_x": 1824.0,
+			"position_y": 1968.0
+		},
+		"Oscillator_Melody": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 3,
+				"transpose": 0.0,
+				"detune": 0.0,
+				"frequency": 0.0,
+				"retrig": false
+			},
+			"position_x": 2256.0,
+			"position_y": 1968.0
+		},
+		"GateLength_Melody": {
+			"type": "NodeGateLength",
+			"params": {
+				"length_ms": 140.0,
+				"retrigger": 0
+			},
+			"position_x": 960.0,
+			"position_y": 2352.0
+		},
+		"ADSR_Melody": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 3.0,
+				"decay_ms": 260.0,
+				"sustain_lvl": 0.3,
+				"release_ms": 240.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 2688.0,
+			"position_y": 1968.0
+		},
+		"Gain_Melody": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.28
+			},
+			"position_x": 3120.0,
+			"position_y": 1968.0
+		},
+		"Delay_Echo": {
+			"type": "NodeDelay",
+			"params": {
+				"interval": 450.0,
+				"feedback": 0.4,
+				"mix": 0.3
+			},
+			"position_x": 3552.0,
+			"position_y": 1968.0
+		},
+		"Reverb_Room": {
+			"type": "NodeReverb",
+			"params": {
+				"type": 1,
+				"size": 0.5,
+				"decay": 0.45,
+				"diffusion": 0.7,
+				"pre_delay": 20.0,
+				"motion": 0.2,
+				"mix": 0.18
+			},
+			"position_x": 3984.0,
+			"position_y": 1200.0
+		},
+		"Output_Main": {
+			"type": "NodeOutput",
+			"params": {
+				"volume": 0.8
+			},
+			"position_x": 4416.0,
+			"position_y": 1200.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "Euclid_Bass",
+			"from_port": 0,
+			"to_node": "ADSR_Bass",
+			"to_port": 1
+		},
+		{
+			"from_node": "GateLength_Melody",
+			"from_port": 0,
+			"to_node": "ADSR_Melody",
+			"to_port": 1
+		},
+		{
+			"from_node": "Clock_Main",
+			"from_port": 0,
+			"to_node": "Euclid_Bass",
+			"to_port": 0
+		},
+		{
+			"from_node": "Euclid_Bass",
+			"from_port": 0,
+			"to_node": "Steps_Bass",
+			"to_port": 0
+		},
+		{
+			"from_node": "Steps_Bass",
+			"from_port": 0,
+			"to_node": "Quantize_Bass",
+			"to_port": 0
+		},
+		{
+			"from_node": "Key_Shared",
+			"from_port": 0,
+			"to_node": "Quantize_Bass",
+			"to_port": 2
+		},
+		{
+			"from_node": "Key_Shared",
+			"from_port": 0,
+			"to_node": "Quantize_Melody",
+			"to_port": 2
+		},
+		{
+			"from_node": "Quantize_Bass",
+			"from_port": 0,
+			"to_node": "NoteToHz_Bass",
+			"to_port": 0
+		},
+		{
+			"from_node": "NoteToHz_Bass",
+			"from_port": 0,
+			"to_node": "Oscillator_Bass",
+			"to_port": 0
+		},
+		{
+			"from_node": "NoteToHz_Bass",
+			"from_port": 0,
+			"to_node": "Oscillator_Sub",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Bass",
+			"from_port": 0,
+			"to_node": "Gain_Bass",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Bass",
+			"from_port": 0,
+			"to_node": "Filter_Bass",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Sub",
+			"from_port": 0,
+			"to_node": "Gain_Sub",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Sub",
+			"from_port": 0,
+			"to_node": "Filter_Bass",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Bass",
+			"from_port": 0,
+			"to_node": "ADSR_Bass",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Bass",
+			"from_port": 0,
+			"to_node": "Reverb_Room",
+			"to_port": 0
+		},
+		{
+			"from_node": "Clock_Main",
+			"from_port": 0,
+			"to_node": "Chance_Melody",
+			"to_port": 0
+		},
+		{
+			"from_node": "Chance_Melody",
+			"from_port": 0,
+			"to_node": "SampleHold_Melody",
+			"to_port": 1
+		},
+		{
+			"from_node": "Chance_Melody",
+			"from_port": 0,
+			"to_node": "GateLength_Melody",
+			"to_port": 0
+		},
+		{
+			"from_node": "SampleHold_Melody",
+			"from_port": 0,
+			"to_node": "Quantize_Melody",
+			"to_port": 0
+		},
+		{
+			"from_node": "Quantize_Melody",
+			"from_port": 0,
+			"to_node": "NoteToHz_Melody",
+			"to_port": 0
+		},
+		{
+			"from_node": "NoteToHz_Melody",
+			"from_port": 0,
+			"to_node": "Oscillator_Melody",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Melody",
+			"from_port": 0,
+			"to_node": "ADSR_Melody",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Melody",
+			"from_port": 0,
+			"to_node": "Gain_Melody",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Melody",
+			"from_port": 0,
+			"to_node": "Delay_Echo",
+			"to_port": 0
+		},
+		{
+			"from_node": "Delay_Echo",
+			"from_port": 0,
+			"to_node": "Reverb_Room",
+			"to_port": 0
+		},
+		{
+			"from_node": "Reverb_Room",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": []
+}

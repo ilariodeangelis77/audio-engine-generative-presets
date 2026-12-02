@@ -1,0 +1,40 @@
+{
+	"version": 1,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"preset": {
+		"format": 1,
+		"id": "455fdc49-aceb-5918-acbe-464c25922957",
+		"kind": "module",
+		"name": "D Dorian, Two Octaves",
+		"author": "Ilario De Angelis",
+		"description": "Values from 0 to 1 onto D Dorian, from D3 up two octaves.",
+		"category": "Utility",
+		"tags": [
+			"Generative"
+		],
+		"module_type": "NodeQuantize",
+		"created": "2026-12-02T00:00:00Z",
+		"modified": "2026-12-02T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"Quantize": {
+			"type": "NodeQuantize",
+			"params": {
+				"input_mode": 0,
+				"range": 2,
+				"low_note": 50,
+				"transpose": 0,
+				"root": 2,
+				"scale": 4
+			},
+			"position_x": 96.0,
+			"position_y": 48.0
+		}
+	},
+	"connections": [],
+	"modulation_routes": []
+}

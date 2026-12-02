@@ -1,0 +1,968 @@
+{
+	"version": 1,
+	"max_voices": 6,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"snapshots": {
+		"format": 1,
+		"list": [
+			{
+				"id": 1,
+				"name": "Locked",
+				"values": {
+					"Clock_Main": {
+						"rate": 18,
+						"tempo_source": 0,
+						"bpm": 118.0,
+						"swing": 0.0,
+						"gate": 0.5,
+						"run": 0
+					},
+					"SampleHold_Noise": {
+						"mode": 0,
+						"polarity": 0,
+						"seed": 23
+					},
+					"Chance_Write": {
+						"chance": 0.0,
+						"mode": 0,
+						"seed": 5
+					},
+					"ShiftRegister_Loop": {
+						"length": 8,
+						"start": 1,
+						"seed": 19
+					},
+					"Key_Main": {
+						"root": 2,
+						"scale": 0,
+						"octave": 3
+					},
+					"Quantize_Notes": {
+						"input_mode": 0,
+						"range": 2,
+						"low_note": 50,
+						"transpose": 0,
+						"root": 0,
+						"scale": 3
+					},
+					"Chance_Play": {
+						"chance": 0.85,
+						"mode": 0,
+						"seed": 9
+					},
+					"GateLength_Note": {
+						"length_ms": 70.0,
+						"retrigger": 0
+					},
+					"NoteOut_Pluck": {
+						"velocity": 0.8,
+						"channel": 1
+					},
+					"Oscillator_Saw": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": -4.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_Square": {
+						"waveform": 1,
+						"transpose": 12.0,
+						"detune": 4.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Gain_Saw": {
+						"gain": 0.3
+					},
+					"Gain_Square": {
+						"gain": 0.1
+					},
+					"Filter_Pluck": {
+						"mode": 0,
+						"cutoff": 900.0,
+						"resonance": 1.6,
+						"slope": 1,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"ADSR_Filter": {
+						"attack_ms": 1.0,
+						"decay_ms": 180.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 150.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"ADSR_Amp": {
+						"attack_ms": 1.0,
+						"decay_ms": 260.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 220.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Delay_Dotted": {
+						"interval": 381.4,
+						"feedback": 0.4,
+						"mix": 0.2
+					},
+					"Reverb_Plate": {
+						"type": 3,
+						"size": 0.5,
+						"decay": 0.5,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.18
+					},
+					"Output_Main": {
+						"volume": 0.8
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			},
+			{
+				"id": 2,
+				"name": "Wandering",
+				"values": {
+					"Clock_Main": {
+						"rate": 18,
+						"tempo_source": 0,
+						"bpm": 118.0,
+						"swing": 0.0,
+						"gate": 0.5,
+						"run": 0
+					},
+					"SampleHold_Noise": {
+						"mode": 0,
+						"polarity": 0,
+						"seed": 23
+					},
+					"Chance_Write": {
+						"chance": 0.3,
+						"mode": 0,
+						"seed": 5
+					},
+					"ShiftRegister_Loop": {
+						"length": 8,
+						"start": 1,
+						"seed": 19
+					},
+					"Key_Main": {
+						"root": 2,
+						"scale": 0,
+						"octave": 3
+					},
+					"Quantize_Notes": {
+						"input_mode": 0,
+						"range": 2,
+						"low_note": 50,
+						"transpose": 0,
+						"root": 0,
+						"scale": 3
+					},
+					"Chance_Play": {
+						"chance": 0.7,
+						"mode": 0,
+						"seed": 9
+					},
+					"GateLength_Note": {
+						"length_ms": 70.0,
+						"retrigger": 0
+					},
+					"NoteOut_Pluck": {
+						"velocity": 0.8,
+						"channel": 1
+					},
+					"Oscillator_Saw": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": -4.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_Square": {
+						"waveform": 1,
+						"transpose": 12.0,
+						"detune": 4.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Gain_Saw": {
+						"gain": 0.3
+					},
+					"Gain_Square": {
+						"gain": 0.1
+					},
+					"Filter_Pluck": {
+						"mode": 0,
+						"cutoff": 1300.0,
+						"resonance": 1.6,
+						"slope": 1,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"ADSR_Filter": {
+						"attack_ms": 1.0,
+						"decay_ms": 180.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 150.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"ADSR_Amp": {
+						"attack_ms": 1.0,
+						"decay_ms": 320.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 220.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Delay_Dotted": {
+						"interval": 381.4,
+						"feedback": 0.4,
+						"mix": 0.3
+					},
+					"Reverb_Plate": {
+						"type": 3,
+						"size": 0.5,
+						"decay": 0.5,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.18
+					},
+					"Output_Main": {
+						"volume": 0.8
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			},
+			{
+				"id": 3,
+				"name": "Sparse",
+				"values": {
+					"Clock_Main": {
+						"rate": 18,
+						"tempo_source": 0,
+						"bpm": 118.0,
+						"swing": 0.0,
+						"gate": 0.5,
+						"run": 0
+					},
+					"SampleHold_Noise": {
+						"mode": 0,
+						"polarity": 0,
+						"seed": 23
+					},
+					"Chance_Write": {
+						"chance": 0.1,
+						"mode": 0,
+						"seed": 5
+					},
+					"ShiftRegister_Loop": {
+						"length": 8,
+						"start": 1,
+						"seed": 19
+					},
+					"Key_Main": {
+						"root": 2,
+						"scale": 0,
+						"octave": 3
+					},
+					"Quantize_Notes": {
+						"input_mode": 0,
+						"range": 2,
+						"low_note": 50,
+						"transpose": 0,
+						"root": 0,
+						"scale": 3
+					},
+					"Chance_Play": {
+						"chance": 0.35,
+						"mode": 0,
+						"seed": 9
+					},
+					"GateLength_Note": {
+						"length_ms": 70.0,
+						"retrigger": 0
+					},
+					"NoteOut_Pluck": {
+						"velocity": 0.8,
+						"channel": 1
+					},
+					"Oscillator_Saw": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": -4.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_Square": {
+						"waveform": 1,
+						"transpose": 12.0,
+						"detune": 4.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Gain_Saw": {
+						"gain": 0.3
+					},
+					"Gain_Square": {
+						"gain": 0.1
+					},
+					"Filter_Pluck": {
+						"mode": 0,
+						"cutoff": 700.0,
+						"resonance": 1.6,
+						"slope": 1,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"ADSR_Filter": {
+						"attack_ms": 1.0,
+						"decay_ms": 180.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 150.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"ADSR_Amp": {
+						"attack_ms": 1.0,
+						"decay_ms": 600.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 220.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Delay_Dotted": {
+						"interval": 381.4,
+						"feedback": 0.4,
+						"mix": 0.45
+					},
+					"Reverb_Plate": {
+						"type": 3,
+						"size": 0.5,
+						"decay": 0.5,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.18
+					},
+					"Output_Main": {
+						"volume": 0.8
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			},
+			{
+				"id": 4,
+				"name": "Busy",
+				"values": {
+					"Clock_Main": {
+						"rate": 18,
+						"tempo_source": 0,
+						"bpm": 118.0,
+						"swing": 0.0,
+						"gate": 0.5,
+						"run": 0
+					},
+					"SampleHold_Noise": {
+						"mode": 0,
+						"polarity": 0,
+						"seed": 23
+					},
+					"Chance_Write": {
+						"chance": 0.15,
+						"mode": 0,
+						"seed": 5
+					},
+					"ShiftRegister_Loop": {
+						"length": 8,
+						"start": 1,
+						"seed": 19
+					},
+					"Key_Main": {
+						"root": 2,
+						"scale": 0,
+						"octave": 3
+					},
+					"Quantize_Notes": {
+						"input_mode": 0,
+						"range": 2,
+						"low_note": 50,
+						"transpose": 0,
+						"root": 0,
+						"scale": 3
+					},
+					"Chance_Play": {
+						"chance": 1.0,
+						"mode": 0,
+						"seed": 9
+					},
+					"GateLength_Note": {
+						"length_ms": 70.0,
+						"retrigger": 0
+					},
+					"NoteOut_Pluck": {
+						"velocity": 0.8,
+						"channel": 1
+					},
+					"Oscillator_Saw": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": -4.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_Square": {
+						"waveform": 1,
+						"transpose": 12.0,
+						"detune": 4.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Gain_Saw": {
+						"gain": 0.3
+					},
+					"Gain_Square": {
+						"gain": 0.1
+					},
+					"Filter_Pluck": {
+						"mode": 0,
+						"cutoff": 1800.0,
+						"resonance": 1.6,
+						"slope": 1,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"ADSR_Filter": {
+						"attack_ms": 1.0,
+						"decay_ms": 180.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 150.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"ADSR_Amp": {
+						"attack_ms": 1.0,
+						"decay_ms": 160.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 220.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Delay_Dotted": {
+						"interval": 381.4,
+						"feedback": 0.4,
+						"mix": 0.15
+					},
+					"Reverb_Plate": {
+						"type": 3,
+						"size": 0.5,
+						"decay": 0.5,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.18
+					},
+					"Output_Main": {
+						"volume": 0.8
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			}
+		],
+		"excluded": [],
+		"last_id": 4,
+		"morph": {
+			"mode": "field",
+			"a": 1,
+			"b": 2,
+			"position": 0.0,
+			"corners": [
+				1,
+				2,
+				0,
+				0
+			],
+			"x": 0.5,
+			"y": 0.5,
+			"driver": null,
+			"field": {
+				"wells": [
+					{
+						"snapshot": 1,
+						"x": 0.25,
+						"y": 0.25,
+						"reach": 0.15,
+						"pull": 1.0,
+						"hue": 0
+					},
+					{
+						"snapshot": 2,
+						"x": 0.75,
+						"y": 0.3,
+						"reach": 0.15,
+						"pull": 1.0,
+						"hue": 3
+					},
+					{
+						"snapshot": 3,
+						"x": 0.7,
+						"y": 0.78,
+						"reach": 0.15,
+						"pull": 1.0,
+						"hue": 6
+					},
+					{
+						"snapshot": 4,
+						"x": 0.22,
+						"y": 0.72,
+						"reach": 0.15,
+						"pull": 1.0,
+						"hue": 8
+					}
+				],
+				"sharpness": 1.0,
+				"roam": 0.0,
+				"edits": "hand",
+				"record": false,
+				"record_always": false,
+				"motion": {
+					"run": "restart_on_play",
+					"frozen": false,
+					"pull": 0.6,
+					"friction": 0.06,
+					"drive": 0.5,
+					"wander": 0.1,
+					"speed": 0.5,
+					"walls": "wrap",
+					"seed": 7,
+					"sync": "tempo",
+					"launch": {
+						"x": 0.5,
+						"y": 0.5,
+						"vx": 0.3,
+						"vy": 0.2
+					}
+				}
+			}
+		}
+	},
+	"preset": {
+		"format": 1,
+		"id": "829a8a69-a459-598c-8d2f-837932718377",
+		"kind": "patch",
+		"name": "Turing Pluck",
+		"author": "Ilario De Angelis",
+		"description": "Eight remembered notes go round a Shift Register in D minor pentatonic; a coin sometimes writes a new one and another lets notes through. Note Out plays them on a poly pluck, so tails overlap. Its snapshots are wells in the Lodestone field: Locked, Wandering, Sparse and Busy.",
+		"category": "Pluck",
+		"tags": [
+			"Poly",
+			"Evolving",
+			"Tempo-synced",
+			"Generative",
+			"Lodestone"
+		],
+		"created": "2026-12-02T00:00:00Z",
+		"modified": "2026-12-02T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"Clock_Main": {
+			"type": "NodeClock",
+			"params": {
+				"rate": 18,
+				"tempo_source": 0,
+				"bpm": 118.0,
+				"swing": 0.0,
+				"gate": 0.5,
+				"run": 0
+			},
+			"position_x": 96.0,
+			"position_y": 816.0
+		},
+		"SampleHold_Noise": {
+			"type": "NodeSampleHold",
+			"params": {
+				"mode": 0,
+				"polarity": 0,
+				"seed": 23
+			},
+			"position_x": 528.0,
+			"position_y": 48.0
+		},
+		"Chance_Write": {
+			"type": "NodeChance",
+			"params": {
+				"chance": 0.0,
+				"mode": 0,
+				"seed": 5
+			},
+			"position_x": 528.0,
+			"position_y": 432.0
+		},
+		"ShiftRegister_Loop": {
+			"type": "NodeShiftRegister",
+			"params": {
+				"length": 8,
+				"start": 1,
+				"seed": 19
+			},
+			"position_x": 960.0,
+			"position_y": 432.0
+		},
+		"Key_Main": {
+			"type": "NodeKey",
+			"params": {
+				"root": 2,
+				"scale": 0,
+				"octave": 3
+			},
+			"position_x": 960.0,
+			"position_y": 1200.0
+		},
+		"Quantize_Notes": {
+			"type": "NodeQuantize",
+			"params": {
+				"input_mode": 0,
+				"range": 2,
+				"low_note": 50,
+				"transpose": 0,
+				"root": 0,
+				"scale": 3
+			},
+			"position_x": 1392.0,
+			"position_y": 432.0
+		},
+		"Chance_Play": {
+			"type": "NodeChance",
+			"params": {
+				"chance": 0.85,
+				"mode": 0,
+				"seed": 9
+			},
+			"position_x": 528.0,
+			"position_y": 1584.0
+		},
+		"GateLength_Note": {
+			"type": "NodeGateLength",
+			"params": {
+				"length_ms": 70.0,
+				"retrigger": 0
+			},
+			"position_x": 960.0,
+			"position_y": 1584.0
+		},
+		"NoteOut_Pluck": {
+			"type": "NodeNoteOut",
+			"params": {
+				"velocity": 0.8,
+				"channel": 1
+			},
+			"position_x": 1824.0,
+			"position_y": 816.0
+		},
+		"Oscillator_Saw": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 2,
+				"transpose": 0.0,
+				"detune": -4.0,
+				"frequency": 440.0,
+				"retrig": true
+			},
+			"position_x": 2256.0,
+			"position_y": 432.0
+		},
+		"Oscillator_Square": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 1,
+				"transpose": 12.0,
+				"detune": 4.0,
+				"frequency": 440.0,
+				"retrig": true
+			},
+			"position_x": 2256.0,
+			"position_y": 1200.0
+		},
+		"Gain_Saw": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.3
+			},
+			"position_x": 2688.0,
+			"position_y": 432.0
+		},
+		"Gain_Square": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.1
+			},
+			"position_x": 2688.0,
+			"position_y": 1200.0
+		},
+		"Filter_Pluck": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 0,
+				"cutoff": 900.0,
+				"resonance": 1.6,
+				"slope": 1,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 3120.0,
+			"position_y": 816.0
+		},
+		"ADSR_Filter": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 1.0,
+				"decay_ms": 180.0,
+				"sustain_lvl": 0.0,
+				"release_ms": 150.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 2688.0,
+			"position_y": 1584.0
+		},
+		"ADSR_Amp": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 1.0,
+				"decay_ms": 260.0,
+				"sustain_lvl": 0.0,
+				"release_ms": 220.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 3552.0,
+			"position_y": 816.0
+		},
+		"Delay_Dotted": {
+			"type": "NodeDelay",
+			"params": {
+				"interval": 381.4,
+				"feedback": 0.4,
+				"mix": 0.2
+			},
+			"position_x": 3984.0,
+			"position_y": 816.0
+		},
+		"Reverb_Plate": {
+			"type": "NodeReverb",
+			"params": {
+				"type": 3,
+				"size": 0.5,
+				"decay": 0.5,
+				"diffusion": 0.7,
+				"pre_delay": 20.0,
+				"motion": 0.2,
+				"mix": 0.18
+			},
+			"position_x": 4416.0,
+			"position_y": 816.0
+		},
+		"Output_Main": {
+			"type": "NodeOutput",
+			"params": {
+				"volume": 0.8
+			},
+			"position_x": 4848.0,
+			"position_y": 816.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "NoteOut_Pluck",
+			"from_port": 0,
+			"to_node": "Oscillator_Saw",
+			"to_port": 0
+		},
+		{
+			"from_node": "NoteOut_Pluck",
+			"from_port": 0,
+			"to_node": "Oscillator_Square",
+			"to_port": 0
+		},
+		{
+			"from_node": "NoteOut_Pluck",
+			"from_port": 0,
+			"to_node": "ADSR_Filter",
+			"to_port": 1
+		},
+		{
+			"from_node": "NoteOut_Pluck",
+			"from_port": 0,
+			"to_node": "ADSR_Amp",
+			"to_port": 1
+		},
+		{
+			"from_node": "Clock_Main",
+			"from_port": 0,
+			"to_node": "SampleHold_Noise",
+			"to_port": 1
+		},
+		{
+			"from_node": "Clock_Main",
+			"from_port": 0,
+			"to_node": "Chance_Write",
+			"to_port": 0
+		},
+		{
+			"from_node": "Clock_Main",
+			"from_port": 0,
+			"to_node": "ShiftRegister_Loop",
+			"to_port": 0
+		},
+		{
+			"from_node": "SampleHold_Noise",
+			"from_port": 0,
+			"to_node": "ShiftRegister_Loop",
+			"to_port": 1
+		},
+		{
+			"from_node": "Chance_Write",
+			"from_port": 0,
+			"to_node": "ShiftRegister_Loop",
+			"to_port": 2
+		},
+		{
+			"from_node": "ShiftRegister_Loop",
+			"from_port": 0,
+			"to_node": "Quantize_Notes",
+			"to_port": 0
+		},
+		{
+			"from_node": "Key_Main",
+			"from_port": 0,
+			"to_node": "Quantize_Notes",
+			"to_port": 2
+		},
+		{
+			"from_node": "Clock_Main",
+			"from_port": 0,
+			"to_node": "Chance_Play",
+			"to_port": 0
+		},
+		{
+			"from_node": "Chance_Play",
+			"from_port": 0,
+			"to_node": "GateLength_Note",
+			"to_port": 0
+		},
+		{
+			"from_node": "GateLength_Note",
+			"from_port": 0,
+			"to_node": "NoteOut_Pluck",
+			"to_port": 0
+		},
+		{
+			"from_node": "Quantize_Notes",
+			"from_port": 0,
+			"to_node": "NoteOut_Pluck",
+			"to_port": 1
+		},
+		{
+			"from_node": "Oscillator_Saw",
+			"from_port": 0,
+			"to_node": "Gain_Saw",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Saw",
+			"from_port": 0,
+			"to_node": "Filter_Pluck",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Square",
+			"from_port": 0,
+			"to_node": "Gain_Square",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Square",
+			"from_port": 0,
+			"to_node": "Filter_Pluck",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Pluck",
+			"from_port": 0,
+			"to_node": "ADSR_Amp",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Amp",
+			"from_port": 0,
+			"to_node": "Delay_Dotted",
+			"to_port": 0
+		},
+		{
+			"from_node": "Delay_Dotted",
+			"from_port": 0,
+			"to_node": "Reverb_Plate",
+			"to_port": 0
+		},
+		{
+			"from_node": "Reverb_Plate",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": [
+		{
+			"id": 1,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "ADSR_Filter",
+			"source_port": 1,
+			"target_node": "Filter_Pluck",
+			"target_port": 1,
+			"depth": 2800.0,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": 0.0,
+			"max_value": 2800.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#73c8ff",
+			"label": "pluck",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		}
+	]
+}

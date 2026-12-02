@@ -1,0 +1,394 @@
+{
+	"version": 1,
+	"max_voices": 1,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"preset": {
+		"format": 1,
+		"id": "7291b07c-f6f7-5985-9de1-d576bf0550f3",
+		"kind": "patch",
+		"name": "Canon in Lydian",
+		"author": "Ilario De Angelis",
+		"description": "One Shift Register, two voices: the lead plays stage 1, the bass plays stage 4, so it answers the lead three steps later, an octave down. A coin sometimes writes a new note; a Key node keeps both in F Lydian.",
+		"category": "Arp & Sequence",
+		"tags": [
+			"Evolving",
+			"Tempo-synced",
+			"Generative"
+		],
+		"created": "2026-12-02T00:00:00Z",
+		"modified": "2026-12-02T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"Clock_Main": {
+			"type": "NodeClock",
+			"params": {
+				"rate": 15,
+				"tempo_source": 0,
+				"bpm": 92.0,
+				"swing": 0.0,
+				"gate": 0.5,
+				"run": 0
+			},
+			"position_x": 96.0,
+			"position_y": 816.0
+		},
+		"SampleHold_Noise": {
+			"type": "NodeSampleHold",
+			"params": {
+				"mode": 0,
+				"polarity": 0,
+				"seed": 61
+			},
+			"position_x": 528.0,
+			"position_y": 48.0
+		},
+		"Chance_Write": {
+			"type": "NodeChance",
+			"params": {
+				"chance": 0.2,
+				"mode": 0,
+				"seed": 13
+			},
+			"position_x": 528.0,
+			"position_y": 432.0
+		},
+		"ShiftRegister_Tune": {
+			"type": "NodeShiftRegister",
+			"params": {
+				"length": 8,
+				"start": 1,
+				"seed": 29
+			},
+			"position_x": 960.0,
+			"position_y": 432.0
+		},
+		"Key_Main": {
+			"type": "NodeKey",
+			"params": {
+				"root": 5,
+				"scale": 7,
+				"octave": 4
+			},
+			"position_x": 960.0,
+			"position_y": 1200.0
+		},
+		"GateLength_Notes": {
+			"type": "NodeGateLength",
+			"params": {
+				"length_ms": 170.0,
+				"retrigger": 0
+			},
+			"position_x": 528.0,
+			"position_y": 1584.0
+		},
+		"Quantize_Lead": {
+			"type": "NodeQuantize",
+			"params": {
+				"input_mode": 0,
+				"range": 1,
+				"low_note": 65,
+				"transpose": 0,
+				"root": 0,
+				"scale": 3
+			},
+			"position_x": 1392.0,
+			"position_y": 48.0
+		},
+		"NoteToHz_Lead": {
+			"type": "NodeNoteToHz",
+			"params": {},
+			"position_x": 1824.0,
+			"position_y": 48.0
+		},
+		"Oscillator_Lead": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 3,
+				"transpose": 0.0,
+				"detune": 0.0,
+				"frequency": 0.0,
+				"retrig": false
+			},
+			"position_x": 2256.0,
+			"position_y": 48.0
+		},
+		"ADSR_Lead": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 4.0,
+				"decay_ms": 220.0,
+				"sustain_lvl": 0.4,
+				"release_ms": 200.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 2688.0,
+			"position_y": 48.0
+		},
+		"Gain_Lead": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.42
+			},
+			"position_x": 3120.0,
+			"position_y": 48.0
+		},
+		"Quantize_Answer": {
+			"type": "NodeQuantize",
+			"params": {
+				"input_mode": 0,
+				"range": 1,
+				"low_note": 65,
+				"transpose": 0,
+				"root": 0,
+				"scale": 3
+			},
+			"position_x": 1392.0,
+			"position_y": 816.0
+		},
+		"NoteToHz_Answer": {
+			"type": "NodeNoteToHz",
+			"params": {},
+			"position_x": 1824.0,
+			"position_y": 816.0
+		},
+		"Oscillator_Answer": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 2,
+				"transpose": -12.0,
+				"detune": 0.0,
+				"frequency": 0.0,
+				"retrig": false
+			},
+			"position_x": 2256.0,
+			"position_y": 816.0
+		},
+		"Filter_Answer": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 0,
+				"cutoff": 1100.0,
+				"resonance": 1.0,
+				"slope": 0,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 2688.0,
+			"position_y": 816.0
+		},
+		"ADSR_Answer": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 6.0,
+				"decay_ms": 260.0,
+				"sustain_lvl": 0.35,
+				"release_ms": 220.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 3120.0,
+			"position_y": 816.0
+		},
+		"Gain_Answer": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.3
+			},
+			"position_x": 3552.0,
+			"position_y": 816.0
+		},
+		"Chorus_Wide": {
+			"type": "NodeChorus",
+			"params": {
+				"rate_hz": 0.4,
+				"depth_ms": 4.0,
+				"delay_ms": 14.0,
+				"mix": 0.3,
+				"feedback": 0.0
+			},
+			"position_x": 3984.0,
+			"position_y": 432.0
+		},
+		"Reverb_Hall": {
+			"type": "NodeReverb",
+			"params": {
+				"type": 2,
+				"size": 0.65,
+				"decay": 0.6,
+				"diffusion": 0.7,
+				"pre_delay": 20.0,
+				"motion": 0.2,
+				"mix": 0.28
+			},
+			"position_x": 4416.0,
+			"position_y": 432.0
+		},
+		"Output_Main": {
+			"type": "NodeOutput",
+			"params": {
+				"volume": 0.8
+			},
+			"position_x": 4848.0,
+			"position_y": 432.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "GateLength_Notes",
+			"from_port": 0,
+			"to_node": "ADSR_Lead",
+			"to_port": 1
+		},
+		{
+			"from_node": "GateLength_Notes",
+			"from_port": 0,
+			"to_node": "ADSR_Answer",
+			"to_port": 1
+		},
+		{
+			"from_node": "Clock_Main",
+			"from_port": 0,
+			"to_node": "SampleHold_Noise",
+			"to_port": 1
+		},
+		{
+			"from_node": "Clock_Main",
+			"from_port": 0,
+			"to_node": "Chance_Write",
+			"to_port": 0
+		},
+		{
+			"from_node": "Clock_Main",
+			"from_port": 0,
+			"to_node": "ShiftRegister_Tune",
+			"to_port": 0
+		},
+		{
+			"from_node": "Clock_Main",
+			"from_port": 0,
+			"to_node": "GateLength_Notes",
+			"to_port": 0
+		},
+		{
+			"from_node": "SampleHold_Noise",
+			"from_port": 0,
+			"to_node": "ShiftRegister_Tune",
+			"to_port": 1
+		},
+		{
+			"from_node": "Chance_Write",
+			"from_port": 0,
+			"to_node": "ShiftRegister_Tune",
+			"to_port": 2
+		},
+		{
+			"from_node": "ShiftRegister_Tune",
+			"from_port": 0,
+			"to_node": "Quantize_Lead",
+			"to_port": 0
+		},
+		{
+			"from_node": "ShiftRegister_Tune",
+			"from_port": 3,
+			"to_node": "Quantize_Answer",
+			"to_port": 0
+		},
+		{
+			"from_node": "Key_Main",
+			"from_port": 0,
+			"to_node": "Quantize_Lead",
+			"to_port": 2
+		},
+		{
+			"from_node": "Key_Main",
+			"from_port": 0,
+			"to_node": "Quantize_Answer",
+			"to_port": 2
+		},
+		{
+			"from_node": "Quantize_Lead",
+			"from_port": 0,
+			"to_node": "NoteToHz_Lead",
+			"to_port": 0
+		},
+		{
+			"from_node": "NoteToHz_Lead",
+			"from_port": 0,
+			"to_node": "Oscillator_Lead",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Lead",
+			"from_port": 0,
+			"to_node": "ADSR_Lead",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Lead",
+			"from_port": 0,
+			"to_node": "Gain_Lead",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Lead",
+			"from_port": 0,
+			"to_node": "Chorus_Wide",
+			"to_port": 0
+		},
+		{
+			"from_node": "Quantize_Answer",
+			"from_port": 0,
+			"to_node": "NoteToHz_Answer",
+			"to_port": 0
+		},
+		{
+			"from_node": "NoteToHz_Answer",
+			"from_port": 0,
+			"to_node": "Oscillator_Answer",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Answer",
+			"from_port": 0,
+			"to_node": "Filter_Answer",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Answer",
+			"from_port": 0,
+			"to_node": "ADSR_Answer",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Answer",
+			"from_port": 0,
+			"to_node": "Gain_Answer",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Answer",
+			"from_port": 0,
+			"to_node": "Chorus_Wide",
+			"to_port": 0
+		},
+		{
+			"from_node": "Chorus_Wide",
+			"from_port": 0,
+			"to_node": "Reverb_Hall",
+			"to_port": 0
+		},
+		{
+			"from_node": "Reverb_Hall",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": []
+}

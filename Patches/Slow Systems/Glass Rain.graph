@@ -1,0 +1,562 @@
+{
+	"version": 1,
+	"max_voices": 8,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"snapshots": {
+		"format": 1,
+		"list": [
+			{
+				"id": 1,
+				"name": "Drizzle",
+				"values": {
+					"Clock_Main": {
+						"rate": 20,
+						"tempo_source": 0,
+						"bpm": 76.0,
+						"swing": 0.0,
+						"gate": 0.5,
+						"run": 0
+					},
+					"Chance_Drop": {
+						"chance": 0.14,
+						"mode": 0,
+						"seed": 17
+					},
+					"GateLength_Drop": {
+						"length_ms": 60.0,
+						"retrigger": 0
+					},
+					"SampleHold_Pitch": {
+						"mode": 0,
+						"polarity": 0,
+						"seed": 29
+					},
+					"Quantize_Pitch": {
+						"input_mode": 0,
+						"range": 2,
+						"low_note": 69,
+						"transpose": 0,
+						"root": 9,
+						"scale": 11
+					},
+					"SampleHold_Velocity": {
+						"mode": 0,
+						"polarity": 0,
+						"seed": 47
+					},
+					"Math_Velocity": {
+						"operator": 0,
+						"scale": 0.5,
+						"value": 0.4
+					},
+					"NoteOut_Glass": {
+						"velocity": 0.8,
+						"channel": 1
+					},
+					"Oscillator_Glass": {
+						"waveform": 0,
+						"transpose": 0.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_Glint": {
+						"waveform": 3,
+						"transpose": 12.0,
+						"detune": 5.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Gain_Glass": {
+						"gain": 0.5
+					},
+					"Gain_Glint": {
+						"gain": 0.12
+					},
+					"ADSR_Glass": {
+						"attack_ms": 2.0,
+						"decay_ms": 1800.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 1800.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Chorus_Shimmer": {
+						"rate_hz": 0.3,
+						"depth_ms": 3.0,
+						"delay_ms": 12.0,
+						"mix": 0.25,
+						"feedback": 0.0
+					},
+					"Delay_Echo": {
+						"interval": 480.0,
+						"feedback": 0.45,
+						"mix": 0.3
+					},
+					"Reverb_Hall": {
+						"type": 2,
+						"size": 0.85,
+						"decay": 0.85,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.4
+					},
+					"Output_Main": {
+						"volume": 0.8
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			},
+			{
+				"id": 2,
+				"name": "Shower",
+				"values": {
+					"Clock_Main": {
+						"rate": 20,
+						"tempo_source": 0,
+						"bpm": 76.0,
+						"swing": 0.0,
+						"gate": 0.5,
+						"run": 0
+					},
+					"Chance_Drop": {
+						"chance": 0.38,
+						"mode": 0,
+						"seed": 17
+					},
+					"GateLength_Drop": {
+						"length_ms": 60.0,
+						"retrigger": 0
+					},
+					"SampleHold_Pitch": {
+						"mode": 0,
+						"polarity": 0,
+						"seed": 29
+					},
+					"Quantize_Pitch": {
+						"input_mode": 0,
+						"range": 2,
+						"low_note": 69,
+						"transpose": 0,
+						"root": 9,
+						"scale": 11
+					},
+					"SampleHold_Velocity": {
+						"mode": 0,
+						"polarity": 0,
+						"seed": 47
+					},
+					"Math_Velocity": {
+						"operator": 0,
+						"scale": 0.5,
+						"value": 0.4
+					},
+					"NoteOut_Glass": {
+						"velocity": 0.8,
+						"channel": 1
+					},
+					"Oscillator_Glass": {
+						"waveform": 0,
+						"transpose": 0.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_Glint": {
+						"waveform": 3,
+						"transpose": 12.0,
+						"detune": 5.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Gain_Glass": {
+						"gain": 0.5
+					},
+					"Gain_Glint": {
+						"gain": 0.12
+					},
+					"ADSR_Glass": {
+						"attack_ms": 2.0,
+						"decay_ms": 1800.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 1800.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Chorus_Shimmer": {
+						"rate_hz": 0.3,
+						"depth_ms": 3.0,
+						"delay_ms": 12.0,
+						"mix": 0.25,
+						"feedback": 0.0
+					},
+					"Delay_Echo": {
+						"interval": 480.0,
+						"feedback": 0.3,
+						"mix": 0.3
+					},
+					"Reverb_Hall": {
+						"type": 2,
+						"size": 0.85,
+						"decay": 0.85,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.3
+					},
+					"Output_Main": {
+						"volume": 0.8
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			}
+		],
+		"excluded": [],
+		"last_id": 2,
+		"morph": {
+			"mode": "ab",
+			"a": 1,
+			"b": 2,
+			"position": 0.0,
+			"corners": [
+				1,
+				2,
+				0,
+				0
+			],
+			"x": 0.0,
+			"y": 0.0,
+			"driver": null
+		}
+	},
+	"preset": {
+		"format": 1,
+		"id": "daa063a7-a136-50f9-a4af-721d2947a9ae",
+		"kind": "patch",
+		"name": "Glass Rain",
+		"author": "Ilario De Angelis",
+		"description": "Sparse glass notes in A Hirajoshi: a coin lets a few triplet sixteenths through, each samples a note and a velocity, and Note Out plays them on eight voices so the long tails ring together. Drizzle or Shower.",
+		"category": "Bell & Mallet",
+		"tags": [
+			"Bright",
+			"Poly",
+			"Ambient",
+			"Generative"
+		],
+		"created": "2026-12-02T00:00:00Z",
+		"modified": "2026-12-02T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"Clock_Main": {
+			"type": "NodeClock",
+			"params": {
+				"rate": 20,
+				"tempo_source": 0,
+				"bpm": 76.0,
+				"swing": 0.0,
+				"gate": 0.5,
+				"run": 0
+			},
+			"position_x": 96.0,
+			"position_y": 816.0
+		},
+		"Chance_Drop": {
+			"type": "NodeChance",
+			"params": {
+				"chance": 0.14,
+				"mode": 0,
+				"seed": 17
+			},
+			"position_x": 528.0,
+			"position_y": 816.0
+		},
+		"GateLength_Drop": {
+			"type": "NodeGateLength",
+			"params": {
+				"length_ms": 60.0,
+				"retrigger": 0
+			},
+			"position_x": 960.0,
+			"position_y": 1200.0
+		},
+		"SampleHold_Pitch": {
+			"type": "NodeSampleHold",
+			"params": {
+				"mode": 0,
+				"polarity": 0,
+				"seed": 29
+			},
+			"position_x": 960.0,
+			"position_y": 432.0
+		},
+		"Quantize_Pitch": {
+			"type": "NodeQuantize",
+			"params": {
+				"input_mode": 0,
+				"range": 2,
+				"low_note": 69,
+				"transpose": 0,
+				"root": 9,
+				"scale": 11
+			},
+			"position_x": 1392.0,
+			"position_y": 432.0
+		},
+		"SampleHold_Velocity": {
+			"type": "NodeSampleHold",
+			"params": {
+				"mode": 0,
+				"polarity": 0,
+				"seed": 47
+			},
+			"position_x": 960.0,
+			"position_y": 1584.0
+		},
+		"Math_Velocity": {
+			"type": "NodeMath",
+			"params": {
+				"operator": 0,
+				"scale": 0.5,
+				"value": 0.4
+			},
+			"position_x": 1392.0,
+			"position_y": 1584.0
+		},
+		"NoteOut_Glass": {
+			"type": "NodeNoteOut",
+			"params": {
+				"velocity": 0.8,
+				"channel": 1
+			},
+			"position_x": 1824.0,
+			"position_y": 816.0
+		},
+		"Oscillator_Glass": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 0,
+				"transpose": 0.0,
+				"detune": 0.0,
+				"frequency": 440.0,
+				"retrig": true
+			},
+			"position_x": 2256.0,
+			"position_y": 432.0
+		},
+		"Oscillator_Glint": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 3,
+				"transpose": 12.0,
+				"detune": 5.0,
+				"frequency": 440.0,
+				"retrig": true
+			},
+			"position_x": 2256.0,
+			"position_y": 1200.0
+		},
+		"Gain_Glass": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.5
+			},
+			"position_x": 2688.0,
+			"position_y": 432.0
+		},
+		"Gain_Glint": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.12
+			},
+			"position_x": 2688.0,
+			"position_y": 1200.0
+		},
+		"ADSR_Glass": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 2.0,
+				"decay_ms": 1800.0,
+				"sustain_lvl": 0.0,
+				"release_ms": 1800.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 3120.0,
+			"position_y": 816.0
+		},
+		"Chorus_Shimmer": {
+			"type": "NodeChorus",
+			"params": {
+				"rate_hz": 0.3,
+				"depth_ms": 3.0,
+				"delay_ms": 12.0,
+				"mix": 0.25,
+				"feedback": 0.0
+			},
+			"position_x": 3552.0,
+			"position_y": 816.0
+		},
+		"Delay_Echo": {
+			"type": "NodeDelay",
+			"params": {
+				"interval": 480.0,
+				"feedback": 0.45,
+				"mix": 0.3
+			},
+			"position_x": 3984.0,
+			"position_y": 816.0
+		},
+		"Reverb_Hall": {
+			"type": "NodeReverb",
+			"params": {
+				"type": 2,
+				"size": 0.85,
+				"decay": 0.85,
+				"diffusion": 0.7,
+				"pre_delay": 20.0,
+				"motion": 0.2,
+				"mix": 0.4
+			},
+			"position_x": 4416.0,
+			"position_y": 816.0
+		},
+		"Output_Main": {
+			"type": "NodeOutput",
+			"params": {
+				"volume": 0.8
+			},
+			"position_x": 4848.0,
+			"position_y": 816.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "NoteOut_Glass",
+			"from_port": 0,
+			"to_node": "Oscillator_Glass",
+			"to_port": 0
+		},
+		{
+			"from_node": "NoteOut_Glass",
+			"from_port": 0,
+			"to_node": "Oscillator_Glint",
+			"to_port": 0
+		},
+		{
+			"from_node": "NoteOut_Glass",
+			"from_port": 0,
+			"to_node": "ADSR_Glass",
+			"to_port": 1
+		},
+		{
+			"from_node": "Clock_Main",
+			"from_port": 0,
+			"to_node": "Chance_Drop",
+			"to_port": 0
+		},
+		{
+			"from_node": "Chance_Drop",
+			"from_port": 0,
+			"to_node": "GateLength_Drop",
+			"to_port": 0
+		},
+		{
+			"from_node": "Chance_Drop",
+			"from_port": 0,
+			"to_node": "SampleHold_Pitch",
+			"to_port": 1
+		},
+		{
+			"from_node": "Chance_Drop",
+			"from_port": 0,
+			"to_node": "SampleHold_Velocity",
+			"to_port": 1
+		},
+		{
+			"from_node": "SampleHold_Pitch",
+			"from_port": 0,
+			"to_node": "Quantize_Pitch",
+			"to_port": 0
+		},
+		{
+			"from_node": "SampleHold_Velocity",
+			"from_port": 0,
+			"to_node": "Math_Velocity",
+			"to_port": 0
+		},
+		{
+			"from_node": "GateLength_Drop",
+			"from_port": 0,
+			"to_node": "NoteOut_Glass",
+			"to_port": 0
+		},
+		{
+			"from_node": "Quantize_Pitch",
+			"from_port": 0,
+			"to_node": "NoteOut_Glass",
+			"to_port": 1
+		},
+		{
+			"from_node": "Math_Velocity",
+			"from_port": 0,
+			"to_node": "NoteOut_Glass",
+			"to_port": 2
+		},
+		{
+			"from_node": "Oscillator_Glass",
+			"from_port": 0,
+			"to_node": "Gain_Glass",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Glass",
+			"from_port": 0,
+			"to_node": "ADSR_Glass",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Glint",
+			"from_port": 0,
+			"to_node": "Gain_Glint",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Glint",
+			"from_port": 0,
+			"to_node": "ADSR_Glass",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Glass",
+			"from_port": 0,
+			"to_node": "Chorus_Shimmer",
+			"to_port": 0
+		},
+		{
+			"from_node": "Chorus_Shimmer",
+			"from_port": 0,
+			"to_node": "Delay_Echo",
+			"to_port": 0
+		},
+		{
+			"from_node": "Delay_Echo",
+			"from_port": 0,
+			"to_node": "Reverb_Hall",
+			"to_port": 0
+		},
+		{
+			"from_node": "Reverb_Hall",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": []
+}

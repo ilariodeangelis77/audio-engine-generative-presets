@@ -1,0 +1,564 @@
+{
+	"version": 1,
+	"max_voices": 1,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"preset": {
+		"format": 1,
+		"id": "7c951c55-6c38-5fa1-b72f-5e603202af62",
+		"kind": "patch",
+		"name": "Polymeter Bells",
+		"author": "Ilario De Angelis",
+		"description": "Four bells on one clock, each struck every third, fourth, fifth or seventh eighth note by a Counter: they line up again only every 420 steps.",
+		"category": "Bell & Mallet",
+		"tags": [
+			"Evolving",
+			"Tempo-synced",
+			"Ambient",
+			"Generative"
+		],
+		"created": "2026-12-02T00:00:00Z",
+		"modified": "2026-12-02T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"Clock_Main": {
+			"type": "NodeClock",
+			"params": {
+				"rate": 15,
+				"tempo_source": 0,
+				"bpm": 96.0,
+				"swing": 0.0,
+				"gate": 0.5,
+				"run": 0
+			},
+			"position_x": 96.0,
+			"position_y": 1200.0
+		},
+		"Delay_Echo": {
+			"type": "NodeDelay",
+			"params": {
+				"interval": 625.0,
+				"feedback": 0.4,
+				"mix": 0.3
+			},
+			"position_x": 3120.0,
+			"position_y": 1200.0
+		},
+		"Reverb_Hall": {
+			"type": "NodeReverb",
+			"params": {
+				"type": 2,
+				"size": 0.7,
+				"decay": 0.7,
+				"diffusion": 0.7,
+				"pre_delay": 20.0,
+				"motion": 0.2,
+				"mix": 0.3
+			},
+			"position_x": 3552.0,
+			"position_y": 1200.0
+		},
+		"Output_Main": {
+			"type": "NodeOutput",
+			"params": {
+				"volume": 0.8
+			},
+			"position_x": 3984.0,
+			"position_y": 1200.0
+		},
+		"Counter_Three": {
+			"type": "NodeCounter",
+			"params": {
+				"length": 3,
+				"direction": 0
+			},
+			"position_x": 528.0,
+			"position_y": 48.0
+		},
+		"GateLength_Three": {
+			"type": "NodeGateLength",
+			"params": {
+				"length_ms": 20.0,
+				"retrigger": 0
+			},
+			"position_x": 960.0,
+			"position_y": 48.0
+		},
+		"Oscillator_Three": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 0,
+				"transpose": 0.0,
+				"detune": 0.0,
+				"frequency": 440.0,
+				"retrig": false
+			},
+			"position_x": 1392.0,
+			"position_y": 48.0
+		},
+		"Oscillator_ThreePartial": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 0,
+				"transpose": 17.58,
+				"detune": 0.0,
+				"frequency": 440.0,
+				"retrig": false
+			},
+			"position_x": 1392.0,
+			"position_y": 432.0
+		},
+		"Gain_ThreePartial": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.3
+			},
+			"position_x": 1824.0,
+			"position_y": 432.0
+		},
+		"ADSR_Three": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 1.0,
+				"decay_ms": 1500.0,
+				"sustain_lvl": 0.0,
+				"release_ms": 1500.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 2256.0,
+			"position_y": 48.0
+		},
+		"Gain_Three": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.22
+			},
+			"position_x": 2688.0,
+			"position_y": 48.0
+		},
+		"Counter_Four": {
+			"type": "NodeCounter",
+			"params": {
+				"length": 4,
+				"direction": 0
+			},
+			"position_x": 528.0,
+			"position_y": 816.0
+		},
+		"GateLength_Four": {
+			"type": "NodeGateLength",
+			"params": {
+				"length_ms": 20.0,
+				"retrigger": 0
+			},
+			"position_x": 960.0,
+			"position_y": 816.0
+		},
+		"Oscillator_Four": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 0,
+				"transpose": 0.0,
+				"detune": 0.0,
+				"frequency": 523.25,
+				"retrig": false
+			},
+			"position_x": 1392.0,
+			"position_y": 816.0
+		},
+		"Oscillator_FourPartial": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 0,
+				"transpose": 17.58,
+				"detune": 0.0,
+				"frequency": 523.25,
+				"retrig": false
+			},
+			"position_x": 1392.0,
+			"position_y": 1200.0
+		},
+		"Gain_FourPartial": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.3
+			},
+			"position_x": 1824.0,
+			"position_y": 1200.0
+		},
+		"ADSR_Four": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 1.0,
+				"decay_ms": 1500.0,
+				"sustain_lvl": 0.0,
+				"release_ms": 1500.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 2256.0,
+			"position_y": 816.0
+		},
+		"Gain_Four": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.22
+			},
+			"position_x": 2688.0,
+			"position_y": 816.0
+		},
+		"Counter_Five": {
+			"type": "NodeCounter",
+			"params": {
+				"length": 5,
+				"direction": 0
+			},
+			"position_x": 528.0,
+			"position_y": 1584.0
+		},
+		"GateLength_Five": {
+			"type": "NodeGateLength",
+			"params": {
+				"length_ms": 20.0,
+				"retrigger": 0
+			},
+			"position_x": 960.0,
+			"position_y": 1584.0
+		},
+		"Oscillator_Five": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 0,
+				"transpose": 0.0,
+				"detune": 0.0,
+				"frequency": 659.26,
+				"retrig": false
+			},
+			"position_x": 1392.0,
+			"position_y": 1584.0
+		},
+		"Oscillator_FivePartial": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 0,
+				"transpose": 17.58,
+				"detune": 0.0,
+				"frequency": 659.26,
+				"retrig": false
+			},
+			"position_x": 1392.0,
+			"position_y": 1968.0
+		},
+		"Gain_FivePartial": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.3
+			},
+			"position_x": 1824.0,
+			"position_y": 1968.0
+		},
+		"ADSR_Five": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 1.0,
+				"decay_ms": 1500.0,
+				"sustain_lvl": 0.0,
+				"release_ms": 1500.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 2256.0,
+			"position_y": 1584.0
+		},
+		"Gain_Five": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.22
+			},
+			"position_x": 2688.0,
+			"position_y": 1584.0
+		},
+		"Counter_Seven": {
+			"type": "NodeCounter",
+			"params": {
+				"length": 7,
+				"direction": 0
+			},
+			"position_x": 528.0,
+			"position_y": 2352.0
+		},
+		"GateLength_Seven": {
+			"type": "NodeGateLength",
+			"params": {
+				"length_ms": 20.0,
+				"retrigger": 0
+			},
+			"position_x": 960.0,
+			"position_y": 2352.0
+		},
+		"Oscillator_Seven": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 0,
+				"transpose": 0.0,
+				"detune": 0.0,
+				"frequency": 220.0,
+				"retrig": false
+			},
+			"position_x": 1392.0,
+			"position_y": 2352.0
+		},
+		"Oscillator_SevenPartial": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 0,
+				"transpose": 17.58,
+				"detune": 0.0,
+				"frequency": 220.0,
+				"retrig": false
+			},
+			"position_x": 1392.0,
+			"position_y": 2736.0
+		},
+		"Gain_SevenPartial": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.3
+			},
+			"position_x": 1824.0,
+			"position_y": 2736.0
+		},
+		"ADSR_Seven": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 1.0,
+				"decay_ms": 1500.0,
+				"sustain_lvl": 0.0,
+				"release_ms": 1500.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 2256.0,
+			"position_y": 2352.0
+		},
+		"Gain_Seven": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.28
+			},
+			"position_x": 2688.0,
+			"position_y": 2352.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "GateLength_Three",
+			"from_port": 0,
+			"to_node": "ADSR_Three",
+			"to_port": 1
+		},
+		{
+			"from_node": "Clock_Main",
+			"from_port": 0,
+			"to_node": "Counter_Three",
+			"to_port": 0
+		},
+		{
+			"from_node": "Counter_Three",
+			"from_port": 1,
+			"to_node": "GateLength_Three",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Three",
+			"from_port": 0,
+			"to_node": "ADSR_Three",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_ThreePartial",
+			"from_port": 0,
+			"to_node": "Gain_ThreePartial",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_ThreePartial",
+			"from_port": 0,
+			"to_node": "ADSR_Three",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Three",
+			"from_port": 0,
+			"to_node": "Gain_Three",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Three",
+			"from_port": 0,
+			"to_node": "Delay_Echo",
+			"to_port": 0
+		},
+		{
+			"from_node": "GateLength_Four",
+			"from_port": 0,
+			"to_node": "ADSR_Four",
+			"to_port": 1
+		},
+		{
+			"from_node": "Clock_Main",
+			"from_port": 0,
+			"to_node": "Counter_Four",
+			"to_port": 0
+		},
+		{
+			"from_node": "Counter_Four",
+			"from_port": 1,
+			"to_node": "GateLength_Four",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Four",
+			"from_port": 0,
+			"to_node": "ADSR_Four",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_FourPartial",
+			"from_port": 0,
+			"to_node": "Gain_FourPartial",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_FourPartial",
+			"from_port": 0,
+			"to_node": "ADSR_Four",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Four",
+			"from_port": 0,
+			"to_node": "Gain_Four",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Four",
+			"from_port": 0,
+			"to_node": "Delay_Echo",
+			"to_port": 0
+		},
+		{
+			"from_node": "GateLength_Five",
+			"from_port": 0,
+			"to_node": "ADSR_Five",
+			"to_port": 1
+		},
+		{
+			"from_node": "Clock_Main",
+			"from_port": 0,
+			"to_node": "Counter_Five",
+			"to_port": 0
+		},
+		{
+			"from_node": "Counter_Five",
+			"from_port": 1,
+			"to_node": "GateLength_Five",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Five",
+			"from_port": 0,
+			"to_node": "ADSR_Five",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_FivePartial",
+			"from_port": 0,
+			"to_node": "Gain_FivePartial",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_FivePartial",
+			"from_port": 0,
+			"to_node": "ADSR_Five",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Five",
+			"from_port": 0,
+			"to_node": "Gain_Five",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Five",
+			"from_port": 0,
+			"to_node": "Delay_Echo",
+			"to_port": 0
+		},
+		{
+			"from_node": "GateLength_Seven",
+			"from_port": 0,
+			"to_node": "ADSR_Seven",
+			"to_port": 1
+		},
+		{
+			"from_node": "Clock_Main",
+			"from_port": 0,
+			"to_node": "Counter_Seven",
+			"to_port": 0
+		},
+		{
+			"from_node": "Counter_Seven",
+			"from_port": 1,
+			"to_node": "GateLength_Seven",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Seven",
+			"from_port": 0,
+			"to_node": "ADSR_Seven",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_SevenPartial",
+			"from_port": 0,
+			"to_node": "Gain_SevenPartial",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_SevenPartial",
+			"from_port": 0,
+			"to_node": "ADSR_Seven",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Seven",
+			"from_port": 0,
+			"to_node": "Gain_Seven",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Seven",
+			"from_port": 0,
+			"to_node": "Delay_Echo",
+			"to_port": 0
+		},
+		{
+			"from_node": "Delay_Echo",
+			"from_port": 0,
+			"to_node": "Reverb_Hall",
+			"to_port": 0
+		},
+		{
+			"from_node": "Reverb_Hall",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": []
+}

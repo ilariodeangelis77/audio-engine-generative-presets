@@ -1,0 +1,38 @@
+{
+	"version": 1,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"preset": {
+		"format": 1,
+		"id": "110b9ebd-66ee-5c16-90a2-fd29ca14d7b3",
+		"kind": "module",
+		"name": "Tresillo",
+		"author": "Ilario De Angelis",
+		"description": "Three hits spread over eight steps: the 3-3-2 rhythm.",
+		"category": "Utility",
+		"tags": [
+			"Rhythmic",
+			"Generative"
+		],
+		"module_type": "NodeEuclid",
+		"created": "2026-12-02T00:00:00Z",
+		"modified": "2026-12-02T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"Euclid": {
+			"type": "NodeEuclid",
+			"params": {
+				"hits": 3,
+				"steps": 8,
+				"rotate": 0
+			},
+			"position_x": 96.0,
+			"position_y": 48.0
+		}
+	},
+	"connections": [],
+	"modulation_routes": []
+}

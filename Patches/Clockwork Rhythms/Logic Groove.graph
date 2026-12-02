@@ -1,0 +1,549 @@
+{
+	"version": 1,
+	"max_voices": 1,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"preset": {
+		"format": 1,
+		"id": "fad292f7-4bb7-55af-a4af-7bbca08a56ac",
+		"kind": "patch",
+		"name": "Logic Groove",
+		"author": "Ilario De Angelis",
+		"description": "Two Euclid rings combined by Logic nodes: where exactly one of them hits, a closed hat; where both hit, a clap. A four-on-the-floor kick under them, and a wash at every bar.",
+		"category": "Drum & Percussion",
+		"tags": [
+			"Rhythmic",
+			"Tempo-synced",
+			"Generative"
+		],
+		"created": "2026-12-02T00:00:00Z",
+		"modified": "2026-12-02T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"Clock_Main": {
+			"type": "NodeClock",
+			"params": {
+				"rate": 18,
+				"tempo_source": 0,
+				"bpm": 124.0,
+				"swing": 0.0,
+				"gate": 0.5,
+				"run": 0
+			},
+			"position_x": 96.0,
+			"position_y": 1200.0
+		},
+		"Euclid_A": {
+			"type": "NodeEuclid",
+			"params": {
+				"hits": 5,
+				"steps": 16,
+				"rotate": 0
+			},
+			"position_x": 528.0,
+			"position_y": 432.0
+		},
+		"Euclid_B": {
+			"type": "NodeEuclid",
+			"params": {
+				"hits": 7,
+				"steps": 16,
+				"rotate": 3
+			},
+			"position_x": 528.0,
+			"position_y": 1200.0
+		},
+		"Logic_Either": {
+			"type": "NodeLogic",
+			"params": {
+				"operator": 2
+			},
+			"position_x": 960.0,
+			"position_y": 432.0
+		},
+		"Logic_Both": {
+			"type": "NodeLogic",
+			"params": {
+				"operator": 0
+			},
+			"position_x": 960.0,
+			"position_y": 1200.0
+		},
+		"Euclid_Kick": {
+			"type": "NodeEuclid",
+			"params": {
+				"hits": 4,
+				"steps": 16,
+				"rotate": 0
+			},
+			"position_x": 528.0,
+			"position_y": 1968.0
+		},
+		"GateLength_Kick": {
+			"type": "NodeGateLength",
+			"params": {
+				"length_ms": 30.0,
+				"retrigger": 0
+			},
+			"position_x": 960.0,
+			"position_y": 1968.0
+		},
+		"Oscillator_Kick": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 0,
+				"transpose": 0.0,
+				"detune": 0.0,
+				"frequency": 50.0,
+				"retrig": false
+			},
+			"position_x": 1392.0,
+			"position_y": 1968.0
+		},
+		"ADSR_KickPitch": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 0.5,
+				"decay_ms": 40.0,
+				"sustain_lvl": 0.0,
+				"release_ms": 20.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 1392.0,
+			"position_y": 2352.0
+		},
+		"ADSR_Kick": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 1.0,
+				"decay_ms": 220.0,
+				"sustain_lvl": 0.0,
+				"release_ms": 70.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 1824.0,
+			"position_y": 1968.0
+		},
+		"Gain_Kick": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.7
+			},
+			"position_x": 2256.0,
+			"position_y": 1968.0
+		},
+		"GateLength_Hat": {
+			"type": "NodeGateLength",
+			"params": {
+				"length_ms": 10.0,
+				"retrigger": 0
+			},
+			"position_x": 1392.0,
+			"position_y": 432.0
+		},
+		"Noise_Hat": {
+			"type": "NodeNoise",
+			"params": {
+				"color": 0.7
+			},
+			"position_x": 1392.0,
+			"position_y": 48.0
+		},
+		"Filter_Hat": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 1,
+				"cutoff": 8000.0,
+				"resonance": 0.9,
+				"slope": 0,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 1824.0,
+			"position_y": 48.0
+		},
+		"ADSR_Hat": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 0.5,
+				"decay_ms": 35.0,
+				"sustain_lvl": 0.0,
+				"release_ms": 20.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 2256.0,
+			"position_y": 432.0
+		},
+		"Gain_Hat": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.3
+			},
+			"position_x": 2688.0,
+			"position_y": 432.0
+		},
+		"GateLength_Clap": {
+			"type": "NodeGateLength",
+			"params": {
+				"length_ms": 20.0,
+				"retrigger": 0
+			},
+			"position_x": 1392.0,
+			"position_y": 1200.0
+		},
+		"Noise_Clap": {
+			"type": "NodeNoise",
+			"params": {
+				"color": 0.2
+			},
+			"position_x": 1392.0,
+			"position_y": 816.0
+		},
+		"Filter_Clap": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 2,
+				"cutoff": 1200.0,
+				"resonance": 1.4,
+				"slope": 0,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 1824.0,
+			"position_y": 816.0
+		},
+		"ADSR_Clap": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 1.0,
+				"decay_ms": 180.0,
+				"sustain_lvl": 0.0,
+				"release_ms": 120.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 2256.0,
+			"position_y": 1200.0
+		},
+		"Gain_Clap": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.45
+			},
+			"position_x": 2688.0,
+			"position_y": 1200.0
+		},
+		"GateLength_Wash": {
+			"type": "NodeGateLength",
+			"params": {
+				"length_ms": 40.0,
+				"retrigger": 0
+			},
+			"position_x": 528.0,
+			"position_y": 2736.0
+		},
+		"Noise_Wash": {
+			"type": "NodeNoise",
+			"params": {
+				"color": 0.4
+			},
+			"position_x": 960.0,
+			"position_y": 2736.0
+		},
+		"Filter_Wash": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 1,
+				"cutoff": 3000.0,
+				"resonance": 0.7,
+				"slope": 0,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 1392.0,
+			"position_y": 2736.0
+		},
+		"ADSR_Wash": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 5.0,
+				"decay_ms": 1400.0,
+				"sustain_lvl": 0.0,
+				"release_ms": 600.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 1824.0,
+			"position_y": 2736.0
+		},
+		"Gain_Wash": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.12
+			},
+			"position_x": 2256.0,
+			"position_y": 2736.0
+		},
+		"Reverb_Plate": {
+			"type": "NodeReverb",
+			"params": {
+				"type": 3,
+				"size": 0.35,
+				"decay": 0.4,
+				"diffusion": 0.7,
+				"pre_delay": 20.0,
+				"motion": 0.2,
+				"mix": 0.15
+			},
+			"position_x": 3120.0,
+			"position_y": 1200.0
+		},
+		"Output_Main": {
+			"type": "NodeOutput",
+			"params": {
+				"volume": 0.8
+			},
+			"position_x": 3552.0,
+			"position_y": 1200.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "GateLength_Kick",
+			"from_port": 0,
+			"to_node": "ADSR_KickPitch",
+			"to_port": 1
+		},
+		{
+			"from_node": "GateLength_Kick",
+			"from_port": 0,
+			"to_node": "ADSR_Kick",
+			"to_port": 1
+		},
+		{
+			"from_node": "GateLength_Hat",
+			"from_port": 0,
+			"to_node": "ADSR_Hat",
+			"to_port": 1
+		},
+		{
+			"from_node": "GateLength_Clap",
+			"from_port": 0,
+			"to_node": "ADSR_Clap",
+			"to_port": 1
+		},
+		{
+			"from_node": "GateLength_Wash",
+			"from_port": 0,
+			"to_node": "ADSR_Wash",
+			"to_port": 1
+		},
+		{
+			"from_node": "Clock_Main",
+			"from_port": 0,
+			"to_node": "Euclid_A",
+			"to_port": 0
+		},
+		{
+			"from_node": "Clock_Main",
+			"from_port": 0,
+			"to_node": "Euclid_B",
+			"to_port": 0
+		},
+		{
+			"from_node": "Clock_Main",
+			"from_port": 0,
+			"to_node": "Euclid_Kick",
+			"to_port": 0
+		},
+		{
+			"from_node": "Euclid_A",
+			"from_port": 0,
+			"to_node": "Logic_Either",
+			"to_port": 0
+		},
+		{
+			"from_node": "Euclid_B",
+			"from_port": 0,
+			"to_node": "Logic_Either",
+			"to_port": 1
+		},
+		{
+			"from_node": "Euclid_A",
+			"from_port": 0,
+			"to_node": "Logic_Both",
+			"to_port": 0
+		},
+		{
+			"from_node": "Euclid_B",
+			"from_port": 0,
+			"to_node": "Logic_Both",
+			"to_port": 1
+		},
+		{
+			"from_node": "Logic_Either",
+			"from_port": 0,
+			"to_node": "GateLength_Hat",
+			"to_port": 0
+		},
+		{
+			"from_node": "Logic_Both",
+			"from_port": 0,
+			"to_node": "GateLength_Clap",
+			"to_port": 0
+		},
+		{
+			"from_node": "Clock_Main",
+			"from_port": 1,
+			"to_node": "GateLength_Wash",
+			"to_port": 0
+		},
+		{
+			"from_node": "Euclid_Kick",
+			"from_port": 0,
+			"to_node": "GateLength_Kick",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Kick",
+			"from_port": 0,
+			"to_node": "ADSR_Kick",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Kick",
+			"from_port": 0,
+			"to_node": "Gain_Kick",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Kick",
+			"from_port": 0,
+			"to_node": "Reverb_Plate",
+			"to_port": 0
+		},
+		{
+			"from_node": "Noise_Hat",
+			"from_port": 0,
+			"to_node": "Filter_Hat",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Hat",
+			"from_port": 0,
+			"to_node": "ADSR_Hat",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Hat",
+			"from_port": 0,
+			"to_node": "Gain_Hat",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Hat",
+			"from_port": 0,
+			"to_node": "Reverb_Plate",
+			"to_port": 0
+		},
+		{
+			"from_node": "Noise_Clap",
+			"from_port": 0,
+			"to_node": "Filter_Clap",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Clap",
+			"from_port": 0,
+			"to_node": "ADSR_Clap",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Clap",
+			"from_port": 0,
+			"to_node": "Gain_Clap",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Clap",
+			"from_port": 0,
+			"to_node": "Reverb_Plate",
+			"to_port": 0
+		},
+		{
+			"from_node": "Noise_Wash",
+			"from_port": 0,
+			"to_node": "Filter_Wash",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Wash",
+			"from_port": 0,
+			"to_node": "ADSR_Wash",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Wash",
+			"from_port": 0,
+			"to_node": "Gain_Wash",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Wash",
+			"from_port": 0,
+			"to_node": "Reverb_Plate",
+			"to_port": 0
+		},
+		{
+			"from_node": "Reverb_Plate",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": [
+		{
+			"id": 1,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "ADSR_KickPitch",
+			"source_port": 1,
+			"target_node": "Oscillator_Kick",
+			"target_port": 2,
+			"depth": 120.0,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": 0.0,
+			"max_value": 120.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#73c8ff",
+			"label": "kick drop",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		}
+	]
+}

@@ -1,0 +1,37 @@
+{
+	"version": 1,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"preset": {
+		"format": 1,
+		"id": "c42d41ed-19cf-5b54-b834-1e95e23d7356",
+		"kind": "module",
+		"name": "Three in Four",
+		"author": "Ilario De Angelis",
+		"description": "A coin that lets three gates in four through.",
+		"category": "Utility",
+		"tags": [
+			"Generative"
+		],
+		"module_type": "NodeChance",
+		"created": "2026-12-02T00:00:00Z",
+		"modified": "2026-12-02T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"Chance": {
+			"type": "NodeChance",
+			"params": {
+				"chance": 0.75,
+				"mode": 0,
+				"seed": 1
+			},
+			"position_x": 96.0,
+			"position_y": 48.0
+		}
+	},
+	"connections": [],
+	"modulation_routes": []
+}

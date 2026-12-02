@@ -1,0 +1,75 @@
+{
+	"version": 1,
+	"max_voices": 8,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"graph_role": "full_graph",
+	"preset": {
+		"format": 1,
+		"id": "dedd6ce5-9015-5a1e-964b-580195878c2c",
+		"kind": "snippet",
+		"name": "Coin-Thinned Clock",
+		"author": "Ilario De Angelis",
+		"description": "A sixteenth-note Clock, a Chance node that lets about six in ten through, and a Gate Length: plug the gate into an envelope or a Note Out.",
+		"category": "Arp & Sequence",
+		"tags": [
+			"Rhythmic",
+			"Tempo-synced",
+			"Generative"
+		],
+		"created": "2026-12-02T00:00:00Z",
+		"modified": "2026-12-02T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"Clock_Main": {
+			"type": "NodeClock",
+			"params": {
+				"rate": 18,
+				"tempo_source": 0,
+				"bpm": 110.0,
+				"swing": 0.0,
+				"gate": 0.5,
+				"run": 0
+			},
+			"position_x": 96.0,
+			"position_y": 48.0
+		},
+		"Chance_Thin": {
+			"type": "NodeChance",
+			"params": {
+				"chance": 0.6,
+				"mode": 0,
+				"seed": 7
+			},
+			"position_x": 528.0,
+			"position_y": 48.0
+		},
+		"GateLength_Note": {
+			"type": "NodeGateLength",
+			"params": {
+				"length_ms": 90.0,
+				"retrigger": 0
+			},
+			"position_x": 960.0,
+			"position_y": 48.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "Clock_Main",
+			"from_port": 0,
+			"to_node": "Chance_Thin",
+			"to_port": 0
+		},
+		{
+			"from_node": "Chance_Thin",
+			"from_port": 0,
+			"to_node": "GateLength_Note",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": []
+}

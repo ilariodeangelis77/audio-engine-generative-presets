@@ -1,0 +1,41 @@
+{
+	"version": 1,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"preset": {
+		"format": 1,
+		"id": "64659bd6-b7cf-54bc-b2f8-5ed7f2737d4b",
+		"kind": "module",
+		"name": "Shuffled Sixteenths",
+		"author": "Ilario De Angelis",
+		"description": "Sixteenth notes with a lazy shuffle and short gates.",
+		"category": "Utility",
+		"tags": [
+			"Tempo-synced",
+			"Generative"
+		],
+		"module_type": "NodeClock",
+		"created": "2026-12-02T00:00:00Z",
+		"modified": "2026-12-02T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"Clock": {
+			"type": "NodeClock",
+			"params": {
+				"rate": 18,
+				"tempo_source": 0,
+				"bpm": 100.0,
+				"swing": 0.3,
+				"gate": 0.4,
+				"run": 0
+			},
+			"position_x": 96.0,
+			"position_y": 48.0
+		}
+	},
+	"connections": [],
+	"modulation_routes": []
+}

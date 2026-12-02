@@ -1,0 +1,676 @@
+{
+	"version": 1,
+	"max_voices": 1,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"snapshots": {
+		"format": 1,
+		"list": [
+			{
+				"id": 1,
+				"name": "Ladder",
+				"values": {
+					"Clock_Main": {
+						"rate": 18,
+						"tempo_source": 0,
+						"bpm": 108.0,
+						"swing": 0.0,
+						"gate": 0.5,
+						"run": 0
+					},
+					"Steps_Figure": {
+						"length": 8,
+						"direction": 0,
+						"seed": 1,
+						"values": [
+							0.0,
+							0.17,
+							0.33,
+							0.17,
+							0.5,
+							0.33,
+							0.21,
+							0.42,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0
+						],
+						"gates": [
+							1.0,
+							1.0,
+							0.0,
+							1.0,
+							1.0,
+							0.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0
+						]
+					},
+					"Counter_Bars": {
+						"length": 4,
+						"direction": 0
+					},
+					"Math_Ladder": {
+						"operator": 0,
+						"scale": 0.0833,
+						"value": 0.0
+					},
+					"Quantize_Figure": {
+						"input_mode": 0,
+						"range": 2,
+						"low_note": 57,
+						"transpose": 0,
+						"root": 9,
+						"scale": 2
+					},
+					"Oscillator_Square": {
+						"waveform": 1,
+						"transpose": 0.0,
+						"detune": 0.0,
+						"frequency": 0.0,
+						"retrig": false
+					},
+					"Oscillator_Saw": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": 6.0,
+						"frequency": 0.0,
+						"retrig": false
+					},
+					"Gain_Square": {
+						"gain": 0.2
+					},
+					"Gain_Saw": {
+						"gain": 0.12
+					},
+					"Filter_Figure": {
+						"mode": 0,
+						"cutoff": 1400.0,
+						"resonance": 2.0,
+						"slope": 1,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"ADSR_Filter": {
+						"attack_ms": 1.0,
+						"decay_ms": 140.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 100.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"ADSR_Amp": {
+						"attack_ms": 2.0,
+						"decay_ms": 160.0,
+						"sustain_lvl": 0.3,
+						"release_ms": 120.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Delay_Dotted": {
+						"interval": 416.7,
+						"feedback": 0.35,
+						"mix": 0.22
+					},
+					"Reverb_Room": {
+						"type": 1,
+						"size": 0.45,
+						"decay": 0.4,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.15
+					},
+					"Output_Main": {
+						"volume": 0.8
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			},
+			{
+				"id": 2,
+				"name": "Pendulum",
+				"values": {
+					"Clock_Main": {
+						"rate": 18,
+						"tempo_source": 0,
+						"bpm": 108.0,
+						"swing": 0.0,
+						"gate": 0.5,
+						"run": 0
+					},
+					"Steps_Figure": {
+						"length": 8,
+						"direction": 2,
+						"seed": 1,
+						"values": [
+							0.0,
+							0.17,
+							0.33,
+							0.17,
+							0.5,
+							0.33,
+							0.21,
+							0.42,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0
+						],
+						"gates": [
+							1.0,
+							1.0,
+							0.0,
+							1.0,
+							1.0,
+							0.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0
+						]
+					},
+					"Counter_Bars": {
+						"length": 4,
+						"direction": 0
+					},
+					"Math_Ladder": {
+						"operator": 0,
+						"scale": 0.125,
+						"value": 0.0
+					},
+					"Quantize_Figure": {
+						"input_mode": 0,
+						"range": 2,
+						"low_note": 57,
+						"transpose": 0,
+						"root": 9,
+						"scale": 2
+					},
+					"Oscillator_Square": {
+						"waveform": 1,
+						"transpose": 0.0,
+						"detune": 0.0,
+						"frequency": 0.0,
+						"retrig": false
+					},
+					"Oscillator_Saw": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": 6.0,
+						"frequency": 0.0,
+						"retrig": false
+					},
+					"Gain_Square": {
+						"gain": 0.2
+					},
+					"Gain_Saw": {
+						"gain": 0.12
+					},
+					"Filter_Figure": {
+						"mode": 0,
+						"cutoff": 2200.0,
+						"resonance": 2.0,
+						"slope": 1,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"ADSR_Filter": {
+						"attack_ms": 1.0,
+						"decay_ms": 140.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 100.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"ADSR_Amp": {
+						"attack_ms": 2.0,
+						"decay_ms": 160.0,
+						"sustain_lvl": 0.3,
+						"release_ms": 120.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Delay_Dotted": {
+						"interval": 416.7,
+						"feedback": 0.35,
+						"mix": 0.32
+					},
+					"Reverb_Room": {
+						"type": 1,
+						"size": 0.45,
+						"decay": 0.4,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.15
+					},
+					"Output_Main": {
+						"volume": 0.8
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			}
+		],
+		"excluded": [],
+		"last_id": 2,
+		"morph": {
+			"mode": "ab",
+			"a": 1,
+			"b": 2,
+			"position": 0.0,
+			"corners": [
+				1,
+				2,
+				0,
+				0
+			],
+			"x": 0.0,
+			"y": 0.0,
+			"driver": null
+		}
+	},
+	"preset": {
+		"format": 1,
+		"id": "f3c92e54-1989-55eb-9eb3-142515f8d6b6",
+		"kind": "patch",
+		"name": "Ladder Steps",
+		"author": "Ilario De Angelis",
+		"description": "An eight-step figure in A minor that climbs a scale step each bar for four bars, then starts over: a Counter counts the bars and Math adds them to the Steps line before the quantizer. Snapshot B plays it as a pendulum with wider rungs.",
+		"category": "Arp & Sequence",
+		"tags": [
+			"Bright",
+			"Tempo-synced",
+			"Generative"
+		],
+		"created": "2026-12-02T00:00:00Z",
+		"modified": "2026-12-02T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"Clock_Main": {
+			"type": "NodeClock",
+			"params": {
+				"rate": 18,
+				"tempo_source": 0,
+				"bpm": 108.0,
+				"swing": 0.0,
+				"gate": 0.5,
+				"run": 0
+			},
+			"position_x": 96.0,
+			"position_y": 816.0
+		},
+		"Steps_Figure": {
+			"type": "NodeSteps",
+			"params": {
+				"length": 8,
+				"direction": 0,
+				"seed": 1,
+				"values": [
+					0.0,
+					0.17,
+					0.33,
+					0.17,
+					0.5,
+					0.33,
+					0.21,
+					0.42,
+					0.0,
+					0.0,
+					0.0,
+					0.0,
+					0.0,
+					0.0,
+					0.0,
+					0.0
+				],
+				"gates": [
+					1.0,
+					1.0,
+					0.0,
+					1.0,
+					1.0,
+					0.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0
+				]
+			},
+			"position_x": 528.0,
+			"position_y": 432.0
+		},
+		"Counter_Bars": {
+			"type": "NodeCounter",
+			"params": {
+				"length": 4,
+				"direction": 0
+			},
+			"position_x": 528.0,
+			"position_y": 1200.0
+		},
+		"Math_Ladder": {
+			"type": "NodeMath",
+			"params": {
+				"operator": 0,
+				"scale": 0.0833,
+				"value": 0.0
+			},
+			"position_x": 960.0,
+			"position_y": 816.0
+		},
+		"Quantize_Figure": {
+			"type": "NodeQuantize",
+			"params": {
+				"input_mode": 0,
+				"range": 2,
+				"low_note": 57,
+				"transpose": 0,
+				"root": 9,
+				"scale": 2
+			},
+			"position_x": 1392.0,
+			"position_y": 816.0
+		},
+		"NoteToHz_Figure": {
+			"type": "NodeNoteToHz",
+			"params": {},
+			"position_x": 1824.0,
+			"position_y": 816.0
+		},
+		"Oscillator_Square": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 1,
+				"transpose": 0.0,
+				"detune": 0.0,
+				"frequency": 0.0,
+				"retrig": false
+			},
+			"position_x": 2256.0,
+			"position_y": 816.0
+		},
+		"Oscillator_Saw": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 2,
+				"transpose": 0.0,
+				"detune": 6.0,
+				"frequency": 0.0,
+				"retrig": false
+			},
+			"position_x": 2256.0,
+			"position_y": 1200.0
+		},
+		"Gain_Square": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.2
+			},
+			"position_x": 2688.0,
+			"position_y": 816.0
+		},
+		"Gain_Saw": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.12
+			},
+			"position_x": 2688.0,
+			"position_y": 1200.0
+		},
+		"Filter_Figure": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 0,
+				"cutoff": 1400.0,
+				"resonance": 2.0,
+				"slope": 1,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 3120.0,
+			"position_y": 816.0
+		},
+		"ADSR_Filter": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 1.0,
+				"decay_ms": 140.0,
+				"sustain_lvl": 0.0,
+				"release_ms": 100.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 2688.0,
+			"position_y": 1584.0
+		},
+		"ADSR_Amp": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 2.0,
+				"decay_ms": 160.0,
+				"sustain_lvl": 0.3,
+				"release_ms": 120.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 3552.0,
+			"position_y": 816.0
+		},
+		"Delay_Dotted": {
+			"type": "NodeDelay",
+			"params": {
+				"interval": 416.7,
+				"feedback": 0.35,
+				"mix": 0.22
+			},
+			"position_x": 3984.0,
+			"position_y": 816.0
+		},
+		"Reverb_Room": {
+			"type": "NodeReverb",
+			"params": {
+				"type": 1,
+				"size": 0.45,
+				"decay": 0.4,
+				"diffusion": 0.7,
+				"pre_delay": 20.0,
+				"motion": 0.2,
+				"mix": 0.15
+			},
+			"position_x": 4416.0,
+			"position_y": 816.0
+		},
+		"Output_Main": {
+			"type": "NodeOutput",
+			"params": {
+				"volume": 0.8
+			},
+			"position_x": 4848.0,
+			"position_y": 816.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "Steps_Figure",
+			"from_port": 1,
+			"to_node": "ADSR_Filter",
+			"to_port": 1
+		},
+		{
+			"from_node": "Steps_Figure",
+			"from_port": 1,
+			"to_node": "ADSR_Amp",
+			"to_port": 1
+		},
+		{
+			"from_node": "Clock_Main",
+			"from_port": 0,
+			"to_node": "Steps_Figure",
+			"to_port": 0
+		},
+		{
+			"from_node": "Clock_Main",
+			"from_port": 1,
+			"to_node": "Counter_Bars",
+			"to_port": 0
+		},
+		{
+			"from_node": "Counter_Bars",
+			"from_port": 0,
+			"to_node": "Math_Ladder",
+			"to_port": 0
+		},
+		{
+			"from_node": "Steps_Figure",
+			"from_port": 0,
+			"to_node": "Math_Ladder",
+			"to_port": 1
+		},
+		{
+			"from_node": "Math_Ladder",
+			"from_port": 0,
+			"to_node": "Quantize_Figure",
+			"to_port": 0
+		},
+		{
+			"from_node": "Quantize_Figure",
+			"from_port": 0,
+			"to_node": "NoteToHz_Figure",
+			"to_port": 0
+		},
+		{
+			"from_node": "NoteToHz_Figure",
+			"from_port": 0,
+			"to_node": "Oscillator_Square",
+			"to_port": 0
+		},
+		{
+			"from_node": "NoteToHz_Figure",
+			"from_port": 0,
+			"to_node": "Oscillator_Saw",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Square",
+			"from_port": 0,
+			"to_node": "Gain_Square",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Square",
+			"from_port": 0,
+			"to_node": "Filter_Figure",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Saw",
+			"from_port": 0,
+			"to_node": "Gain_Saw",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Saw",
+			"from_port": 0,
+			"to_node": "Filter_Figure",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Figure",
+			"from_port": 0,
+			"to_node": "ADSR_Amp",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Amp",
+			"from_port": 0,
+			"to_node": "Delay_Dotted",
+			"to_port": 0
+		},
+		{
+			"from_node": "Delay_Dotted",
+			"from_port": 0,
+			"to_node": "Reverb_Room",
+			"to_port": 0
+		},
+		{
+			"from_node": "Reverb_Room",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": [
+		{
+			"id": 1,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "ADSR_Filter",
+			"source_port": 1,
+			"target_node": "Filter_Figure",
+			"target_port": 1,
+			"depth": 2400.0,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": 0.0,
+			"max_value": 2400.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#73c8ff",
+			"label": "pluck",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		}
+	]
+}
