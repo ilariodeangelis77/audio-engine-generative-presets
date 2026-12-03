@@ -28,6 +28,7 @@ Every patch plays as soon as it loads: a Clock node runs it, at the host's tempo
 | Glass Rain | patch | Bell & Mallet | Chance, Clock, Gate Length, Math, Note Out, Quantize, Sample & Hold | Drizzle, Shower | A/B | Patches/Slow Systems |
 | Tide Organ | patch | Drone & Atmosphere | Clock, Counter, Key, Latch, Math, Note to Hz, Quantize, Sample & Hold, Slew, Switch | None |  | Patches/Slow Systems |
 | Weather Vane | patch | FX & Texture | Chance, Clock, Compare, Gate Length, Logic, Sample & Hold, Slew | Calm, Gusts, Rain, Storm | Field | Patches/Slow Systems |
+| Saw Cathedral | patch | Drone & Atmosphere | Chance, Clock, Compare, Counter, Euclid, Gate Length, Key, Latch, Logic, Math, Note Out, Quantize, Sample & Hold, Shift Register, Slew, Steps, Switch | Dawn, Glacier, Aurora, Undertow, Nebula | Field | Patches/Showcase |
 | Coin-Thinned Clock | snippet | Arp & Sequence | Chance, Clock, Gate Length | None |  | Snippets |
 | Key and Quantizer | snippet | Utility | Key, Note to Hz, Quantize | None |  | Snippets |
 | Wandering Control | snippet | Utility | Clock, Sample & Hold, Slew | None |  | Snippets |
@@ -49,8 +50,23 @@ Every patch plays as soon as it loads: a Clock node runs it, at the host's tempo
 - **Glass Rain** (Slow Systems): Sparse glass notes in A Hirajoshi: a coin lets a few triplet sixteenths through, each samples a note and a velocity, and Note Out plays them on eight voices so the long tails ring together. Drizzle or Shower.
 - **Tide Organ** (Slow Systems): A D Dorian drone from a Key node: root, octave and fifth, with a top voice a Switch glides between the sixth and the seventh every two bars (a Latch flipped by a Counter of bars). A slewed random value breathes in the filter and the level.
 - **Weather Vane** (Slow Systems): Wind from filtered noise, gusting with a slewed random value; when the gust passes a Compare threshold, rain starts (a coin on triplet sixteenths), and the strongest gusts bring thunder. Its snapshots are wells in the Lodestone field: Calm, Gusts, Rain and Storm.
+- **Saw Cathedral** (Showcase): The showcase: a whole piece that plays itself. A bank of four written phrases, chosen at random every two bars by coins and a tree of Switches, moves along a D-G-F-A progression over a pedal drone; a gliding four-voice saw pad follows the chords, fast random arpeggios run on eight Note Out voices, bells sing back notes a Shift Register remembers, and a Latch rests the lead every other eight bars. Five Lodestone wells (Dawn, Glacier, Aurora, Undertow, Nebula) slowly change the mode, the arpeggio's speed and the whole sound.
 
-Two patches, Turing Pluck and Weather Vane, are saved in the Lodestone field: open the Field panel from the Snapshots bar and the stone already moves among their snapshots. Turing Pluck and Glass Rain play through Note Out, so their notes get voices and their tails overlap.
+Three patches, Turing Pluck, Weather Vane and Saw Cathedral, are saved in the Lodestone field: open the Field panel from the Snapshots bar and the stone already moves among their snapshots. Turing Pluck, Glass Rain and Saw Cathedral's arpeggio play through Note Out, so their notes get voices and their tails overlap.
+
+## The showcase: Saw Cathedral
+
+One patch of over a hundred modules that uses nearly every generative node at once. Open it and follow the cables:
+
+- **Form.** An eighth-note Clock drives a Counter of sixteen steps: two bars, one phrase. At each phrase's end a Chance node decides whether a new phrase comes; if it does, two Sample & Holds and two Compares make two random bits.
+- **The phrase bank.** Four Steps nodes hold four written phrases (Rise, Call, Fall, Answer), all read at the Counter's step through their Index input. Two trees of three Switches each pick one phrase's notes and gates by the two bits.
+- **Harmony.** A Steps node walks a progression (D, G, F, A) every two bars; a Math node moves the phrase along it, and another makes the chord's root from the Key node's Root. Four Math and Quantize pairs build the chord's root, third, fifth and seventh in whatever mode the Key holds, glided by Slews into four saws (the Oscillator's Note input).
+- **The pedal.** The Key's Root, two octaves down, holds two detuned saws, a fifth and a sine sub.
+- **The arpeggio.** A fast Clock thinned by a Chance moves a Steps node in Random order over chord tones; Math adds the chord's root, Quantize snaps it, and Note Out plays it on eight voices.
+- **The lead.** Quantized and glided, two saws and a square; a Latch flipped every eight bars by a Counter, through Logic, rests it every other eight bars unless the well says it always plays.
+- **Memory bells.** A Shift Register writes the lead's notes as they play; a Chance strikes a bell that sings the note five eighths back, a Quantize holding it while it rings.
+- **Heartbeat and weather.** A Euclid tresillo of soft thumps; a value held every bar and slewed over four seconds breathes in the drone, the pad, the wind and the hall.
+- **The Lodestone field.** Five wells, Dawn (D Dorian, sparse), Glacier (D minor, the progression in random order), Aurora (D Lydian, thirty-second notes, a heartbeat), Undertow (D Phrygian, a pendulum arpeggio, a resonant drone) and Nebula (sparse arpeggio, many bells, a long octave shimmer). The stone drifts among them, so the mode, the arpeggio's speed and density, the filters and the space change slowly on their own. Drag the stone to choose a place.
 
 ## Packs and art
 
@@ -62,6 +78,7 @@ Each folder of `Patches/` is a pack of its own in the browser, with its own art;
 | Clockwork Rhythms | Patches/Clockwork Rhythms | `#ed6335` | 0.72, 0.50 | 40 KiB | 100 KiB |
 | Melody Machines | Patches/Melody Machines | `#4fc4d1` | 0.72, 0.50 | 32 KiB | 72 KiB |
 | Slow Systems | Patches/Slow Systems | `#6fc082` | 0.72, 0.50 | 33 KiB | 86 KiB |
+| Showcase | Patches/Showcase | `#d9645a` | 0.72, 0.50 | 56 KiB | 151 KiB |
 
 ## Licence
 

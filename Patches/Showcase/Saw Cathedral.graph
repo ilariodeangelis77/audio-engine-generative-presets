@@ -1,0 +1,6889 @@
+{
+	"version": 1,
+	"max_voices": 8,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"snapshots": {
+		"format": 1,
+		"list": [
+			{
+				"id": 1,
+				"name": "Dawn",
+				"values": {
+					"Clock_Pulse": {
+						"rate": 15,
+						"tempo_source": 0,
+						"bpm": 88.0,
+						"swing": 0.0,
+						"gate": 0.6,
+						"run": 0
+					},
+					"Counter_Phrase": {
+						"length": 16,
+						"direction": 0
+					},
+					"Chance_NewPhrase": {
+						"chance": 0.6,
+						"mode": 0,
+						"seed": 71
+					},
+					"SampleHold_PickLow": {
+						"mode": 0,
+						"polarity": 0,
+						"seed": 73
+					},
+					"SampleHold_PickHigh": {
+						"mode": 0,
+						"polarity": 0,
+						"seed": 79
+					},
+					"Compare_PickLow": {
+						"operator": 0,
+						"threshold": 0.5,
+						"window": 0.05,
+						"hysteresis": 0.0
+					},
+					"Compare_PickHigh": {
+						"operator": 0,
+						"threshold": 0.5,
+						"window": 0.05,
+						"hysteresis": 0.0
+					},
+					"Counter_Section": {
+						"length": 4,
+						"direction": 0
+					},
+					"Latch_Section": {
+						"mode": 0
+					},
+					"Math_LeadAlways": {
+						"operator": 0,
+						"scale": 1.0,
+						"value": 0.0
+					},
+					"Logic_LeadOn": {
+						"operator": 1
+					},
+					"Steps_Rise": {
+						"length": 16,
+						"direction": 0,
+						"seed": 1,
+						"values": [
+							0.0,
+							0.0,
+							0.2916666666666667,
+							0.2916666666666667,
+							0.5,
+							0.5,
+							0.5833333333333334,
+							0.5833333333333334,
+							0.625,
+							0.5833333333333334,
+							0.5,
+							0.5,
+							0.4166666666666667,
+							0.4166666666666667,
+							0.4166666666666667,
+							0.4166666666666667
+						],
+						"gates": [
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							1.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							0.0,
+							0.0
+						]
+					},
+					"Steps_Call": {
+						"length": 16,
+						"direction": 0,
+						"seed": 1,
+						"values": [
+							0.5,
+							0.5,
+							0.5,
+							0.4166666666666667,
+							0.2916666666666667,
+							0.2916666666666667,
+							0.20833333333333334,
+							0.20833333333333334,
+							0.2916666666666667,
+							0.2916666666666667,
+							0.2916666666666667,
+							0.2916666666666667,
+							0.125,
+							0.08333333333333333,
+							0.0,
+							0.0
+						],
+						"gates": [
+							1.0,
+							0.0,
+							0.0,
+							1.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							0.0,
+							0.0,
+							1.0,
+							1.0,
+							1.0,
+							0.0
+						]
+					},
+					"Steps_Fall": {
+						"length": 16,
+						"direction": 0,
+						"seed": 1,
+						"values": [
+							0.7083333333333334,
+							0.625,
+							0.5833333333333334,
+							0.5833333333333334,
+							0.5,
+							0.5,
+							0.4166666666666667,
+							0.4166666666666667,
+							0.375,
+							0.375,
+							0.2916666666666667,
+							0.2916666666666667,
+							0.2916666666666667,
+							0.2916666666666667,
+							0.20833333333333334,
+							0.20833333333333334
+						],
+						"gates": [
+							1.0,
+							1.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							0.0,
+							0.0,
+							1.0,
+							0.0
+						]
+					},
+					"Steps_Answer": {
+						"length": 16,
+						"direction": 0,
+						"seed": 1,
+						"values": [
+							0.2916666666666667,
+							0.2916666666666667,
+							0.4166666666666667,
+							0.4166666666666667,
+							0.2916666666666667,
+							0.2916666666666667,
+							0.125,
+							0.125,
+							0.20833333333333334,
+							0.20833333333333334,
+							0.20833333333333334,
+							0.08333333333333333,
+							0.0,
+							0.0,
+							0.0,
+							0.0
+						],
+						"gates": [
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							0.0,
+							1.0,
+							1.0,
+							0.0,
+							0.0,
+							0.0
+						]
+					},
+					"Switch_ValueLow": {
+						"fade_ms": 0.0
+					},
+					"Switch_ValueHigh": {
+						"fade_ms": 0.0
+					},
+					"Switch_Value": {
+						"fade_ms": 0.0
+					},
+					"Switch_GateLow": {
+						"fade_ms": 0.0
+					},
+					"Switch_GateHigh": {
+						"fade_ms": 0.0
+					},
+					"Switch_Gate": {
+						"fade_ms": 0.0
+					},
+					"Key_Main": {
+						"root": 2,
+						"scale": 4,
+						"octave": 3
+					},
+					"Steps_Progression": {
+						"length": 4,
+						"direction": 0,
+						"seed": 1,
+						"values": [
+							0.0,
+							0.20833333333333334,
+							0.125,
+							0.2916666666666667,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0
+						],
+						"gates": [
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0
+						]
+					},
+					"Math_Transpose": {
+						"operator": 0,
+						"scale": 1.0,
+						"value": 0.0
+					},
+					"Math_ChordRoot": {
+						"operator": 0,
+						"scale": 24.0,
+						"value": 0.0
+					},
+					"Quantize_Lead": {
+						"input_mode": 0,
+						"range": 2,
+						"low_note": 62,
+						"transpose": 0,
+						"root": 0,
+						"scale": 3
+					},
+					"Slew_Glide": {
+						"rise_ms": 45.0,
+						"fall_ms": 45.0,
+						"shape": 1
+					},
+					"Logic_LeadGate": {
+						"operator": 0
+					},
+					"Oscillator_LeadA": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": -7.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Oscillator_LeadB": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": 7.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Oscillator_LeadSub": {
+						"waveform": 1,
+						"transpose": -12.0,
+						"detune": 0.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Gain_LeadA": {
+						"gain": 0.2
+					},
+					"Gain_LeadB": {
+						"gain": 0.2
+					},
+					"Gain_LeadSub": {
+						"gain": 0.07
+					},
+					"Filter_Lead": {
+						"mode": 0,
+						"cutoff": 1300.0,
+						"resonance": 1.4,
+						"slope": 1,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"ADSR_LeadFilter": {
+						"attack_ms": 5.0,
+						"decay_ms": 700.0,
+						"sustain_lvl": 0.2,
+						"release_ms": 800.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"ADSR_Lead": {
+						"attack_ms": 8.0,
+						"decay_ms": 600.0,
+						"sustain_lvl": 0.6,
+						"release_ms": 900.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Gain_Lead": {
+						"gain": 0.55
+					},
+					"ShiftRegister_Memory": {
+						"length": 8,
+						"start": 1,
+						"seed": 83
+					},
+					"Chance_Bell": {
+						"chance": 0.1,
+						"mode": 0,
+						"seed": 89
+					},
+					"GateLength_Bell": {
+						"length_ms": 25.0,
+						"retrigger": 0
+					},
+					"Quantize_Bell": {
+						"input_mode": 0,
+						"range": 2,
+						"low_note": 74,
+						"transpose": 0,
+						"root": 0,
+						"scale": 3
+					},
+					"Oscillator_Bell": {
+						"waveform": 0,
+						"transpose": 0.0,
+						"detune": 0.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Oscillator_BellPartial": {
+						"waveform": 0,
+						"transpose": 17.58,
+						"detune": 0.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Gain_BellPartial": {
+						"gain": 0.3
+					},
+					"ADSR_Bell": {
+						"attack_ms": 1.0,
+						"decay_ms": 2600.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 2600.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Gain_Bell": {
+						"gain": 0.22
+					},
+					"Filter_Pad": {
+						"mode": 0,
+						"cutoff": 1000.0,
+						"resonance": 0.9,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Gain_Pad": {
+						"gain": 0.14
+					},
+					"Quantize_PadRoot": {
+						"input_mode": 1,
+						"range": 1,
+						"low_note": 0,
+						"transpose": 0,
+						"root": 0,
+						"scale": 3
+					},
+					"Slew_PadRoot": {
+						"rise_ms": 260.0,
+						"fall_ms": 260.0,
+						"shape": 1
+					},
+					"Oscillator_PadRoot": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": -9.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Math_PadThird": {
+						"operator": 0,
+						"scale": 1.0,
+						"value": 3.5
+					},
+					"Quantize_PadThird": {
+						"input_mode": 1,
+						"range": 1,
+						"low_note": 0,
+						"transpose": 0,
+						"root": 0,
+						"scale": 3
+					},
+					"Slew_PadThird": {
+						"rise_ms": 260.0,
+						"fall_ms": 260.0,
+						"shape": 1
+					},
+					"Oscillator_PadThird": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": -3.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Math_PadFifth": {
+						"operator": 0,
+						"scale": 1.0,
+						"value": 7.0
+					},
+					"Quantize_PadFifth": {
+						"input_mode": 1,
+						"range": 1,
+						"low_note": 0,
+						"transpose": 0,
+						"root": 0,
+						"scale": 3
+					},
+					"Slew_PadFifth": {
+						"rise_ms": 260.0,
+						"fall_ms": 260.0,
+						"shape": 1
+					},
+					"Oscillator_PadFifth": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": 4.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Math_PadSeventh": {
+						"operator": 0,
+						"scale": 1.0,
+						"value": 10.5
+					},
+					"Quantize_PadSeventh": {
+						"input_mode": 1,
+						"range": 1,
+						"low_note": 0,
+						"transpose": 0,
+						"root": 0,
+						"scale": 3
+					},
+					"Slew_PadSeventh": {
+						"rise_ms": 260.0,
+						"fall_ms": 260.0,
+						"shape": 1
+					},
+					"Oscillator_PadSeventh": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": 10.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Filter_Drone": {
+						"mode": 0,
+						"cutoff": 450.0,
+						"resonance": 0.8,
+						"slope": 1,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Gain_Drone": {
+						"gain": 0.9
+					},
+					"Oscillator_DroneLow": {
+						"waveform": 2,
+						"transpose": -12.0,
+						"detune": -6.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Gain_DroneLow": {
+						"gain": 0.16
+					},
+					"Oscillator_DroneLowWide": {
+						"waveform": 2,
+						"transpose": -12.0,
+						"detune": 6.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Gain_DroneLowWide": {
+						"gain": 0.16
+					},
+					"Oscillator_DroneFifth": {
+						"waveform": 2,
+						"transpose": -5.0,
+						"detune": 2.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Gain_DroneFifth": {
+						"gain": 0.09
+					},
+					"Oscillator_DroneSub": {
+						"waveform": 0,
+						"transpose": -24.0,
+						"detune": 0.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Gain_DroneSub": {
+						"gain": 0.24
+					},
+					"LFO_Beat": {
+						"frequency": 0.07,
+						"waveform": 0,
+						"polarity": 0,
+						"range_mode": 0,
+						"mode": 0,
+						"rate_mode": 0,
+						"trigger_mode": 0,
+						"phase_offset": 0.0,
+						"output_scale": 1.0,
+						"sync_division_beats": 1.0
+					},
+					"SampleHold_Weather": {
+						"mode": 0,
+						"polarity": 0,
+						"seed": 97
+					},
+					"Slew_Weather": {
+						"rise_ms": 4000.0,
+						"fall_ms": 4000.0,
+						"shape": 1
+					},
+					"Noise_Wind": {
+						"color": -0.3
+					},
+					"Filter_Wind": {
+						"mode": 2,
+						"cutoff": 700.0,
+						"resonance": 1.5,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Gain_Wind": {
+						"gain": 0.08
+					},
+					"Clock_Arp": {
+						"rate": 20,
+						"tempo_source": 0,
+						"bpm": 88.0,
+						"swing": 0.0,
+						"gate": 0.4,
+						"run": 0
+					},
+					"Chance_Arp": {
+						"chance": 0.3,
+						"mode": 0,
+						"seed": 101
+					},
+					"Steps_ArpShape": {
+						"length": 8,
+						"direction": 3,
+						"seed": 103,
+						"values": [
+							0.3333333333333333,
+							0.4305555555555556,
+							0.5277777777777778,
+							0.625,
+							0.6666666666666666,
+							0.7638888888888888,
+							0.8611111111111112,
+							1.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0
+						],
+						"gates": [
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0
+						]
+					},
+					"Math_ArpNote": {
+						"operator": 0,
+						"scale": 36.0,
+						"value": 0.0
+					},
+					"Quantize_Arp": {
+						"input_mode": 1,
+						"range": 1,
+						"low_note": 0,
+						"transpose": 0,
+						"root": 0,
+						"scale": 3
+					},
+					"GateLength_Arp": {
+						"length_ms": 40.0,
+						"retrigger": 0
+					},
+					"NoteOut_Arp": {
+						"velocity": 0.8,
+						"channel": 1
+					},
+					"Oscillator_ArpA": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": -8.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_ArpB": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": 8.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_ArpOctave": {
+						"waveform": 1,
+						"transpose": -12.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Gain_ArpA": {
+						"gain": 0.16
+					},
+					"Gain_ArpB": {
+						"gain": 0.16
+					},
+					"Gain_ArpOctave": {
+						"gain": 0.05
+					},
+					"Filter_Arp": {
+						"mode": 0,
+						"cutoff": 900.0,
+						"resonance": 1.8,
+						"slope": 1,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"ADSR_ArpFilter": {
+						"attack_ms": 1.0,
+						"decay_ms": 140.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 120.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"ADSR_Arp": {
+						"attack_ms": 1.0,
+						"decay_ms": 230.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 200.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Gain_Arp": {
+						"gain": 0.5
+					},
+					"Euclid_Heart": {
+						"hits": 3,
+						"steps": 8,
+						"rotate": 0
+					},
+					"GateLength_Heart": {
+						"length_ms": 30.0,
+						"retrigger": 0
+					},
+					"Oscillator_Heart": {
+						"waveform": 0,
+						"transpose": 0.0,
+						"detune": 0.0,
+						"frequency": 44.0,
+						"retrig": false
+					},
+					"ADSR_HeartPitch": {
+						"attack_ms": 0.5,
+						"decay_ms": 60.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 30.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"ADSR_Heart": {
+						"attack_ms": 2.0,
+						"decay_ms": 320.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 120.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Gain_Heart": {
+						"gain": 0.0
+					},
+					"Delay_Arp": {
+						"interval": 511.4,
+						"feedback": 0.45,
+						"mix": 0.3
+					},
+					"Delay_Lead": {
+						"interval": 681.8,
+						"feedback": 0.5,
+						"mix": 0.28
+					},
+					"Chorus_Wide": {
+						"rate_hz": 0.18,
+						"depth_ms": 4.0,
+						"delay_ms": 14.0,
+						"mix": 0.35,
+						"feedback": 0.0
+					},
+					"Reverb_Cathedral": {
+						"type": 2,
+						"size": 0.95,
+						"decay": 0.9,
+						"diffusion": 0.7,
+						"pre_delay": 40.0,
+						"motion": 0.35,
+						"mix": 0.32
+					},
+					"PitchShifter_Shimmer": {
+						"pitch": 12.0,
+						"grain": 90.0,
+						"smooth": 0.75,
+						"drift": 0.3,
+						"formant": 0.0,
+						"mix": 0.05
+					},
+					"Stereo_Wide": {
+						"mid_gain": 0.0,
+						"side_gain": 2.0,
+						"pan": 0.0
+					},
+					"Output_Main": {
+						"volume": 0.8
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			},
+			{
+				"id": 2,
+				"name": "Glacier",
+				"values": {
+					"Clock_Pulse": {
+						"rate": 15,
+						"tempo_source": 0,
+						"bpm": 88.0,
+						"swing": 0.0,
+						"gate": 0.6,
+						"run": 0
+					},
+					"Counter_Phrase": {
+						"length": 16,
+						"direction": 0
+					},
+					"Chance_NewPhrase": {
+						"chance": 0.5,
+						"mode": 0,
+						"seed": 71
+					},
+					"SampleHold_PickLow": {
+						"mode": 0,
+						"polarity": 0,
+						"seed": 73
+					},
+					"SampleHold_PickHigh": {
+						"mode": 0,
+						"polarity": 0,
+						"seed": 79
+					},
+					"Compare_PickLow": {
+						"operator": 0,
+						"threshold": 0.5,
+						"window": 0.05,
+						"hysteresis": 0.0
+					},
+					"Compare_PickHigh": {
+						"operator": 0,
+						"threshold": 0.5,
+						"window": 0.05,
+						"hysteresis": 0.0
+					},
+					"Counter_Section": {
+						"length": 4,
+						"direction": 0
+					},
+					"Latch_Section": {
+						"mode": 0
+					},
+					"Math_LeadAlways": {
+						"operator": 0,
+						"scale": 1.0,
+						"value": 1.0
+					},
+					"Logic_LeadOn": {
+						"operator": 1
+					},
+					"Steps_Rise": {
+						"length": 16,
+						"direction": 0,
+						"seed": 1,
+						"values": [
+							0.0,
+							0.0,
+							0.2916666666666667,
+							0.2916666666666667,
+							0.5,
+							0.5,
+							0.5833333333333334,
+							0.5833333333333334,
+							0.625,
+							0.5833333333333334,
+							0.5,
+							0.5,
+							0.4166666666666667,
+							0.4166666666666667,
+							0.4166666666666667,
+							0.4166666666666667
+						],
+						"gates": [
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							1.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							0.0,
+							0.0
+						]
+					},
+					"Steps_Call": {
+						"length": 16,
+						"direction": 0,
+						"seed": 1,
+						"values": [
+							0.5,
+							0.5,
+							0.5,
+							0.4166666666666667,
+							0.2916666666666667,
+							0.2916666666666667,
+							0.20833333333333334,
+							0.20833333333333334,
+							0.2916666666666667,
+							0.2916666666666667,
+							0.2916666666666667,
+							0.2916666666666667,
+							0.125,
+							0.08333333333333333,
+							0.0,
+							0.0
+						],
+						"gates": [
+							1.0,
+							0.0,
+							0.0,
+							1.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							0.0,
+							0.0,
+							1.0,
+							1.0,
+							1.0,
+							0.0
+						]
+					},
+					"Steps_Fall": {
+						"length": 16,
+						"direction": 0,
+						"seed": 1,
+						"values": [
+							0.7083333333333334,
+							0.625,
+							0.5833333333333334,
+							0.5833333333333334,
+							0.5,
+							0.5,
+							0.4166666666666667,
+							0.4166666666666667,
+							0.375,
+							0.375,
+							0.2916666666666667,
+							0.2916666666666667,
+							0.2916666666666667,
+							0.2916666666666667,
+							0.20833333333333334,
+							0.20833333333333334
+						],
+						"gates": [
+							1.0,
+							1.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							0.0,
+							0.0,
+							1.0,
+							0.0
+						]
+					},
+					"Steps_Answer": {
+						"length": 16,
+						"direction": 0,
+						"seed": 1,
+						"values": [
+							0.2916666666666667,
+							0.2916666666666667,
+							0.4166666666666667,
+							0.4166666666666667,
+							0.2916666666666667,
+							0.2916666666666667,
+							0.125,
+							0.125,
+							0.20833333333333334,
+							0.20833333333333334,
+							0.20833333333333334,
+							0.08333333333333333,
+							0.0,
+							0.0,
+							0.0,
+							0.0
+						],
+						"gates": [
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							0.0,
+							1.0,
+							1.0,
+							0.0,
+							0.0,
+							0.0
+						]
+					},
+					"Switch_ValueLow": {
+						"fade_ms": 0.0
+					},
+					"Switch_ValueHigh": {
+						"fade_ms": 0.0
+					},
+					"Switch_Value": {
+						"fade_ms": 0.0
+					},
+					"Switch_GateLow": {
+						"fade_ms": 0.0
+					},
+					"Switch_GateHigh": {
+						"fade_ms": 0.0
+					},
+					"Switch_Gate": {
+						"fade_ms": 0.0
+					},
+					"Key_Main": {
+						"root": 2,
+						"scale": 2,
+						"octave": 3
+					},
+					"Steps_Progression": {
+						"length": 4,
+						"direction": 3,
+						"seed": 1,
+						"values": [
+							0.0,
+							0.20833333333333334,
+							0.125,
+							0.2916666666666667,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0
+						],
+						"gates": [
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0
+						]
+					},
+					"Math_Transpose": {
+						"operator": 0,
+						"scale": 1.0,
+						"value": 0.0
+					},
+					"Math_ChordRoot": {
+						"operator": 0,
+						"scale": 24.0,
+						"value": 0.0
+					},
+					"Quantize_Lead": {
+						"input_mode": 0,
+						"range": 2,
+						"low_note": 62,
+						"transpose": 0,
+						"root": 0,
+						"scale": 3
+					},
+					"Slew_Glide": {
+						"rise_ms": 45.0,
+						"fall_ms": 45.0,
+						"shape": 1
+					},
+					"Logic_LeadGate": {
+						"operator": 0
+					},
+					"Oscillator_LeadA": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": -7.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Oscillator_LeadB": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": 7.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Oscillator_LeadSub": {
+						"waveform": 1,
+						"transpose": -12.0,
+						"detune": 0.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Gain_LeadA": {
+						"gain": 0.2
+					},
+					"Gain_LeadB": {
+						"gain": 0.2
+					},
+					"Gain_LeadSub": {
+						"gain": 0.07
+					},
+					"Filter_Lead": {
+						"mode": 0,
+						"cutoff": 1300.0,
+						"resonance": 1.4,
+						"slope": 1,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"ADSR_LeadFilter": {
+						"attack_ms": 5.0,
+						"decay_ms": 700.0,
+						"sustain_lvl": 0.2,
+						"release_ms": 800.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"ADSR_Lead": {
+						"attack_ms": 8.0,
+						"decay_ms": 600.0,
+						"sustain_lvl": 0.6,
+						"release_ms": 900.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Gain_Lead": {
+						"gain": 0.55
+					},
+					"ShiftRegister_Memory": {
+						"length": 8,
+						"start": 1,
+						"seed": 83
+					},
+					"Chance_Bell": {
+						"chance": 0.15,
+						"mode": 0,
+						"seed": 89
+					},
+					"GateLength_Bell": {
+						"length_ms": 25.0,
+						"retrigger": 0
+					},
+					"Quantize_Bell": {
+						"input_mode": 0,
+						"range": 2,
+						"low_note": 74,
+						"transpose": 0,
+						"root": 0,
+						"scale": 3
+					},
+					"Oscillator_Bell": {
+						"waveform": 0,
+						"transpose": 0.0,
+						"detune": 0.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Oscillator_BellPartial": {
+						"waveform": 0,
+						"transpose": 17.58,
+						"detune": 0.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Gain_BellPartial": {
+						"gain": 0.3
+					},
+					"ADSR_Bell": {
+						"attack_ms": 1.0,
+						"decay_ms": 2600.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 2600.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Gain_Bell": {
+						"gain": 0.22
+					},
+					"Filter_Pad": {
+						"mode": 0,
+						"cutoff": 1300.0,
+						"resonance": 0.9,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Gain_Pad": {
+						"gain": 0.17
+					},
+					"Quantize_PadRoot": {
+						"input_mode": 1,
+						"range": 1,
+						"low_note": 0,
+						"transpose": 0,
+						"root": 0,
+						"scale": 3
+					},
+					"Slew_PadRoot": {
+						"rise_ms": 260.0,
+						"fall_ms": 260.0,
+						"shape": 1
+					},
+					"Oscillator_PadRoot": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": -9.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Math_PadThird": {
+						"operator": 0,
+						"scale": 1.0,
+						"value": 3.5
+					},
+					"Quantize_PadThird": {
+						"input_mode": 1,
+						"range": 1,
+						"low_note": 0,
+						"transpose": 0,
+						"root": 0,
+						"scale": 3
+					},
+					"Slew_PadThird": {
+						"rise_ms": 260.0,
+						"fall_ms": 260.0,
+						"shape": 1
+					},
+					"Oscillator_PadThird": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": -3.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Math_PadFifth": {
+						"operator": 0,
+						"scale": 1.0,
+						"value": 7.0
+					},
+					"Quantize_PadFifth": {
+						"input_mode": 1,
+						"range": 1,
+						"low_note": 0,
+						"transpose": 0,
+						"root": 0,
+						"scale": 3
+					},
+					"Slew_PadFifth": {
+						"rise_ms": 260.0,
+						"fall_ms": 260.0,
+						"shape": 1
+					},
+					"Oscillator_PadFifth": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": 4.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Math_PadSeventh": {
+						"operator": 0,
+						"scale": 1.0,
+						"value": 10.5
+					},
+					"Quantize_PadSeventh": {
+						"input_mode": 1,
+						"range": 1,
+						"low_note": 0,
+						"transpose": 0,
+						"root": 0,
+						"scale": 3
+					},
+					"Slew_PadSeventh": {
+						"rise_ms": 260.0,
+						"fall_ms": 260.0,
+						"shape": 1
+					},
+					"Oscillator_PadSeventh": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": 10.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Filter_Drone": {
+						"mode": 0,
+						"cutoff": 350.0,
+						"resonance": 0.6,
+						"slope": 1,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Gain_Drone": {
+						"gain": 0.9
+					},
+					"Oscillator_DroneLow": {
+						"waveform": 2,
+						"transpose": -12.0,
+						"detune": -6.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Gain_DroneLow": {
+						"gain": 0.16
+					},
+					"Oscillator_DroneLowWide": {
+						"waveform": 2,
+						"transpose": -12.0,
+						"detune": 6.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Gain_DroneLowWide": {
+						"gain": 0.16
+					},
+					"Oscillator_DroneFifth": {
+						"waveform": 2,
+						"transpose": -5.0,
+						"detune": 2.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Gain_DroneFifth": {
+						"gain": 0.09
+					},
+					"Oscillator_DroneSub": {
+						"waveform": 0,
+						"transpose": -24.0,
+						"detune": 0.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Gain_DroneSub": {
+						"gain": 0.24
+					},
+					"LFO_Beat": {
+						"frequency": 0.07,
+						"waveform": 0,
+						"polarity": 0,
+						"range_mode": 0,
+						"mode": 0,
+						"rate_mode": 0,
+						"trigger_mode": 0,
+						"phase_offset": 0.0,
+						"output_scale": 1.0,
+						"sync_division_beats": 1.0
+					},
+					"SampleHold_Weather": {
+						"mode": 0,
+						"polarity": 0,
+						"seed": 97
+					},
+					"Slew_Weather": {
+						"rise_ms": 4000.0,
+						"fall_ms": 4000.0,
+						"shape": 1
+					},
+					"Noise_Wind": {
+						"color": -0.3
+					},
+					"Filter_Wind": {
+						"mode": 2,
+						"cutoff": 700.0,
+						"resonance": 1.5,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Gain_Wind": {
+						"gain": 0.14
+					},
+					"Clock_Arp": {
+						"rate": 20,
+						"tempo_source": 0,
+						"bpm": 88.0,
+						"swing": 0.0,
+						"gate": 0.4,
+						"run": 0
+					},
+					"Chance_Arp": {
+						"chance": 0.55,
+						"mode": 0,
+						"seed": 101
+					},
+					"Steps_ArpShape": {
+						"length": 8,
+						"direction": 3,
+						"seed": 103,
+						"values": [
+							0.3333333333333333,
+							0.4305555555555556,
+							0.5277777777777778,
+							0.625,
+							0.6666666666666666,
+							0.7638888888888888,
+							0.8611111111111112,
+							1.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0
+						],
+						"gates": [
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0
+						]
+					},
+					"Math_ArpNote": {
+						"operator": 0,
+						"scale": 36.0,
+						"value": 0.0
+					},
+					"Quantize_Arp": {
+						"input_mode": 1,
+						"range": 1,
+						"low_note": 0,
+						"transpose": 0,
+						"root": 0,
+						"scale": 3
+					},
+					"GateLength_Arp": {
+						"length_ms": 40.0,
+						"retrigger": 0
+					},
+					"NoteOut_Arp": {
+						"velocity": 0.8,
+						"channel": 1
+					},
+					"Oscillator_ArpA": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": -8.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_ArpB": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": 8.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_ArpOctave": {
+						"waveform": 1,
+						"transpose": -12.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Gain_ArpA": {
+						"gain": 0.16
+					},
+					"Gain_ArpB": {
+						"gain": 0.16
+					},
+					"Gain_ArpOctave": {
+						"gain": 0.05
+					},
+					"Filter_Arp": {
+						"mode": 0,
+						"cutoff": 1300.0,
+						"resonance": 1.8,
+						"slope": 1,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"ADSR_ArpFilter": {
+						"attack_ms": 1.0,
+						"decay_ms": 140.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 120.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"ADSR_Arp": {
+						"attack_ms": 1.0,
+						"decay_ms": 230.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 200.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Gain_Arp": {
+						"gain": 0.5
+					},
+					"Euclid_Heart": {
+						"hits": 3,
+						"steps": 8,
+						"rotate": 0
+					},
+					"GateLength_Heart": {
+						"length_ms": 30.0,
+						"retrigger": 0
+					},
+					"Oscillator_Heart": {
+						"waveform": 0,
+						"transpose": 0.0,
+						"detune": 0.0,
+						"frequency": 44.0,
+						"retrig": false
+					},
+					"ADSR_HeartPitch": {
+						"attack_ms": 0.5,
+						"decay_ms": 60.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 30.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"ADSR_Heart": {
+						"attack_ms": 2.0,
+						"decay_ms": 320.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 120.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Gain_Heart": {
+						"gain": 0.0
+					},
+					"Delay_Arp": {
+						"interval": 511.4,
+						"feedback": 0.55,
+						"mix": 0.3
+					},
+					"Delay_Lead": {
+						"interval": 681.8,
+						"feedback": 0.5,
+						"mix": 0.28
+					},
+					"Chorus_Wide": {
+						"rate_hz": 0.18,
+						"depth_ms": 4.0,
+						"delay_ms": 14.0,
+						"mix": 0.35,
+						"feedback": 0.0
+					},
+					"Reverb_Cathedral": {
+						"type": 2,
+						"size": 0.95,
+						"decay": 0.9,
+						"diffusion": 0.7,
+						"pre_delay": 40.0,
+						"motion": 0.35,
+						"mix": 0.38
+					},
+					"PitchShifter_Shimmer": {
+						"pitch": 12.0,
+						"grain": 90.0,
+						"smooth": 0.75,
+						"drift": 0.3,
+						"formant": 0.0,
+						"mix": 0.12
+					},
+					"Stereo_Wide": {
+						"mid_gain": 0.0,
+						"side_gain": 2.0,
+						"pan": 0.0
+					},
+					"Output_Main": {
+						"volume": 0.8
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			},
+			{
+				"id": 3,
+				"name": "Aurora",
+				"values": {
+					"Clock_Pulse": {
+						"rate": 15,
+						"tempo_source": 0,
+						"bpm": 88.0,
+						"swing": 0.0,
+						"gate": 0.6,
+						"run": 0
+					},
+					"Counter_Phrase": {
+						"length": 16,
+						"direction": 0
+					},
+					"Chance_NewPhrase": {
+						"chance": 0.8,
+						"mode": 0,
+						"seed": 71
+					},
+					"SampleHold_PickLow": {
+						"mode": 0,
+						"polarity": 0,
+						"seed": 73
+					},
+					"SampleHold_PickHigh": {
+						"mode": 0,
+						"polarity": 0,
+						"seed": 79
+					},
+					"Compare_PickLow": {
+						"operator": 0,
+						"threshold": 0.5,
+						"window": 0.05,
+						"hysteresis": 0.0
+					},
+					"Compare_PickHigh": {
+						"operator": 0,
+						"threshold": 0.5,
+						"window": 0.05,
+						"hysteresis": 0.0
+					},
+					"Counter_Section": {
+						"length": 4,
+						"direction": 0
+					},
+					"Latch_Section": {
+						"mode": 0
+					},
+					"Math_LeadAlways": {
+						"operator": 0,
+						"scale": 1.0,
+						"value": 1.0
+					},
+					"Logic_LeadOn": {
+						"operator": 1
+					},
+					"Steps_Rise": {
+						"length": 16,
+						"direction": 0,
+						"seed": 1,
+						"values": [
+							0.0,
+							0.0,
+							0.2916666666666667,
+							0.2916666666666667,
+							0.5,
+							0.5,
+							0.5833333333333334,
+							0.5833333333333334,
+							0.625,
+							0.5833333333333334,
+							0.5,
+							0.5,
+							0.4166666666666667,
+							0.4166666666666667,
+							0.4166666666666667,
+							0.4166666666666667
+						],
+						"gates": [
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							1.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							0.0,
+							0.0
+						]
+					},
+					"Steps_Call": {
+						"length": 16,
+						"direction": 0,
+						"seed": 1,
+						"values": [
+							0.5,
+							0.5,
+							0.5,
+							0.4166666666666667,
+							0.2916666666666667,
+							0.2916666666666667,
+							0.20833333333333334,
+							0.20833333333333334,
+							0.2916666666666667,
+							0.2916666666666667,
+							0.2916666666666667,
+							0.2916666666666667,
+							0.125,
+							0.08333333333333333,
+							0.0,
+							0.0
+						],
+						"gates": [
+							1.0,
+							0.0,
+							0.0,
+							1.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							0.0,
+							0.0,
+							1.0,
+							1.0,
+							1.0,
+							0.0
+						]
+					},
+					"Steps_Fall": {
+						"length": 16,
+						"direction": 0,
+						"seed": 1,
+						"values": [
+							0.7083333333333334,
+							0.625,
+							0.5833333333333334,
+							0.5833333333333334,
+							0.5,
+							0.5,
+							0.4166666666666667,
+							0.4166666666666667,
+							0.375,
+							0.375,
+							0.2916666666666667,
+							0.2916666666666667,
+							0.2916666666666667,
+							0.2916666666666667,
+							0.20833333333333334,
+							0.20833333333333334
+						],
+						"gates": [
+							1.0,
+							1.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							0.0,
+							0.0,
+							1.0,
+							0.0
+						]
+					},
+					"Steps_Answer": {
+						"length": 16,
+						"direction": 0,
+						"seed": 1,
+						"values": [
+							0.2916666666666667,
+							0.2916666666666667,
+							0.4166666666666667,
+							0.4166666666666667,
+							0.2916666666666667,
+							0.2916666666666667,
+							0.125,
+							0.125,
+							0.20833333333333334,
+							0.20833333333333334,
+							0.20833333333333334,
+							0.08333333333333333,
+							0.0,
+							0.0,
+							0.0,
+							0.0
+						],
+						"gates": [
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							0.0,
+							1.0,
+							1.0,
+							0.0,
+							0.0,
+							0.0
+						]
+					},
+					"Switch_ValueLow": {
+						"fade_ms": 0.0
+					},
+					"Switch_ValueHigh": {
+						"fade_ms": 0.0
+					},
+					"Switch_Value": {
+						"fade_ms": 0.0
+					},
+					"Switch_GateLow": {
+						"fade_ms": 0.0
+					},
+					"Switch_GateHigh": {
+						"fade_ms": 0.0
+					},
+					"Switch_Gate": {
+						"fade_ms": 0.0
+					},
+					"Key_Main": {
+						"root": 2,
+						"scale": 7,
+						"octave": 3
+					},
+					"Steps_Progression": {
+						"length": 4,
+						"direction": 0,
+						"seed": 1,
+						"values": [
+							0.0,
+							0.20833333333333334,
+							0.125,
+							0.2916666666666667,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0
+						],
+						"gates": [
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0
+						]
+					},
+					"Math_Transpose": {
+						"operator": 0,
+						"scale": 1.0,
+						"value": 0.0
+					},
+					"Math_ChordRoot": {
+						"operator": 0,
+						"scale": 24.0,
+						"value": 0.0
+					},
+					"Quantize_Lead": {
+						"input_mode": 0,
+						"range": 2,
+						"low_note": 62,
+						"transpose": 0,
+						"root": 0,
+						"scale": 3
+					},
+					"Slew_Glide": {
+						"rise_ms": 45.0,
+						"fall_ms": 45.0,
+						"shape": 1
+					},
+					"Logic_LeadGate": {
+						"operator": 0
+					},
+					"Oscillator_LeadA": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": -7.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Oscillator_LeadB": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": 7.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Oscillator_LeadSub": {
+						"waveform": 1,
+						"transpose": -12.0,
+						"detune": 0.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Gain_LeadA": {
+						"gain": 0.2
+					},
+					"Gain_LeadB": {
+						"gain": 0.2
+					},
+					"Gain_LeadSub": {
+						"gain": 0.07
+					},
+					"Filter_Lead": {
+						"mode": 0,
+						"cutoff": 1300.0,
+						"resonance": 1.4,
+						"slope": 1,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"ADSR_LeadFilter": {
+						"attack_ms": 5.0,
+						"decay_ms": 700.0,
+						"sustain_lvl": 0.2,
+						"release_ms": 800.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"ADSR_Lead": {
+						"attack_ms": 8.0,
+						"decay_ms": 600.0,
+						"sustain_lvl": 0.6,
+						"release_ms": 900.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Gain_Lead": {
+						"gain": 0.55
+					},
+					"ShiftRegister_Memory": {
+						"length": 8,
+						"start": 1,
+						"seed": 83
+					},
+					"Chance_Bell": {
+						"chance": 0.08,
+						"mode": 0,
+						"seed": 89
+					},
+					"GateLength_Bell": {
+						"length_ms": 25.0,
+						"retrigger": 0
+					},
+					"Quantize_Bell": {
+						"input_mode": 0,
+						"range": 2,
+						"low_note": 74,
+						"transpose": 0,
+						"root": 0,
+						"scale": 3
+					},
+					"Oscillator_Bell": {
+						"waveform": 0,
+						"transpose": 0.0,
+						"detune": 0.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Oscillator_BellPartial": {
+						"waveform": 0,
+						"transpose": 17.58,
+						"detune": 0.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Gain_BellPartial": {
+						"gain": 0.3
+					},
+					"ADSR_Bell": {
+						"attack_ms": 1.0,
+						"decay_ms": 2600.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 2600.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Gain_Bell": {
+						"gain": 0.22
+					},
+					"Filter_Pad": {
+						"mode": 0,
+						"cutoff": 1800.0,
+						"resonance": 0.9,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Gain_Pad": {
+						"gain": 0.1
+					},
+					"Quantize_PadRoot": {
+						"input_mode": 1,
+						"range": 1,
+						"low_note": 0,
+						"transpose": 0,
+						"root": 0,
+						"scale": 3
+					},
+					"Slew_PadRoot": {
+						"rise_ms": 260.0,
+						"fall_ms": 260.0,
+						"shape": 1
+					},
+					"Oscillator_PadRoot": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": -9.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Math_PadThird": {
+						"operator": 0,
+						"scale": 1.0,
+						"value": 3.5
+					},
+					"Quantize_PadThird": {
+						"input_mode": 1,
+						"range": 1,
+						"low_note": 0,
+						"transpose": 0,
+						"root": 0,
+						"scale": 3
+					},
+					"Slew_PadThird": {
+						"rise_ms": 260.0,
+						"fall_ms": 260.0,
+						"shape": 1
+					},
+					"Oscillator_PadThird": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": -3.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Math_PadFifth": {
+						"operator": 0,
+						"scale": 1.0,
+						"value": 7.0
+					},
+					"Quantize_PadFifth": {
+						"input_mode": 1,
+						"range": 1,
+						"low_note": 0,
+						"transpose": 0,
+						"root": 0,
+						"scale": 3
+					},
+					"Slew_PadFifth": {
+						"rise_ms": 260.0,
+						"fall_ms": 260.0,
+						"shape": 1
+					},
+					"Oscillator_PadFifth": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": 4.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Math_PadSeventh": {
+						"operator": 0,
+						"scale": 1.0,
+						"value": 10.5
+					},
+					"Quantize_PadSeventh": {
+						"input_mode": 1,
+						"range": 1,
+						"low_note": 0,
+						"transpose": 0,
+						"root": 0,
+						"scale": 3
+					},
+					"Slew_PadSeventh": {
+						"rise_ms": 260.0,
+						"fall_ms": 260.0,
+						"shape": 1
+					},
+					"Oscillator_PadSeventh": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": 10.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Filter_Drone": {
+						"mode": 0,
+						"cutoff": 800.0,
+						"resonance": 0.9,
+						"slope": 1,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Gain_Drone": {
+						"gain": 0.9
+					},
+					"Oscillator_DroneLow": {
+						"waveform": 2,
+						"transpose": -12.0,
+						"detune": -6.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Gain_DroneLow": {
+						"gain": 0.16
+					},
+					"Oscillator_DroneLowWide": {
+						"waveform": 2,
+						"transpose": -12.0,
+						"detune": 6.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Gain_DroneLowWide": {
+						"gain": 0.16
+					},
+					"Oscillator_DroneFifth": {
+						"waveform": 2,
+						"transpose": -5.0,
+						"detune": 2.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Gain_DroneFifth": {
+						"gain": 0.09
+					},
+					"Oscillator_DroneSub": {
+						"waveform": 0,
+						"transpose": -24.0,
+						"detune": 0.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Gain_DroneSub": {
+						"gain": 0.24
+					},
+					"LFO_Beat": {
+						"frequency": 0.07,
+						"waveform": 0,
+						"polarity": 0,
+						"range_mode": 0,
+						"mode": 0,
+						"rate_mode": 0,
+						"trigger_mode": 0,
+						"phase_offset": 0.0,
+						"output_scale": 1.0,
+						"sync_division_beats": 1.0
+					},
+					"SampleHold_Weather": {
+						"mode": 0,
+						"polarity": 0,
+						"seed": 97
+					},
+					"Slew_Weather": {
+						"rise_ms": 4000.0,
+						"fall_ms": 4000.0,
+						"shape": 1
+					},
+					"Noise_Wind": {
+						"color": -0.3
+					},
+					"Filter_Wind": {
+						"mode": 2,
+						"cutoff": 700.0,
+						"resonance": 1.5,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Gain_Wind": {
+						"gain": 0.03
+					},
+					"Clock_Arp": {
+						"rate": 21,
+						"tempo_source": 0,
+						"bpm": 88.0,
+						"swing": 0.0,
+						"gate": 0.4,
+						"run": 0
+					},
+					"Chance_Arp": {
+						"chance": 0.85,
+						"mode": 0,
+						"seed": 101
+					},
+					"Steps_ArpShape": {
+						"length": 8,
+						"direction": 3,
+						"seed": 103,
+						"values": [
+							0.3333333333333333,
+							0.4305555555555556,
+							0.5277777777777778,
+							0.625,
+							0.6666666666666666,
+							0.7638888888888888,
+							0.8611111111111112,
+							1.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0
+						],
+						"gates": [
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0
+						]
+					},
+					"Math_ArpNote": {
+						"operator": 0,
+						"scale": 36.0,
+						"value": 0.0
+					},
+					"Quantize_Arp": {
+						"input_mode": 1,
+						"range": 1,
+						"low_note": 0,
+						"transpose": 0,
+						"root": 0,
+						"scale": 3
+					},
+					"GateLength_Arp": {
+						"length_ms": 40.0,
+						"retrigger": 0
+					},
+					"NoteOut_Arp": {
+						"velocity": 0.8,
+						"channel": 1
+					},
+					"Oscillator_ArpA": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": -8.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_ArpB": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": 8.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_ArpOctave": {
+						"waveform": 1,
+						"transpose": -12.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Gain_ArpA": {
+						"gain": 0.16
+					},
+					"Gain_ArpB": {
+						"gain": 0.16
+					},
+					"Gain_ArpOctave": {
+						"gain": 0.05
+					},
+					"Filter_Arp": {
+						"mode": 0,
+						"cutoff": 2400.0,
+						"resonance": 1.8,
+						"slope": 1,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"ADSR_ArpFilter": {
+						"attack_ms": 1.0,
+						"decay_ms": 140.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 120.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"ADSR_Arp": {
+						"attack_ms": 1.0,
+						"decay_ms": 230.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 200.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Gain_Arp": {
+						"gain": 0.5
+					},
+					"Euclid_Heart": {
+						"hits": 3,
+						"steps": 8,
+						"rotate": 0
+					},
+					"GateLength_Heart": {
+						"length_ms": 30.0,
+						"retrigger": 0
+					},
+					"Oscillator_Heart": {
+						"waveform": 0,
+						"transpose": 0.0,
+						"detune": 0.0,
+						"frequency": 44.0,
+						"retrig": false
+					},
+					"ADSR_HeartPitch": {
+						"attack_ms": 0.5,
+						"decay_ms": 60.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 30.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"ADSR_Heart": {
+						"attack_ms": 2.0,
+						"decay_ms": 320.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 120.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Gain_Heart": {
+						"gain": 0.28
+					},
+					"Delay_Arp": {
+						"interval": 511.4,
+						"feedback": 0.35,
+						"mix": 0.3
+					},
+					"Delay_Lead": {
+						"interval": 681.8,
+						"feedback": 0.5,
+						"mix": 0.28
+					},
+					"Chorus_Wide": {
+						"rate_hz": 0.18,
+						"depth_ms": 4.0,
+						"delay_ms": 14.0,
+						"mix": 0.35,
+						"feedback": 0.0
+					},
+					"Reverb_Cathedral": {
+						"type": 2,
+						"size": 0.95,
+						"decay": 0.9,
+						"diffusion": 0.7,
+						"pre_delay": 40.0,
+						"motion": 0.35,
+						"mix": 0.28
+					},
+					"PitchShifter_Shimmer": {
+						"pitch": 12.0,
+						"grain": 90.0,
+						"smooth": 0.75,
+						"drift": 0.3,
+						"formant": 0.0,
+						"mix": 0.06
+					},
+					"Stereo_Wide": {
+						"mid_gain": 0.0,
+						"side_gain": 2.0,
+						"pan": 0.0
+					},
+					"Output_Main": {
+						"volume": 0.8
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			},
+			{
+				"id": 4,
+				"name": "Undertow",
+				"values": {
+					"Clock_Pulse": {
+						"rate": 15,
+						"tempo_source": 0,
+						"bpm": 88.0,
+						"swing": 0.0,
+						"gate": 0.6,
+						"run": 0
+					},
+					"Counter_Phrase": {
+						"length": 16,
+						"direction": 0
+					},
+					"Chance_NewPhrase": {
+						"chance": 0.7,
+						"mode": 0,
+						"seed": 71
+					},
+					"SampleHold_PickLow": {
+						"mode": 0,
+						"polarity": 0,
+						"seed": 73
+					},
+					"SampleHold_PickHigh": {
+						"mode": 0,
+						"polarity": 0,
+						"seed": 79
+					},
+					"Compare_PickLow": {
+						"operator": 0,
+						"threshold": 0.5,
+						"window": 0.05,
+						"hysteresis": 0.0
+					},
+					"Compare_PickHigh": {
+						"operator": 0,
+						"threshold": 0.5,
+						"window": 0.05,
+						"hysteresis": 0.0
+					},
+					"Counter_Section": {
+						"length": 4,
+						"direction": 0
+					},
+					"Latch_Section": {
+						"mode": 0
+					},
+					"Math_LeadAlways": {
+						"operator": 0,
+						"scale": 1.0,
+						"value": 0.0
+					},
+					"Logic_LeadOn": {
+						"operator": 1
+					},
+					"Steps_Rise": {
+						"length": 16,
+						"direction": 0,
+						"seed": 1,
+						"values": [
+							0.0,
+							0.0,
+							0.2916666666666667,
+							0.2916666666666667,
+							0.5,
+							0.5,
+							0.5833333333333334,
+							0.5833333333333334,
+							0.625,
+							0.5833333333333334,
+							0.5,
+							0.5,
+							0.4166666666666667,
+							0.4166666666666667,
+							0.4166666666666667,
+							0.4166666666666667
+						],
+						"gates": [
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							1.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							0.0,
+							0.0
+						]
+					},
+					"Steps_Call": {
+						"length": 16,
+						"direction": 0,
+						"seed": 1,
+						"values": [
+							0.5,
+							0.5,
+							0.5,
+							0.4166666666666667,
+							0.2916666666666667,
+							0.2916666666666667,
+							0.20833333333333334,
+							0.20833333333333334,
+							0.2916666666666667,
+							0.2916666666666667,
+							0.2916666666666667,
+							0.2916666666666667,
+							0.125,
+							0.08333333333333333,
+							0.0,
+							0.0
+						],
+						"gates": [
+							1.0,
+							0.0,
+							0.0,
+							1.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							0.0,
+							0.0,
+							1.0,
+							1.0,
+							1.0,
+							0.0
+						]
+					},
+					"Steps_Fall": {
+						"length": 16,
+						"direction": 0,
+						"seed": 1,
+						"values": [
+							0.7083333333333334,
+							0.625,
+							0.5833333333333334,
+							0.5833333333333334,
+							0.5,
+							0.5,
+							0.4166666666666667,
+							0.4166666666666667,
+							0.375,
+							0.375,
+							0.2916666666666667,
+							0.2916666666666667,
+							0.2916666666666667,
+							0.2916666666666667,
+							0.20833333333333334,
+							0.20833333333333334
+						],
+						"gates": [
+							1.0,
+							1.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							0.0,
+							0.0,
+							1.0,
+							0.0
+						]
+					},
+					"Steps_Answer": {
+						"length": 16,
+						"direction": 0,
+						"seed": 1,
+						"values": [
+							0.2916666666666667,
+							0.2916666666666667,
+							0.4166666666666667,
+							0.4166666666666667,
+							0.2916666666666667,
+							0.2916666666666667,
+							0.125,
+							0.125,
+							0.20833333333333334,
+							0.20833333333333334,
+							0.20833333333333334,
+							0.08333333333333333,
+							0.0,
+							0.0,
+							0.0,
+							0.0
+						],
+						"gates": [
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							0.0,
+							1.0,
+							1.0,
+							0.0,
+							0.0,
+							0.0
+						]
+					},
+					"Switch_ValueLow": {
+						"fade_ms": 0.0
+					},
+					"Switch_ValueHigh": {
+						"fade_ms": 0.0
+					},
+					"Switch_Value": {
+						"fade_ms": 0.0
+					},
+					"Switch_GateLow": {
+						"fade_ms": 0.0
+					},
+					"Switch_GateHigh": {
+						"fade_ms": 0.0
+					},
+					"Switch_Gate": {
+						"fade_ms": 0.0
+					},
+					"Key_Main": {
+						"root": 2,
+						"scale": 6,
+						"octave": 3
+					},
+					"Steps_Progression": {
+						"length": 4,
+						"direction": 0,
+						"seed": 1,
+						"values": [
+							0.0,
+							0.20833333333333334,
+							0.125,
+							0.2916666666666667,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0
+						],
+						"gates": [
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0
+						]
+					},
+					"Math_Transpose": {
+						"operator": 0,
+						"scale": 1.0,
+						"value": 0.0
+					},
+					"Math_ChordRoot": {
+						"operator": 0,
+						"scale": 24.0,
+						"value": 0.0
+					},
+					"Quantize_Lead": {
+						"input_mode": 0,
+						"range": 2,
+						"low_note": 62,
+						"transpose": 0,
+						"root": 0,
+						"scale": 3
+					},
+					"Slew_Glide": {
+						"rise_ms": 45.0,
+						"fall_ms": 45.0,
+						"shape": 1
+					},
+					"Logic_LeadGate": {
+						"operator": 0
+					},
+					"Oscillator_LeadA": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": -7.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Oscillator_LeadB": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": 7.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Oscillator_LeadSub": {
+						"waveform": 1,
+						"transpose": -12.0,
+						"detune": 0.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Gain_LeadA": {
+						"gain": 0.2
+					},
+					"Gain_LeadB": {
+						"gain": 0.2
+					},
+					"Gain_LeadSub": {
+						"gain": 0.07
+					},
+					"Filter_Lead": {
+						"mode": 0,
+						"cutoff": 1300.0,
+						"resonance": 1.4,
+						"slope": 1,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"ADSR_LeadFilter": {
+						"attack_ms": 5.0,
+						"decay_ms": 700.0,
+						"sustain_lvl": 0.2,
+						"release_ms": 800.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"ADSR_Lead": {
+						"attack_ms": 8.0,
+						"decay_ms": 600.0,
+						"sustain_lvl": 0.6,
+						"release_ms": 900.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Gain_Lead": {
+						"gain": 0.55
+					},
+					"ShiftRegister_Memory": {
+						"length": 8,
+						"start": 1,
+						"seed": 83
+					},
+					"Chance_Bell": {
+						"chance": 0.05,
+						"mode": 0,
+						"seed": 89
+					},
+					"GateLength_Bell": {
+						"length_ms": 25.0,
+						"retrigger": 0
+					},
+					"Quantize_Bell": {
+						"input_mode": 0,
+						"range": 2,
+						"low_note": 74,
+						"transpose": 0,
+						"root": 0,
+						"scale": 3
+					},
+					"Oscillator_Bell": {
+						"waveform": 0,
+						"transpose": 0.0,
+						"detune": 0.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Oscillator_BellPartial": {
+						"waveform": 0,
+						"transpose": 17.58,
+						"detune": 0.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Gain_BellPartial": {
+						"gain": 0.3
+					},
+					"ADSR_Bell": {
+						"attack_ms": 1.0,
+						"decay_ms": 2600.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 2600.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Gain_Bell": {
+						"gain": 0.22
+					},
+					"Filter_Pad": {
+						"mode": 0,
+						"cutoff": 700.0,
+						"resonance": 0.9,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Gain_Pad": {
+						"gain": 0.09
+					},
+					"Quantize_PadRoot": {
+						"input_mode": 1,
+						"range": 1,
+						"low_note": 0,
+						"transpose": 0,
+						"root": 0,
+						"scale": 3
+					},
+					"Slew_PadRoot": {
+						"rise_ms": 260.0,
+						"fall_ms": 260.0,
+						"shape": 1
+					},
+					"Oscillator_PadRoot": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": -9.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Math_PadThird": {
+						"operator": 0,
+						"scale": 1.0,
+						"value": 3.5
+					},
+					"Quantize_PadThird": {
+						"input_mode": 1,
+						"range": 1,
+						"low_note": 0,
+						"transpose": 0,
+						"root": 0,
+						"scale": 3
+					},
+					"Slew_PadThird": {
+						"rise_ms": 260.0,
+						"fall_ms": 260.0,
+						"shape": 1
+					},
+					"Oscillator_PadThird": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": -3.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Math_PadFifth": {
+						"operator": 0,
+						"scale": 1.0,
+						"value": 7.0
+					},
+					"Quantize_PadFifth": {
+						"input_mode": 1,
+						"range": 1,
+						"low_note": 0,
+						"transpose": 0,
+						"root": 0,
+						"scale": 3
+					},
+					"Slew_PadFifth": {
+						"rise_ms": 260.0,
+						"fall_ms": 260.0,
+						"shape": 1
+					},
+					"Oscillator_PadFifth": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": 4.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Math_PadSeventh": {
+						"operator": 0,
+						"scale": 1.0,
+						"value": 10.5
+					},
+					"Quantize_PadSeventh": {
+						"input_mode": 1,
+						"range": 1,
+						"low_note": 0,
+						"transpose": 0,
+						"root": 0,
+						"scale": 3
+					},
+					"Slew_PadSeventh": {
+						"rise_ms": 260.0,
+						"fall_ms": 260.0,
+						"shape": 1
+					},
+					"Oscillator_PadSeventh": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": 10.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Filter_Drone": {
+						"mode": 0,
+						"cutoff": 1200.0,
+						"resonance": 2.2,
+						"slope": 1,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Gain_Drone": {
+						"gain": 0.9
+					},
+					"Oscillator_DroneLow": {
+						"waveform": 2,
+						"transpose": -12.0,
+						"detune": -6.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Gain_DroneLow": {
+						"gain": 0.16
+					},
+					"Oscillator_DroneLowWide": {
+						"waveform": 2,
+						"transpose": -12.0,
+						"detune": 6.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Gain_DroneLowWide": {
+						"gain": 0.16
+					},
+					"Oscillator_DroneFifth": {
+						"waveform": 2,
+						"transpose": -5.0,
+						"detune": 2.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Gain_DroneFifth": {
+						"gain": 0.09
+					},
+					"Oscillator_DroneSub": {
+						"waveform": 0,
+						"transpose": -24.0,
+						"detune": 0.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Gain_DroneSub": {
+						"gain": 0.24
+					},
+					"LFO_Beat": {
+						"frequency": 0.07,
+						"waveform": 0,
+						"polarity": 0,
+						"range_mode": 0,
+						"mode": 0,
+						"rate_mode": 0,
+						"trigger_mode": 0,
+						"phase_offset": 0.0,
+						"output_scale": 1.0,
+						"sync_division_beats": 1.0
+					},
+					"SampleHold_Weather": {
+						"mode": 0,
+						"polarity": 0,
+						"seed": 97
+					},
+					"Slew_Weather": {
+						"rise_ms": 4000.0,
+						"fall_ms": 4000.0,
+						"shape": 1
+					},
+					"Noise_Wind": {
+						"color": -0.3
+					},
+					"Filter_Wind": {
+						"mode": 2,
+						"cutoff": 700.0,
+						"resonance": 1.5,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Gain_Wind": {
+						"gain": 0.12
+					},
+					"Clock_Arp": {
+						"rate": 18,
+						"tempo_source": 0,
+						"bpm": 88.0,
+						"swing": 0.0,
+						"gate": 0.4,
+						"run": 0
+					},
+					"Chance_Arp": {
+						"chance": 0.7,
+						"mode": 0,
+						"seed": 101
+					},
+					"Steps_ArpShape": {
+						"length": 8,
+						"direction": 2,
+						"seed": 103,
+						"values": [
+							0.3333333333333333,
+							0.4305555555555556,
+							0.5277777777777778,
+							0.625,
+							0.6666666666666666,
+							0.7638888888888888,
+							0.8611111111111112,
+							1.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0
+						],
+						"gates": [
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0
+						]
+					},
+					"Math_ArpNote": {
+						"operator": 0,
+						"scale": 36.0,
+						"value": 0.0
+					},
+					"Quantize_Arp": {
+						"input_mode": 1,
+						"range": 1,
+						"low_note": 0,
+						"transpose": 0,
+						"root": 0,
+						"scale": 3
+					},
+					"GateLength_Arp": {
+						"length_ms": 40.0,
+						"retrigger": 0
+					},
+					"NoteOut_Arp": {
+						"velocity": 0.8,
+						"channel": 1
+					},
+					"Oscillator_ArpA": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": -8.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_ArpB": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": 8.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_ArpOctave": {
+						"waveform": 1,
+						"transpose": -12.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Gain_ArpA": {
+						"gain": 0.16
+					},
+					"Gain_ArpB": {
+						"gain": 0.16
+					},
+					"Gain_ArpOctave": {
+						"gain": 0.05
+					},
+					"Filter_Arp": {
+						"mode": 0,
+						"cutoff": 1100.0,
+						"resonance": 1.8,
+						"slope": 1,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"ADSR_ArpFilter": {
+						"attack_ms": 1.0,
+						"decay_ms": 140.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 120.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"ADSR_Arp": {
+						"attack_ms": 1.0,
+						"decay_ms": 230.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 200.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Gain_Arp": {
+						"gain": 0.5
+					},
+					"Euclid_Heart": {
+						"hits": 3,
+						"steps": 8,
+						"rotate": 0
+					},
+					"GateLength_Heart": {
+						"length_ms": 30.0,
+						"retrigger": 0
+					},
+					"Oscillator_Heart": {
+						"waveform": 0,
+						"transpose": 0.0,
+						"detune": 0.0,
+						"frequency": 44.0,
+						"retrig": false
+					},
+					"ADSR_HeartPitch": {
+						"attack_ms": 0.5,
+						"decay_ms": 60.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 30.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"ADSR_Heart": {
+						"attack_ms": 2.0,
+						"decay_ms": 320.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 120.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Gain_Heart": {
+						"gain": 0.38
+					},
+					"Delay_Arp": {
+						"interval": 511.4,
+						"feedback": 0.4,
+						"mix": 0.3
+					},
+					"Delay_Lead": {
+						"interval": 681.8,
+						"feedback": 0.5,
+						"mix": 0.28
+					},
+					"Chorus_Wide": {
+						"rate_hz": 0.18,
+						"depth_ms": 4.0,
+						"delay_ms": 14.0,
+						"mix": 0.35,
+						"feedback": 0.0
+					},
+					"Reverb_Cathedral": {
+						"type": 2,
+						"size": 0.95,
+						"decay": 0.9,
+						"diffusion": 0.7,
+						"pre_delay": 40.0,
+						"motion": 0.35,
+						"mix": 0.3
+					},
+					"PitchShifter_Shimmer": {
+						"pitch": 12.0,
+						"grain": 90.0,
+						"smooth": 0.75,
+						"drift": 0.3,
+						"formant": 0.0,
+						"mix": 0.0
+					},
+					"Stereo_Wide": {
+						"mid_gain": 0.0,
+						"side_gain": 2.0,
+						"pan": 0.0
+					},
+					"Output_Main": {
+						"volume": 0.8
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			},
+			{
+				"id": 5,
+				"name": "Nebula",
+				"values": {
+					"Clock_Pulse": {
+						"rate": 15,
+						"tempo_source": 0,
+						"bpm": 88.0,
+						"swing": 0.0,
+						"gate": 0.6,
+						"run": 0
+					},
+					"Counter_Phrase": {
+						"length": 16,
+						"direction": 0
+					},
+					"Chance_NewPhrase": {
+						"chance": 0.4,
+						"mode": 0,
+						"seed": 71
+					},
+					"SampleHold_PickLow": {
+						"mode": 0,
+						"polarity": 0,
+						"seed": 73
+					},
+					"SampleHold_PickHigh": {
+						"mode": 0,
+						"polarity": 0,
+						"seed": 79
+					},
+					"Compare_PickLow": {
+						"operator": 0,
+						"threshold": 0.5,
+						"window": 0.05,
+						"hysteresis": 0.0
+					},
+					"Compare_PickHigh": {
+						"operator": 0,
+						"threshold": 0.5,
+						"window": 0.05,
+						"hysteresis": 0.0
+					},
+					"Counter_Section": {
+						"length": 4,
+						"direction": 0
+					},
+					"Latch_Section": {
+						"mode": 0
+					},
+					"Math_LeadAlways": {
+						"operator": 0,
+						"scale": 1.0,
+						"value": 0.0
+					},
+					"Logic_LeadOn": {
+						"operator": 1
+					},
+					"Steps_Rise": {
+						"length": 16,
+						"direction": 0,
+						"seed": 1,
+						"values": [
+							0.0,
+							0.0,
+							0.2916666666666667,
+							0.2916666666666667,
+							0.5,
+							0.5,
+							0.5833333333333334,
+							0.5833333333333334,
+							0.625,
+							0.5833333333333334,
+							0.5,
+							0.5,
+							0.4166666666666667,
+							0.4166666666666667,
+							0.4166666666666667,
+							0.4166666666666667
+						],
+						"gates": [
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							1.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							0.0,
+							0.0
+						]
+					},
+					"Steps_Call": {
+						"length": 16,
+						"direction": 0,
+						"seed": 1,
+						"values": [
+							0.5,
+							0.5,
+							0.5,
+							0.4166666666666667,
+							0.2916666666666667,
+							0.2916666666666667,
+							0.20833333333333334,
+							0.20833333333333334,
+							0.2916666666666667,
+							0.2916666666666667,
+							0.2916666666666667,
+							0.2916666666666667,
+							0.125,
+							0.08333333333333333,
+							0.0,
+							0.0
+						],
+						"gates": [
+							1.0,
+							0.0,
+							0.0,
+							1.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							0.0,
+							0.0,
+							1.0,
+							1.0,
+							1.0,
+							0.0
+						]
+					},
+					"Steps_Fall": {
+						"length": 16,
+						"direction": 0,
+						"seed": 1,
+						"values": [
+							0.7083333333333334,
+							0.625,
+							0.5833333333333334,
+							0.5833333333333334,
+							0.5,
+							0.5,
+							0.4166666666666667,
+							0.4166666666666667,
+							0.375,
+							0.375,
+							0.2916666666666667,
+							0.2916666666666667,
+							0.2916666666666667,
+							0.2916666666666667,
+							0.20833333333333334,
+							0.20833333333333334
+						],
+						"gates": [
+							1.0,
+							1.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							0.0,
+							0.0,
+							1.0,
+							0.0
+						]
+					},
+					"Steps_Answer": {
+						"length": 16,
+						"direction": 0,
+						"seed": 1,
+						"values": [
+							0.2916666666666667,
+							0.2916666666666667,
+							0.4166666666666667,
+							0.4166666666666667,
+							0.2916666666666667,
+							0.2916666666666667,
+							0.125,
+							0.125,
+							0.20833333333333334,
+							0.20833333333333334,
+							0.20833333333333334,
+							0.08333333333333333,
+							0.0,
+							0.0,
+							0.0,
+							0.0
+						],
+						"gates": [
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							1.0,
+							0.0,
+							0.0,
+							1.0,
+							1.0,
+							0.0,
+							0.0,
+							0.0
+						]
+					},
+					"Switch_ValueLow": {
+						"fade_ms": 0.0
+					},
+					"Switch_ValueHigh": {
+						"fade_ms": 0.0
+					},
+					"Switch_Value": {
+						"fade_ms": 0.0
+					},
+					"Switch_GateLow": {
+						"fade_ms": 0.0
+					},
+					"Switch_GateHigh": {
+						"fade_ms": 0.0
+					},
+					"Switch_Gate": {
+						"fade_ms": 0.0
+					},
+					"Key_Main": {
+						"root": 2,
+						"scale": 4,
+						"octave": 3
+					},
+					"Steps_Progression": {
+						"length": 4,
+						"direction": 3,
+						"seed": 1,
+						"values": [
+							0.0,
+							0.20833333333333334,
+							0.125,
+							0.2916666666666667,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0
+						],
+						"gates": [
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0
+						]
+					},
+					"Math_Transpose": {
+						"operator": 0,
+						"scale": 1.0,
+						"value": 0.0
+					},
+					"Math_ChordRoot": {
+						"operator": 0,
+						"scale": 24.0,
+						"value": 0.0
+					},
+					"Quantize_Lead": {
+						"input_mode": 0,
+						"range": 2,
+						"low_note": 62,
+						"transpose": 0,
+						"root": 0,
+						"scale": 3
+					},
+					"Slew_Glide": {
+						"rise_ms": 45.0,
+						"fall_ms": 45.0,
+						"shape": 1
+					},
+					"Logic_LeadGate": {
+						"operator": 0
+					},
+					"Oscillator_LeadA": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": -7.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Oscillator_LeadB": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": 7.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Oscillator_LeadSub": {
+						"waveform": 1,
+						"transpose": -12.0,
+						"detune": 0.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Gain_LeadA": {
+						"gain": 0.2
+					},
+					"Gain_LeadB": {
+						"gain": 0.2
+					},
+					"Gain_LeadSub": {
+						"gain": 0.07
+					},
+					"Filter_Lead": {
+						"mode": 0,
+						"cutoff": 1300.0,
+						"resonance": 1.4,
+						"slope": 1,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"ADSR_LeadFilter": {
+						"attack_ms": 5.0,
+						"decay_ms": 700.0,
+						"sustain_lvl": 0.2,
+						"release_ms": 800.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"ADSR_Lead": {
+						"attack_ms": 8.0,
+						"decay_ms": 600.0,
+						"sustain_lvl": 0.6,
+						"release_ms": 900.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Gain_Lead": {
+						"gain": 0.55
+					},
+					"ShiftRegister_Memory": {
+						"length": 8,
+						"start": 1,
+						"seed": 83
+					},
+					"Chance_Bell": {
+						"chance": 0.3,
+						"mode": 0,
+						"seed": 89
+					},
+					"GateLength_Bell": {
+						"length_ms": 25.0,
+						"retrigger": 0
+					},
+					"Quantize_Bell": {
+						"input_mode": 0,
+						"range": 2,
+						"low_note": 74,
+						"transpose": 0,
+						"root": 0,
+						"scale": 3
+					},
+					"Oscillator_Bell": {
+						"waveform": 0,
+						"transpose": 0.0,
+						"detune": 0.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Oscillator_BellPartial": {
+						"waveform": 0,
+						"transpose": 17.58,
+						"detune": 0.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Gain_BellPartial": {
+						"gain": 0.3
+					},
+					"ADSR_Bell": {
+						"attack_ms": 1.0,
+						"decay_ms": 2600.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 2600.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Gain_Bell": {
+						"gain": 0.22
+					},
+					"Filter_Pad": {
+						"mode": 0,
+						"cutoff": 1500.0,
+						"resonance": 0.9,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Gain_Pad": {
+						"gain": 0.22
+					},
+					"Quantize_PadRoot": {
+						"input_mode": 1,
+						"range": 1,
+						"low_note": 0,
+						"transpose": 0,
+						"root": 0,
+						"scale": 3
+					},
+					"Slew_PadRoot": {
+						"rise_ms": 260.0,
+						"fall_ms": 260.0,
+						"shape": 1
+					},
+					"Oscillator_PadRoot": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": -9.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Math_PadThird": {
+						"operator": 0,
+						"scale": 1.0,
+						"value": 3.5
+					},
+					"Quantize_PadThird": {
+						"input_mode": 1,
+						"range": 1,
+						"low_note": 0,
+						"transpose": 0,
+						"root": 0,
+						"scale": 3
+					},
+					"Slew_PadThird": {
+						"rise_ms": 260.0,
+						"fall_ms": 260.0,
+						"shape": 1
+					},
+					"Oscillator_PadThird": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": -3.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Math_PadFifth": {
+						"operator": 0,
+						"scale": 1.0,
+						"value": 7.0
+					},
+					"Quantize_PadFifth": {
+						"input_mode": 1,
+						"range": 1,
+						"low_note": 0,
+						"transpose": 0,
+						"root": 0,
+						"scale": 3
+					},
+					"Slew_PadFifth": {
+						"rise_ms": 260.0,
+						"fall_ms": 260.0,
+						"shape": 1
+					},
+					"Oscillator_PadFifth": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": 4.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Math_PadSeventh": {
+						"operator": 0,
+						"scale": 1.0,
+						"value": 10.5
+					},
+					"Quantize_PadSeventh": {
+						"input_mode": 1,
+						"range": 1,
+						"low_note": 0,
+						"transpose": 0,
+						"root": 0,
+						"scale": 3
+					},
+					"Slew_PadSeventh": {
+						"rise_ms": 260.0,
+						"fall_ms": 260.0,
+						"shape": 1
+					},
+					"Oscillator_PadSeventh": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": 10.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Filter_Drone": {
+						"mode": 0,
+						"cutoff": 420.0,
+						"resonance": 0.7,
+						"slope": 1,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Gain_Drone": {
+						"gain": 0.9
+					},
+					"Oscillator_DroneLow": {
+						"waveform": 2,
+						"transpose": -12.0,
+						"detune": -6.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Gain_DroneLow": {
+						"gain": 0.16
+					},
+					"Oscillator_DroneLowWide": {
+						"waveform": 2,
+						"transpose": -12.0,
+						"detune": 6.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Gain_DroneLowWide": {
+						"gain": 0.16
+					},
+					"Oscillator_DroneFifth": {
+						"waveform": 2,
+						"transpose": -5.0,
+						"detune": 2.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Gain_DroneFifth": {
+						"gain": 0.09
+					},
+					"Oscillator_DroneSub": {
+						"waveform": 0,
+						"transpose": -24.0,
+						"detune": 0.0,
+						"frequency": 110.0,
+						"retrig": false
+					},
+					"Gain_DroneSub": {
+						"gain": 0.24
+					},
+					"LFO_Beat": {
+						"frequency": 0.07,
+						"waveform": 0,
+						"polarity": 0,
+						"range_mode": 0,
+						"mode": 0,
+						"rate_mode": 0,
+						"trigger_mode": 0,
+						"phase_offset": 0.0,
+						"output_scale": 1.0,
+						"sync_division_beats": 1.0
+					},
+					"SampleHold_Weather": {
+						"mode": 0,
+						"polarity": 0,
+						"seed": 97
+					},
+					"Slew_Weather": {
+						"rise_ms": 4000.0,
+						"fall_ms": 4000.0,
+						"shape": 1
+					},
+					"Noise_Wind": {
+						"color": -0.3
+					},
+					"Filter_Wind": {
+						"mode": 2,
+						"cutoff": 700.0,
+						"resonance": 1.5,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Gain_Wind": {
+						"gain": 0.1
+					},
+					"Clock_Arp": {
+						"rate": 20,
+						"tempo_source": 0,
+						"bpm": 88.0,
+						"swing": 0.0,
+						"gate": 0.4,
+						"run": 0
+					},
+					"Chance_Arp": {
+						"chance": 0.12,
+						"mode": 0,
+						"seed": 101
+					},
+					"Steps_ArpShape": {
+						"length": 8,
+						"direction": 3,
+						"seed": 103,
+						"values": [
+							0.3333333333333333,
+							0.4305555555555556,
+							0.5277777777777778,
+							0.625,
+							0.6666666666666666,
+							0.7638888888888888,
+							0.8611111111111112,
+							1.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0,
+							0.0
+						],
+						"gates": [
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0,
+							1.0
+						]
+					},
+					"Math_ArpNote": {
+						"operator": 0,
+						"scale": 36.0,
+						"value": 0.0
+					},
+					"Quantize_Arp": {
+						"input_mode": 1,
+						"range": 1,
+						"low_note": 0,
+						"transpose": 0,
+						"root": 0,
+						"scale": 3
+					},
+					"GateLength_Arp": {
+						"length_ms": 40.0,
+						"retrigger": 0
+					},
+					"NoteOut_Arp": {
+						"velocity": 0.8,
+						"channel": 1
+					},
+					"Oscillator_ArpA": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": -8.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_ArpB": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": 8.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_ArpOctave": {
+						"waveform": 1,
+						"transpose": -12.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Gain_ArpA": {
+						"gain": 0.16
+					},
+					"Gain_ArpB": {
+						"gain": 0.16
+					},
+					"Gain_ArpOctave": {
+						"gain": 0.05
+					},
+					"Filter_Arp": {
+						"mode": 0,
+						"cutoff": 700.0,
+						"resonance": 1.8,
+						"slope": 1,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"ADSR_ArpFilter": {
+						"attack_ms": 1.0,
+						"decay_ms": 140.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 120.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"ADSR_Arp": {
+						"attack_ms": 1.0,
+						"decay_ms": 230.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 200.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Gain_Arp": {
+						"gain": 0.5
+					},
+					"Euclid_Heart": {
+						"hits": 3,
+						"steps": 8,
+						"rotate": 0
+					},
+					"GateLength_Heart": {
+						"length_ms": 30.0,
+						"retrigger": 0
+					},
+					"Oscillator_Heart": {
+						"waveform": 0,
+						"transpose": 0.0,
+						"detune": 0.0,
+						"frequency": 44.0,
+						"retrig": false
+					},
+					"ADSR_HeartPitch": {
+						"attack_ms": 0.5,
+						"decay_ms": 60.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 30.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"ADSR_Heart": {
+						"attack_ms": 2.0,
+						"decay_ms": 320.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 120.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Gain_Heart": {
+						"gain": 0.0
+					},
+					"Delay_Arp": {
+						"interval": 511.4,
+						"feedback": 0.6,
+						"mix": 0.3
+					},
+					"Delay_Lead": {
+						"interval": 681.8,
+						"feedback": 0.5,
+						"mix": 0.28
+					},
+					"Chorus_Wide": {
+						"rate_hz": 0.18,
+						"depth_ms": 4.0,
+						"delay_ms": 14.0,
+						"mix": 0.35,
+						"feedback": 0.0
+					},
+					"Reverb_Cathedral": {
+						"type": 2,
+						"size": 0.95,
+						"decay": 0.9,
+						"diffusion": 0.7,
+						"pre_delay": 40.0,
+						"motion": 0.35,
+						"mix": 0.45
+					},
+					"PitchShifter_Shimmer": {
+						"pitch": 12.0,
+						"grain": 90.0,
+						"smooth": 0.75,
+						"drift": 0.3,
+						"formant": 0.0,
+						"mix": 0.22
+					},
+					"Stereo_Wide": {
+						"mid_gain": 0.0,
+						"side_gain": 2.0,
+						"pan": 0.0
+					},
+					"Output_Main": {
+						"volume": 0.8
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			}
+		],
+		"excluded": [],
+		"last_id": 5,
+		"morph": {
+			"mode": "field",
+			"a": 1,
+			"b": 2,
+			"position": 0.0,
+			"corners": [
+				1,
+				2,
+				0,
+				0
+			],
+			"x": 0.48,
+			"y": 0.2,
+			"driver": null,
+			"field": {
+				"wells": [
+					{
+						"snapshot": 1,
+						"x": 0.5,
+						"y": 0.18,
+						"reach": 0.15,
+						"pull": 1.0,
+						"hue": 0
+					},
+					{
+						"snapshot": 2,
+						"x": 0.82,
+						"y": 0.42,
+						"reach": 0.15,
+						"pull": 1.0,
+						"hue": 3
+					},
+					{
+						"snapshot": 3,
+						"x": 0.7,
+						"y": 0.82,
+						"reach": 0.15,
+						"pull": 1.0,
+						"hue": 6
+					},
+					{
+						"snapshot": 4,
+						"x": 0.3,
+						"y": 0.82,
+						"reach": 0.15,
+						"pull": 1.0,
+						"hue": 8
+					},
+					{
+						"snapshot": 5,
+						"x": 0.18,
+						"y": 0.42,
+						"reach": 0.15,
+						"pull": 1.0,
+						"hue": 1
+					}
+				],
+				"sharpness": 1.0,
+				"roam": 0.0,
+				"edits": "hand",
+				"record": false,
+				"record_always": false,
+				"motion": {
+					"run": "free",
+					"frozen": false,
+					"pull": 0.6,
+					"friction": 0.7,
+					"drive": 0.15,
+					"wander": 0.45,
+					"speed": 0.15,
+					"walls": "bounce",
+					"seed": 10,
+					"sync": "seconds",
+					"launch": {
+						"x": 0.48,
+						"y": 0.2,
+						"vx": -0.05,
+						"vy": 0.05
+					}
+				}
+			}
+		}
+	},
+	"preset": {
+		"format": 1,
+		"id": "e0d61c92-54d5-5b05-b85c-fa73693790cb",
+		"kind": "patch",
+		"name": "Saw Cathedral",
+		"author": "Ilario De Angelis",
+		"description": "The showcase: a whole piece that plays itself. A bank of four written phrases, chosen at random every two bars by coins and a tree of Switches, moves along a D-G-F-A progression over a pedal drone; a gliding four-voice saw pad follows the chords, fast random arpeggios run on eight Note Out voices, bells sing back notes a Shift Register remembers, and a Latch rests the lead every other eight bars. Five Lodestone wells (Dawn, Glacier, Aurora, Undertow, Nebula) slowly change the mode, the arpeggio's speed and the whole sound.",
+		"category": "Drone & Atmosphere",
+		"tags": [
+			"Evolving",
+			"Ambient",
+			"Wide",
+			"Poly",
+			"Tempo-synced",
+			"Cinematic",
+			"Generative",
+			"Lodestone"
+		],
+		"created": "2026-12-02T00:00:00Z",
+		"modified": "2026-12-02T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"Clock_Pulse": {
+			"type": "NodeClock",
+			"params": {
+				"rate": 15,
+				"tempo_source": 0,
+				"bpm": 88.0,
+				"swing": 0.0,
+				"gate": 0.6,
+				"run": 0
+			},
+			"position_x": 96.0,
+			"position_y": 432.0
+		},
+		"Counter_Phrase": {
+			"type": "NodeCounter",
+			"params": {
+				"length": 16,
+				"direction": 0
+			},
+			"position_x": 528.0,
+			"position_y": 432.0
+		},
+		"Chance_NewPhrase": {
+			"type": "NodeChance",
+			"params": {
+				"chance": 0.6,
+				"mode": 0,
+				"seed": 71
+			},
+			"position_x": 960.0,
+			"position_y": 48.0
+		},
+		"SampleHold_PickLow": {
+			"type": "NodeSampleHold",
+			"params": {
+				"mode": 0,
+				"polarity": 0,
+				"seed": 73
+			},
+			"position_x": 1392.0,
+			"position_y": 48.0
+		},
+		"SampleHold_PickHigh": {
+			"type": "NodeSampleHold",
+			"params": {
+				"mode": 0,
+				"polarity": 0,
+				"seed": 79
+			},
+			"position_x": 1392.0,
+			"position_y": 432.0
+		},
+		"Compare_PickLow": {
+			"type": "NodeCompare",
+			"params": {
+				"operator": 0,
+				"threshold": 0.5,
+				"window": 0.05,
+				"hysteresis": 0.0
+			},
+			"position_x": 1824.0,
+			"position_y": 48.0
+		},
+		"Compare_PickHigh": {
+			"type": "NodeCompare",
+			"params": {
+				"operator": 0,
+				"threshold": 0.5,
+				"window": 0.05,
+				"hysteresis": 0.0
+			},
+			"position_x": 1824.0,
+			"position_y": 432.0
+		},
+		"Counter_Section": {
+			"type": "NodeCounter",
+			"params": {
+				"length": 4,
+				"direction": 0
+			},
+			"position_x": 960.0,
+			"position_y": 816.0
+		},
+		"Latch_Section": {
+			"type": "NodeLatch",
+			"params": {
+				"mode": 0
+			},
+			"position_x": 1392.0,
+			"position_y": 816.0
+		},
+		"Math_LeadAlways": {
+			"type": "NodeMath",
+			"params": {
+				"operator": 0,
+				"scale": 1.0,
+				"value": 0.0
+			},
+			"position_x": 1392.0,
+			"position_y": 1200.0
+		},
+		"Logic_LeadOn": {
+			"type": "NodeLogic",
+			"params": {
+				"operator": 1
+			},
+			"position_x": 1824.0,
+			"position_y": 1008.0
+		},
+		"Steps_Rise": {
+			"type": "NodeSteps",
+			"params": {
+				"length": 16,
+				"direction": 0,
+				"seed": 1,
+				"values": [
+					0.0,
+					0.0,
+					0.2916666666666667,
+					0.2916666666666667,
+					0.5,
+					0.5,
+					0.5833333333333334,
+					0.5833333333333334,
+					0.625,
+					0.5833333333333334,
+					0.5,
+					0.5,
+					0.4166666666666667,
+					0.4166666666666667,
+					0.4166666666666667,
+					0.4166666666666667
+				],
+				"gates": [
+					1.0,
+					0.0,
+					1.0,
+					0.0,
+					1.0,
+					0.0,
+					1.0,
+					0.0,
+					1.0,
+					1.0,
+					1.0,
+					0.0,
+					1.0,
+					0.0,
+					0.0,
+					0.0
+				]
+			},
+			"position_x": 960.0,
+			"position_y": 1584.0
+		},
+		"Steps_Call": {
+			"type": "NodeSteps",
+			"params": {
+				"length": 16,
+				"direction": 0,
+				"seed": 1,
+				"values": [
+					0.5,
+					0.5,
+					0.5,
+					0.4166666666666667,
+					0.2916666666666667,
+					0.2916666666666667,
+					0.20833333333333334,
+					0.20833333333333334,
+					0.2916666666666667,
+					0.2916666666666667,
+					0.2916666666666667,
+					0.2916666666666667,
+					0.125,
+					0.08333333333333333,
+					0.0,
+					0.0
+				],
+				"gates": [
+					1.0,
+					0.0,
+					0.0,
+					1.0,
+					1.0,
+					0.0,
+					1.0,
+					0.0,
+					1.0,
+					0.0,
+					0.0,
+					0.0,
+					1.0,
+					1.0,
+					1.0,
+					0.0
+				]
+			},
+			"position_x": 960.0,
+			"position_y": 1968.0
+		},
+		"Steps_Fall": {
+			"type": "NodeSteps",
+			"params": {
+				"length": 16,
+				"direction": 0,
+				"seed": 1,
+				"values": [
+					0.7083333333333334,
+					0.625,
+					0.5833333333333334,
+					0.5833333333333334,
+					0.5,
+					0.5,
+					0.4166666666666667,
+					0.4166666666666667,
+					0.375,
+					0.375,
+					0.2916666666666667,
+					0.2916666666666667,
+					0.2916666666666667,
+					0.2916666666666667,
+					0.20833333333333334,
+					0.20833333333333334
+				],
+				"gates": [
+					1.0,
+					1.0,
+					1.0,
+					0.0,
+					1.0,
+					0.0,
+					1.0,
+					0.0,
+					1.0,
+					0.0,
+					1.0,
+					0.0,
+					0.0,
+					0.0,
+					1.0,
+					0.0
+				]
+			},
+			"position_x": 960.0,
+			"position_y": 2352.0
+		},
+		"Steps_Answer": {
+			"type": "NodeSteps",
+			"params": {
+				"length": 16,
+				"direction": 0,
+				"seed": 1,
+				"values": [
+					0.2916666666666667,
+					0.2916666666666667,
+					0.4166666666666667,
+					0.4166666666666667,
+					0.2916666666666667,
+					0.2916666666666667,
+					0.125,
+					0.125,
+					0.20833333333333334,
+					0.20833333333333334,
+					0.20833333333333334,
+					0.08333333333333333,
+					0.0,
+					0.0,
+					0.0,
+					0.0
+				],
+				"gates": [
+					1.0,
+					0.0,
+					1.0,
+					0.0,
+					1.0,
+					0.0,
+					1.0,
+					0.0,
+					1.0,
+					0.0,
+					0.0,
+					1.0,
+					1.0,
+					0.0,
+					0.0,
+					0.0
+				]
+			},
+			"position_x": 960.0,
+			"position_y": 2736.0
+		},
+		"Switch_ValueLow": {
+			"type": "NodeSwitch",
+			"params": {
+				"fade_ms": 0.0
+			},
+			"position_x": 2256.0,
+			"position_y": 1584.0
+		},
+		"Switch_ValueHigh": {
+			"type": "NodeSwitch",
+			"params": {
+				"fade_ms": 0.0
+			},
+			"position_x": 2256.0,
+			"position_y": 1968.0
+		},
+		"Switch_Value": {
+			"type": "NodeSwitch",
+			"params": {
+				"fade_ms": 0.0
+			},
+			"position_x": 2688.0,
+			"position_y": 1776.0
+		},
+		"Switch_GateLow": {
+			"type": "NodeSwitch",
+			"params": {
+				"fade_ms": 0.0
+			},
+			"position_x": 2256.0,
+			"position_y": 2352.0
+		},
+		"Switch_GateHigh": {
+			"type": "NodeSwitch",
+			"params": {
+				"fade_ms": 0.0
+			},
+			"position_x": 2256.0,
+			"position_y": 2736.0
+		},
+		"Switch_Gate": {
+			"type": "NodeSwitch",
+			"params": {
+				"fade_ms": 0.0
+			},
+			"position_x": 2688.0,
+			"position_y": 2544.0
+		},
+		"Key_Main": {
+			"type": "NodeKey",
+			"params": {
+				"root": 2,
+				"scale": 4,
+				"octave": 3
+			},
+			"position_x": 96.0,
+			"position_y": 3888.0
+		},
+		"Steps_Progression": {
+			"type": "NodeSteps",
+			"params": {
+				"length": 4,
+				"direction": 0,
+				"seed": 1,
+				"values": [
+					0.0,
+					0.20833333333333334,
+					0.125,
+					0.2916666666666667,
+					0.0,
+					0.0,
+					0.0,
+					0.0,
+					0.0,
+					0.0,
+					0.0,
+					0.0,
+					0.0,
+					0.0,
+					0.0,
+					0.0
+				],
+				"gates": [
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0
+				]
+			},
+			"position_x": 960.0,
+			"position_y": 3504.0
+		},
+		"Math_Transpose": {
+			"type": "NodeMath",
+			"params": {
+				"operator": 0,
+				"scale": 1.0,
+				"value": 0.0
+			},
+			"position_x": 3120.0,
+			"position_y": 1776.0
+		},
+		"Math_ChordRoot": {
+			"type": "NodeMath",
+			"params": {
+				"operator": 0,
+				"scale": 24.0,
+				"value": 0.0
+			},
+			"position_x": 1392.0,
+			"position_y": 3888.0
+		},
+		"Quantize_Lead": {
+			"type": "NodeQuantize",
+			"params": {
+				"input_mode": 0,
+				"range": 2,
+				"low_note": 62,
+				"transpose": 0,
+				"root": 0,
+				"scale": 3
+			},
+			"position_x": 3552.0,
+			"position_y": 1776.0
+		},
+		"Slew_Glide": {
+			"type": "NodeSlew",
+			"params": {
+				"rise_ms": 45.0,
+				"fall_ms": 45.0,
+				"shape": 1
+			},
+			"position_x": 3984.0,
+			"position_y": 1776.0
+		},
+		"Logic_LeadGate": {
+			"type": "NodeLogic",
+			"params": {
+				"operator": 0
+			},
+			"position_x": 3120.0,
+			"position_y": 2544.0
+		},
+		"Oscillator_LeadA": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 2,
+				"transpose": 0.0,
+				"detune": -7.0,
+				"frequency": 110.0,
+				"retrig": false
+			},
+			"position_x": 4416.0,
+			"position_y": 1584.0
+		},
+		"Oscillator_LeadB": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 2,
+				"transpose": 0.0,
+				"detune": 7.0,
+				"frequency": 110.0,
+				"retrig": false
+			},
+			"position_x": 4416.0,
+			"position_y": 1968.0
+		},
+		"Oscillator_LeadSub": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 1,
+				"transpose": -12.0,
+				"detune": 0.0,
+				"frequency": 110.0,
+				"retrig": false
+			},
+			"position_x": 4416.0,
+			"position_y": 2352.0
+		},
+		"Gain_LeadA": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.2
+			},
+			"position_x": 4848.0,
+			"position_y": 1584.0
+		},
+		"Gain_LeadB": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.2
+			},
+			"position_x": 4848.0,
+			"position_y": 1968.0
+		},
+		"Gain_LeadSub": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.07
+			},
+			"position_x": 4848.0,
+			"position_y": 2352.0
+		},
+		"Filter_Lead": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 0,
+				"cutoff": 1300.0,
+				"resonance": 1.4,
+				"slope": 1,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 5280.0,
+			"position_y": 1968.0
+		},
+		"ADSR_LeadFilter": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 5.0,
+				"decay_ms": 700.0,
+				"sustain_lvl": 0.2,
+				"release_ms": 800.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 4848.0,
+			"position_y": 2736.0
+		},
+		"ADSR_Lead": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 8.0,
+				"decay_ms": 600.0,
+				"sustain_lvl": 0.6,
+				"release_ms": 900.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 5712.0,
+			"position_y": 1968.0
+		},
+		"Gain_Lead": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.55
+			},
+			"position_x": 6144.0,
+			"position_y": 1968.0
+		},
+		"ShiftRegister_Memory": {
+			"type": "NodeShiftRegister",
+			"params": {
+				"length": 8,
+				"start": 1,
+				"seed": 83
+			},
+			"position_x": 3552.0,
+			"position_y": 3120.0
+		},
+		"Chance_Bell": {
+			"type": "NodeChance",
+			"params": {
+				"chance": 0.1,
+				"mode": 0,
+				"seed": 89
+			},
+			"position_x": 3120.0,
+			"position_y": 3120.0
+		},
+		"GateLength_Bell": {
+			"type": "NodeGateLength",
+			"params": {
+				"length_ms": 25.0,
+				"retrigger": 0
+			},
+			"position_x": 3552.0,
+			"position_y": 3504.0
+		},
+		"Quantize_Bell": {
+			"type": "NodeQuantize",
+			"params": {
+				"input_mode": 0,
+				"range": 2,
+				"low_note": 74,
+				"transpose": 0,
+				"root": 0,
+				"scale": 3
+			},
+			"position_x": 3984.0,
+			"position_y": 3120.0
+		},
+		"Oscillator_Bell": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 0,
+				"transpose": 0.0,
+				"detune": 0.0,
+				"frequency": 110.0,
+				"retrig": false
+			},
+			"position_x": 4416.0,
+			"position_y": 3120.0
+		},
+		"Oscillator_BellPartial": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 0,
+				"transpose": 17.58,
+				"detune": 0.0,
+				"frequency": 110.0,
+				"retrig": false
+			},
+			"position_x": 4416.0,
+			"position_y": 3504.0
+		},
+		"Gain_BellPartial": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.3
+			},
+			"position_x": 4848.0,
+			"position_y": 3504.0
+		},
+		"ADSR_Bell": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 1.0,
+				"decay_ms": 2600.0,
+				"sustain_lvl": 0.0,
+				"release_ms": 2600.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 5280.0,
+			"position_y": 3120.0
+		},
+		"Gain_Bell": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.22
+			},
+			"position_x": 5712.0,
+			"position_y": 3120.0
+		},
+		"Filter_Pad": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 0,
+				"cutoff": 1000.0,
+				"resonance": 0.9,
+				"slope": 0,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 3552.0,
+			"position_y": 4848.0
+		},
+		"Gain_Pad": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.14
+			},
+			"position_x": 3984.0,
+			"position_y": 4848.0
+		},
+		"Quantize_PadRoot": {
+			"type": "NodeQuantize",
+			"params": {
+				"input_mode": 1,
+				"range": 1,
+				"low_note": 0,
+				"transpose": 0,
+				"root": 0,
+				"scale": 3
+			},
+			"position_x": 2256.0,
+			"position_y": 4272.0
+		},
+		"Slew_PadRoot": {
+			"type": "NodeSlew",
+			"params": {
+				"rise_ms": 260.0,
+				"fall_ms": 260.0,
+				"shape": 1
+			},
+			"position_x": 2688.0,
+			"position_y": 4272.0
+		},
+		"Oscillator_PadRoot": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 2,
+				"transpose": 0.0,
+				"detune": -9.0,
+				"frequency": 110.0,
+				"retrig": false
+			},
+			"position_x": 3120.0,
+			"position_y": 4272.0
+		},
+		"Math_PadThird": {
+			"type": "NodeMath",
+			"params": {
+				"operator": 0,
+				"scale": 1.0,
+				"value": 3.5
+			},
+			"position_x": 1824.0,
+			"position_y": 4656.0
+		},
+		"Quantize_PadThird": {
+			"type": "NodeQuantize",
+			"params": {
+				"input_mode": 1,
+				"range": 1,
+				"low_note": 0,
+				"transpose": 0,
+				"root": 0,
+				"scale": 3
+			},
+			"position_x": 2256.0,
+			"position_y": 4656.0
+		},
+		"Slew_PadThird": {
+			"type": "NodeSlew",
+			"params": {
+				"rise_ms": 260.0,
+				"fall_ms": 260.0,
+				"shape": 1
+			},
+			"position_x": 2688.0,
+			"position_y": 4656.0
+		},
+		"Oscillator_PadThird": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 2,
+				"transpose": 0.0,
+				"detune": -3.0,
+				"frequency": 110.0,
+				"retrig": false
+			},
+			"position_x": 3120.0,
+			"position_y": 4656.0
+		},
+		"Math_PadFifth": {
+			"type": "NodeMath",
+			"params": {
+				"operator": 0,
+				"scale": 1.0,
+				"value": 7.0
+			},
+			"position_x": 1824.0,
+			"position_y": 5040.0
+		},
+		"Quantize_PadFifth": {
+			"type": "NodeQuantize",
+			"params": {
+				"input_mode": 1,
+				"range": 1,
+				"low_note": 0,
+				"transpose": 0,
+				"root": 0,
+				"scale": 3
+			},
+			"position_x": 2256.0,
+			"position_y": 5040.0
+		},
+		"Slew_PadFifth": {
+			"type": "NodeSlew",
+			"params": {
+				"rise_ms": 260.0,
+				"fall_ms": 260.0,
+				"shape": 1
+			},
+			"position_x": 2688.0,
+			"position_y": 5040.0
+		},
+		"Oscillator_PadFifth": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 2,
+				"transpose": 0.0,
+				"detune": 4.0,
+				"frequency": 110.0,
+				"retrig": false
+			},
+			"position_x": 3120.0,
+			"position_y": 5040.0
+		},
+		"Math_PadSeventh": {
+			"type": "NodeMath",
+			"params": {
+				"operator": 0,
+				"scale": 1.0,
+				"value": 10.5
+			},
+			"position_x": 1824.0,
+			"position_y": 5424.0
+		},
+		"Quantize_PadSeventh": {
+			"type": "NodeQuantize",
+			"params": {
+				"input_mode": 1,
+				"range": 1,
+				"low_note": 0,
+				"transpose": 0,
+				"root": 0,
+				"scale": 3
+			},
+			"position_x": 2256.0,
+			"position_y": 5424.0
+		},
+		"Slew_PadSeventh": {
+			"type": "NodeSlew",
+			"params": {
+				"rise_ms": 260.0,
+				"fall_ms": 260.0,
+				"shape": 1
+			},
+			"position_x": 2688.0,
+			"position_y": 5424.0
+		},
+		"Oscillator_PadSeventh": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 2,
+				"transpose": 0.0,
+				"detune": 10.0,
+				"frequency": 110.0,
+				"retrig": false
+			},
+			"position_x": 3120.0,
+			"position_y": 5424.0
+		},
+		"Filter_Drone": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 0,
+				"cutoff": 450.0,
+				"resonance": 0.8,
+				"slope": 1,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 1392.0,
+			"position_y": 6192.0
+		},
+		"Gain_Drone": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.9
+			},
+			"position_x": 1824.0,
+			"position_y": 6384.0
+		},
+		"Oscillator_DroneLow": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 2,
+				"transpose": -12.0,
+				"detune": -6.0,
+				"frequency": 110.0,
+				"retrig": false
+			},
+			"position_x": 528.0,
+			"position_y": 5808.0
+		},
+		"Gain_DroneLow": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.16
+			},
+			"position_x": 960.0,
+			"position_y": 5808.0
+		},
+		"Oscillator_DroneLowWide": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 2,
+				"transpose": -12.0,
+				"detune": 6.0,
+				"frequency": 110.0,
+				"retrig": false
+			},
+			"position_x": 528.0,
+			"position_y": 6192.0
+		},
+		"Gain_DroneLowWide": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.16
+			},
+			"position_x": 960.0,
+			"position_y": 6192.0
+		},
+		"Oscillator_DroneFifth": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 2,
+				"transpose": -5.0,
+				"detune": 2.0,
+				"frequency": 110.0,
+				"retrig": false
+			},
+			"position_x": 528.0,
+			"position_y": 6576.0
+		},
+		"Gain_DroneFifth": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.09
+			},
+			"position_x": 960.0,
+			"position_y": 6576.0
+		},
+		"Oscillator_DroneSub": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 0,
+				"transpose": -24.0,
+				"detune": 0.0,
+				"frequency": 110.0,
+				"retrig": false
+			},
+			"position_x": 528.0,
+			"position_y": 6960.0
+		},
+		"Gain_DroneSub": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.24
+			},
+			"position_x": 960.0,
+			"position_y": 6960.0
+		},
+		"LFO_Beat": {
+			"type": "NodeLFO",
+			"params": {
+				"frequency": 0.07,
+				"waveform": 0,
+				"polarity": 0,
+				"range_mode": 0,
+				"mode": 0,
+				"rate_mode": 0,
+				"trigger_mode": 0,
+				"phase_offset": 0.0,
+				"output_scale": 1.0,
+				"sync_division_beats": 1.0
+			},
+			"position_x": 96.0,
+			"position_y": 6192.0
+		},
+		"SampleHold_Weather": {
+			"type": "NodeSampleHold",
+			"params": {
+				"mode": 0,
+				"polarity": 0,
+				"seed": 97
+			},
+			"position_x": 528.0,
+			"position_y": 7344.0
+		},
+		"Slew_Weather": {
+			"type": "NodeSlew",
+			"params": {
+				"rise_ms": 4000.0,
+				"fall_ms": 4000.0,
+				"shape": 1
+			},
+			"position_x": 960.0,
+			"position_y": 7344.0
+		},
+		"Noise_Wind": {
+			"type": "NodeNoise",
+			"params": {
+				"color": -0.3
+			},
+			"position_x": 1392.0,
+			"position_y": 7536.0
+		},
+		"Filter_Wind": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 2,
+				"cutoff": 700.0,
+				"resonance": 1.5,
+				"slope": 0,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 1824.0,
+			"position_y": 7536.0
+		},
+		"Gain_Wind": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.08
+			},
+			"position_x": 2256.0,
+			"position_y": 7536.0
+		},
+		"Clock_Arp": {
+			"type": "NodeClock",
+			"params": {
+				"rate": 20,
+				"tempo_source": 0,
+				"bpm": 88.0,
+				"swing": 0.0,
+				"gate": 0.4,
+				"run": 0
+			},
+			"position_x": 96.0,
+			"position_y": 8112.0
+		},
+		"Chance_Arp": {
+			"type": "NodeChance",
+			"params": {
+				"chance": 0.3,
+				"mode": 0,
+				"seed": 101
+			},
+			"position_x": 528.0,
+			"position_y": 8112.0
+		},
+		"Steps_ArpShape": {
+			"type": "NodeSteps",
+			"params": {
+				"length": 8,
+				"direction": 3,
+				"seed": 103,
+				"values": [
+					0.3333333333333333,
+					0.4305555555555556,
+					0.5277777777777778,
+					0.625,
+					0.6666666666666666,
+					0.7638888888888888,
+					0.8611111111111112,
+					1.0,
+					0.0,
+					0.0,
+					0.0,
+					0.0,
+					0.0,
+					0.0,
+					0.0,
+					0.0
+				],
+				"gates": [
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0
+				]
+			},
+			"position_x": 1392.0,
+			"position_y": 7920.0
+		},
+		"Math_ArpNote": {
+			"type": "NodeMath",
+			"params": {
+				"operator": 0,
+				"scale": 36.0,
+				"value": 0.0
+			},
+			"position_x": 1824.0,
+			"position_y": 7920.0
+		},
+		"Quantize_Arp": {
+			"type": "NodeQuantize",
+			"params": {
+				"input_mode": 1,
+				"range": 1,
+				"low_note": 0,
+				"transpose": 0,
+				"root": 0,
+				"scale": 3
+			},
+			"position_x": 2256.0,
+			"position_y": 7920.0
+		},
+		"GateLength_Arp": {
+			"type": "NodeGateLength",
+			"params": {
+				"length_ms": 40.0,
+				"retrigger": 0
+			},
+			"position_x": 960.0,
+			"position_y": 8496.0
+		},
+		"NoteOut_Arp": {
+			"type": "NodeNoteOut",
+			"params": {
+				"velocity": 0.8,
+				"channel": 1
+			},
+			"position_x": 2688.0,
+			"position_y": 8112.0
+		},
+		"Oscillator_ArpA": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 2,
+				"transpose": 0.0,
+				"detune": -8.0,
+				"frequency": 440.0,
+				"retrig": true
+			},
+			"position_x": 3120.0,
+			"position_y": 7728.0
+		},
+		"Oscillator_ArpB": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 2,
+				"transpose": 0.0,
+				"detune": 8.0,
+				"frequency": 440.0,
+				"retrig": true
+			},
+			"position_x": 3120.0,
+			"position_y": 8112.0
+		},
+		"Oscillator_ArpOctave": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 1,
+				"transpose": -12.0,
+				"detune": 0.0,
+				"frequency": 440.0,
+				"retrig": true
+			},
+			"position_x": 3120.0,
+			"position_y": 8496.0
+		},
+		"Gain_ArpA": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.16
+			},
+			"position_x": 3552.0,
+			"position_y": 7728.0
+		},
+		"Gain_ArpB": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.16
+			},
+			"position_x": 3552.0,
+			"position_y": 8112.0
+		},
+		"Gain_ArpOctave": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.05
+			},
+			"position_x": 3552.0,
+			"position_y": 8496.0
+		},
+		"Filter_Arp": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 0,
+				"cutoff": 900.0,
+				"resonance": 1.8,
+				"slope": 1,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 3984.0,
+			"position_y": 8112.0
+		},
+		"ADSR_ArpFilter": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 1.0,
+				"decay_ms": 140.0,
+				"sustain_lvl": 0.0,
+				"release_ms": 120.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 3984.0,
+			"position_y": 8496.0
+		},
+		"ADSR_Arp": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 1.0,
+				"decay_ms": 230.0,
+				"sustain_lvl": 0.0,
+				"release_ms": 200.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 4416.0,
+			"position_y": 8112.0
+		},
+		"Gain_Arp": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.5
+			},
+			"position_x": 4848.0,
+			"position_y": 8112.0
+		},
+		"Euclid_Heart": {
+			"type": "NodeEuclid",
+			"params": {
+				"hits": 3,
+				"steps": 8,
+				"rotate": 0
+			},
+			"position_x": 528.0,
+			"position_y": 9072.0
+		},
+		"GateLength_Heart": {
+			"type": "NodeGateLength",
+			"params": {
+				"length_ms": 30.0,
+				"retrigger": 0
+			},
+			"position_x": 960.0,
+			"position_y": 9072.0
+		},
+		"Oscillator_Heart": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 0,
+				"transpose": 0.0,
+				"detune": 0.0,
+				"frequency": 44.0,
+				"retrig": false
+			},
+			"position_x": 1392.0,
+			"position_y": 8880.0
+		},
+		"ADSR_HeartPitch": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 0.5,
+				"decay_ms": 60.0,
+				"sustain_lvl": 0.0,
+				"release_ms": 30.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 1392.0,
+			"position_y": 9264.0
+		},
+		"ADSR_Heart": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 2.0,
+				"decay_ms": 320.0,
+				"sustain_lvl": 0.0,
+				"release_ms": 120.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 1824.0,
+			"position_y": 9072.0
+		},
+		"Gain_Heart": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.0
+			},
+			"position_x": 2256.0,
+			"position_y": 9072.0
+		},
+		"Delay_Arp": {
+			"type": "NodeDelay",
+			"params": {
+				"interval": 511.4,
+				"feedback": 0.45,
+				"mix": 0.3
+			},
+			"position_x": 6144.0,
+			"position_y": 8112.0
+		},
+		"Delay_Lead": {
+			"type": "NodeDelay",
+			"params": {
+				"interval": 681.8,
+				"feedback": 0.5,
+				"mix": 0.28
+			},
+			"position_x": 6576.0,
+			"position_y": 2544.0
+		},
+		"Chorus_Wide": {
+			"type": "NodeChorus",
+			"params": {
+				"rate_hz": 0.18,
+				"depth_ms": 4.0,
+				"delay_ms": 14.0,
+				"mix": 0.35,
+				"feedback": 0.0
+			},
+			"position_x": 6144.0,
+			"position_y": 5424.0
+		},
+		"Reverb_Cathedral": {
+			"type": "NodeReverb",
+			"params": {
+				"type": 2,
+				"size": 0.95,
+				"decay": 0.9,
+				"diffusion": 0.7,
+				"pre_delay": 40.0,
+				"motion": 0.35,
+				"mix": 0.32
+			},
+			"position_x": 7008.0,
+			"position_y": 4656.0
+		},
+		"PitchShifter_Shimmer": {
+			"type": "NodePitchShifter",
+			"params": {
+				"pitch": 12.0,
+				"grain": 90.0,
+				"smooth": 0.75,
+				"drift": 0.3,
+				"formant": 0.0,
+				"mix": 0.05
+			},
+			"position_x": 7440.0,
+			"position_y": 4656.0
+		},
+		"Stereo_Wide": {
+			"type": "NodeStereo",
+			"params": {
+				"mid_gain": 0.0,
+				"side_gain": 2.0,
+				"pan": 0.0
+			},
+			"position_x": 7872.0,
+			"position_y": 4656.0
+		},
+		"Output_Main": {
+			"type": "NodeOutput",
+			"params": {
+				"volume": 0.8
+			},
+			"position_x": 8304.0,
+			"position_y": 4656.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "Clock_Pulse",
+			"from_port": 0,
+			"to_node": "Counter_Phrase",
+			"to_port": 0
+		},
+		{
+			"from_node": "Counter_Phrase",
+			"from_port": 1,
+			"to_node": "Chance_NewPhrase",
+			"to_port": 0
+		},
+		{
+			"from_node": "Chance_NewPhrase",
+			"from_port": 0,
+			"to_node": "SampleHold_PickLow",
+			"to_port": 1
+		},
+		{
+			"from_node": "Chance_NewPhrase",
+			"from_port": 0,
+			"to_node": "SampleHold_PickHigh",
+			"to_port": 1
+		},
+		{
+			"from_node": "SampleHold_PickLow",
+			"from_port": 0,
+			"to_node": "Compare_PickLow",
+			"to_port": 0
+		},
+		{
+			"from_node": "SampleHold_PickHigh",
+			"from_port": 0,
+			"to_node": "Compare_PickHigh",
+			"to_port": 0
+		},
+		{
+			"from_node": "Counter_Phrase",
+			"from_port": 1,
+			"to_node": "Counter_Section",
+			"to_port": 0
+		},
+		{
+			"from_node": "Counter_Section",
+			"from_port": 1,
+			"to_node": "Latch_Section",
+			"to_port": 0
+		},
+		{
+			"from_node": "Latch_Section",
+			"from_port": 0,
+			"to_node": "Logic_LeadOn",
+			"to_port": 0
+		},
+		{
+			"from_node": "Math_LeadAlways",
+			"from_port": 0,
+			"to_node": "Logic_LeadOn",
+			"to_port": 1
+		},
+		{
+			"from_node": "Clock_Pulse",
+			"from_port": 0,
+			"to_node": "Steps_Rise",
+			"to_port": 0
+		},
+		{
+			"from_node": "Counter_Phrase",
+			"from_port": 0,
+			"to_node": "Steps_Rise",
+			"to_port": 2
+		},
+		{
+			"from_node": "Clock_Pulse",
+			"from_port": 0,
+			"to_node": "Steps_Call",
+			"to_port": 0
+		},
+		{
+			"from_node": "Counter_Phrase",
+			"from_port": 0,
+			"to_node": "Steps_Call",
+			"to_port": 2
+		},
+		{
+			"from_node": "Clock_Pulse",
+			"from_port": 0,
+			"to_node": "Steps_Fall",
+			"to_port": 0
+		},
+		{
+			"from_node": "Counter_Phrase",
+			"from_port": 0,
+			"to_node": "Steps_Fall",
+			"to_port": 2
+		},
+		{
+			"from_node": "Clock_Pulse",
+			"from_port": 0,
+			"to_node": "Steps_Answer",
+			"to_port": 0
+		},
+		{
+			"from_node": "Counter_Phrase",
+			"from_port": 0,
+			"to_node": "Steps_Answer",
+			"to_port": 2
+		},
+		{
+			"from_node": "Steps_Rise",
+			"from_port": 0,
+			"to_node": "Switch_ValueLow",
+			"to_port": 0
+		},
+		{
+			"from_node": "Steps_Call",
+			"from_port": 0,
+			"to_node": "Switch_ValueLow",
+			"to_port": 1
+		},
+		{
+			"from_node": "Steps_Fall",
+			"from_port": 0,
+			"to_node": "Switch_ValueHigh",
+			"to_port": 0
+		},
+		{
+			"from_node": "Steps_Answer",
+			"from_port": 0,
+			"to_node": "Switch_ValueHigh",
+			"to_port": 1
+		},
+		{
+			"from_node": "Compare_PickLow",
+			"from_port": 0,
+			"to_node": "Switch_ValueLow",
+			"to_port": 2
+		},
+		{
+			"from_node": "Compare_PickLow",
+			"from_port": 0,
+			"to_node": "Switch_ValueHigh",
+			"to_port": 2
+		},
+		{
+			"from_node": "Switch_ValueLow",
+			"from_port": 0,
+			"to_node": "Switch_Value",
+			"to_port": 0
+		},
+		{
+			"from_node": "Switch_ValueHigh",
+			"from_port": 0,
+			"to_node": "Switch_Value",
+			"to_port": 1
+		},
+		{
+			"from_node": "Compare_PickHigh",
+			"from_port": 0,
+			"to_node": "Switch_Value",
+			"to_port": 2
+		},
+		{
+			"from_node": "Steps_Rise",
+			"from_port": 1,
+			"to_node": "Switch_GateLow",
+			"to_port": 0
+		},
+		{
+			"from_node": "Steps_Call",
+			"from_port": 1,
+			"to_node": "Switch_GateLow",
+			"to_port": 1
+		},
+		{
+			"from_node": "Steps_Fall",
+			"from_port": 1,
+			"to_node": "Switch_GateHigh",
+			"to_port": 0
+		},
+		{
+			"from_node": "Steps_Answer",
+			"from_port": 1,
+			"to_node": "Switch_GateHigh",
+			"to_port": 1
+		},
+		{
+			"from_node": "Compare_PickLow",
+			"from_port": 0,
+			"to_node": "Switch_GateLow",
+			"to_port": 2
+		},
+		{
+			"from_node": "Compare_PickLow",
+			"from_port": 0,
+			"to_node": "Switch_GateHigh",
+			"to_port": 2
+		},
+		{
+			"from_node": "Switch_GateLow",
+			"from_port": 0,
+			"to_node": "Switch_Gate",
+			"to_port": 0
+		},
+		{
+			"from_node": "Switch_GateHigh",
+			"from_port": 0,
+			"to_node": "Switch_Gate",
+			"to_port": 1
+		},
+		{
+			"from_node": "Compare_PickHigh",
+			"from_port": 0,
+			"to_node": "Switch_Gate",
+			"to_port": 2
+		},
+		{
+			"from_node": "Counter_Phrase",
+			"from_port": 1,
+			"to_node": "Steps_Progression",
+			"to_port": 0
+		},
+		{
+			"from_node": "Switch_Value",
+			"from_port": 0,
+			"to_node": "Math_Transpose",
+			"to_port": 0
+		},
+		{
+			"from_node": "Steps_Progression",
+			"from_port": 0,
+			"to_node": "Math_Transpose",
+			"to_port": 1
+		},
+		{
+			"from_node": "Steps_Progression",
+			"from_port": 0,
+			"to_node": "Math_ChordRoot",
+			"to_port": 0
+		},
+		{
+			"from_node": "Key_Main",
+			"from_port": 1,
+			"to_node": "Math_ChordRoot",
+			"to_port": 1
+		},
+		{
+			"from_node": "Slew_Glide",
+			"from_port": 0,
+			"to_node": "Oscillator_LeadA",
+			"to_port": 3
+		},
+		{
+			"from_node": "Slew_Glide",
+			"from_port": 0,
+			"to_node": "Oscillator_LeadB",
+			"to_port": 3
+		},
+		{
+			"from_node": "Slew_Glide",
+			"from_port": 0,
+			"to_node": "Oscillator_LeadSub",
+			"to_port": 3
+		},
+		{
+			"from_node": "Logic_LeadGate",
+			"from_port": 0,
+			"to_node": "ADSR_LeadFilter",
+			"to_port": 1
+		},
+		{
+			"from_node": "Logic_LeadGate",
+			"from_port": 0,
+			"to_node": "ADSR_Lead",
+			"to_port": 1
+		},
+		{
+			"from_node": "Math_Transpose",
+			"from_port": 0,
+			"to_node": "Quantize_Lead",
+			"to_port": 0
+		},
+		{
+			"from_node": "Key_Main",
+			"from_port": 0,
+			"to_node": "Quantize_Lead",
+			"to_port": 2
+		},
+		{
+			"from_node": "Quantize_Lead",
+			"from_port": 0,
+			"to_node": "Slew_Glide",
+			"to_port": 0
+		},
+		{
+			"from_node": "Switch_Gate",
+			"from_port": 0,
+			"to_node": "Logic_LeadGate",
+			"to_port": 0
+		},
+		{
+			"from_node": "Logic_LeadOn",
+			"from_port": 0,
+			"to_node": "Logic_LeadGate",
+			"to_port": 1
+		},
+		{
+			"from_node": "Oscillator_LeadA",
+			"from_port": 0,
+			"to_node": "Gain_LeadA",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_LeadA",
+			"from_port": 0,
+			"to_node": "Filter_Lead",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_LeadB",
+			"from_port": 0,
+			"to_node": "Gain_LeadB",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_LeadB",
+			"from_port": 0,
+			"to_node": "Filter_Lead",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_LeadSub",
+			"from_port": 0,
+			"to_node": "Gain_LeadSub",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_LeadSub",
+			"from_port": 0,
+			"to_node": "Filter_Lead",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Lead",
+			"from_port": 0,
+			"to_node": "ADSR_Lead",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Lead",
+			"from_port": 0,
+			"to_node": "Gain_Lead",
+			"to_port": 0
+		},
+		{
+			"from_node": "Quantize_Bell",
+			"from_port": 0,
+			"to_node": "Oscillator_Bell",
+			"to_port": 3
+		},
+		{
+			"from_node": "Quantize_Bell",
+			"from_port": 0,
+			"to_node": "Oscillator_BellPartial",
+			"to_port": 3
+		},
+		{
+			"from_node": "GateLength_Bell",
+			"from_port": 0,
+			"to_node": "ADSR_Bell",
+			"to_port": 1
+		},
+		{
+			"from_node": "Clock_Pulse",
+			"from_port": 0,
+			"to_node": "ShiftRegister_Memory",
+			"to_port": 0
+		},
+		{
+			"from_node": "Math_Transpose",
+			"from_port": 0,
+			"to_node": "ShiftRegister_Memory",
+			"to_port": 1
+		},
+		{
+			"from_node": "Switch_Gate",
+			"from_port": 0,
+			"to_node": "ShiftRegister_Memory",
+			"to_port": 2
+		},
+		{
+			"from_node": "Clock_Pulse",
+			"from_port": 0,
+			"to_node": "Chance_Bell",
+			"to_port": 0
+		},
+		{
+			"from_node": "Chance_Bell",
+			"from_port": 0,
+			"to_node": "GateLength_Bell",
+			"to_port": 0
+		},
+		{
+			"from_node": "ShiftRegister_Memory",
+			"from_port": 4,
+			"to_node": "Quantize_Bell",
+			"to_port": 0
+		},
+		{
+			"from_node": "GateLength_Bell",
+			"from_port": 0,
+			"to_node": "Quantize_Bell",
+			"to_port": 1
+		},
+		{
+			"from_node": "Key_Main",
+			"from_port": 0,
+			"to_node": "Quantize_Bell",
+			"to_port": 2
+		},
+		{
+			"from_node": "Oscillator_Bell",
+			"from_port": 0,
+			"to_node": "ADSR_Bell",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_BellPartial",
+			"from_port": 0,
+			"to_node": "Gain_BellPartial",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_BellPartial",
+			"from_port": 0,
+			"to_node": "ADSR_Bell",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Bell",
+			"from_port": 0,
+			"to_node": "Gain_Bell",
+			"to_port": 0
+		},
+		{
+			"from_node": "Slew_PadRoot",
+			"from_port": 0,
+			"to_node": "Oscillator_PadRoot",
+			"to_port": 3
+		},
+		{
+			"from_node": "Math_ChordRoot",
+			"from_port": 0,
+			"to_node": "Quantize_PadRoot",
+			"to_port": 0
+		},
+		{
+			"from_node": "Key_Main",
+			"from_port": 0,
+			"to_node": "Quantize_PadRoot",
+			"to_port": 2
+		},
+		{
+			"from_node": "Quantize_PadRoot",
+			"from_port": 0,
+			"to_node": "Slew_PadRoot",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_PadRoot",
+			"from_port": 0,
+			"to_node": "Filter_Pad",
+			"to_port": 0
+		},
+		{
+			"from_node": "Math_ChordRoot",
+			"from_port": 0,
+			"to_node": "Math_PadThird",
+			"to_port": 0
+		},
+		{
+			"from_node": "Slew_PadThird",
+			"from_port": 0,
+			"to_node": "Oscillator_PadThird",
+			"to_port": 3
+		},
+		{
+			"from_node": "Math_PadThird",
+			"from_port": 0,
+			"to_node": "Quantize_PadThird",
+			"to_port": 0
+		},
+		{
+			"from_node": "Key_Main",
+			"from_port": 0,
+			"to_node": "Quantize_PadThird",
+			"to_port": 2
+		},
+		{
+			"from_node": "Quantize_PadThird",
+			"from_port": 0,
+			"to_node": "Slew_PadThird",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_PadThird",
+			"from_port": 0,
+			"to_node": "Filter_Pad",
+			"to_port": 0
+		},
+		{
+			"from_node": "Math_ChordRoot",
+			"from_port": 0,
+			"to_node": "Math_PadFifth",
+			"to_port": 0
+		},
+		{
+			"from_node": "Slew_PadFifth",
+			"from_port": 0,
+			"to_node": "Oscillator_PadFifth",
+			"to_port": 3
+		},
+		{
+			"from_node": "Math_PadFifth",
+			"from_port": 0,
+			"to_node": "Quantize_PadFifth",
+			"to_port": 0
+		},
+		{
+			"from_node": "Key_Main",
+			"from_port": 0,
+			"to_node": "Quantize_PadFifth",
+			"to_port": 2
+		},
+		{
+			"from_node": "Quantize_PadFifth",
+			"from_port": 0,
+			"to_node": "Slew_PadFifth",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_PadFifth",
+			"from_port": 0,
+			"to_node": "Filter_Pad",
+			"to_port": 0
+		},
+		{
+			"from_node": "Math_ChordRoot",
+			"from_port": 0,
+			"to_node": "Math_PadSeventh",
+			"to_port": 0
+		},
+		{
+			"from_node": "Slew_PadSeventh",
+			"from_port": 0,
+			"to_node": "Oscillator_PadSeventh",
+			"to_port": 3
+		},
+		{
+			"from_node": "Math_PadSeventh",
+			"from_port": 0,
+			"to_node": "Quantize_PadSeventh",
+			"to_port": 0
+		},
+		{
+			"from_node": "Key_Main",
+			"from_port": 0,
+			"to_node": "Quantize_PadSeventh",
+			"to_port": 2
+		},
+		{
+			"from_node": "Quantize_PadSeventh",
+			"from_port": 0,
+			"to_node": "Slew_PadSeventh",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_PadSeventh",
+			"from_port": 0,
+			"to_node": "Filter_Pad",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Pad",
+			"from_port": 0,
+			"to_node": "Gain_Pad",
+			"to_port": 0
+		},
+		{
+			"from_node": "Key_Main",
+			"from_port": 1,
+			"to_node": "Oscillator_DroneLow",
+			"to_port": 3
+		},
+		{
+			"from_node": "Oscillator_DroneLow",
+			"from_port": 0,
+			"to_node": "Gain_DroneLow",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_DroneLow",
+			"from_port": 0,
+			"to_node": "Filter_Drone",
+			"to_port": 0
+		},
+		{
+			"from_node": "Key_Main",
+			"from_port": 1,
+			"to_node": "Oscillator_DroneLowWide",
+			"to_port": 3
+		},
+		{
+			"from_node": "Oscillator_DroneLowWide",
+			"from_port": 0,
+			"to_node": "Gain_DroneLowWide",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_DroneLowWide",
+			"from_port": 0,
+			"to_node": "Filter_Drone",
+			"to_port": 0
+		},
+		{
+			"from_node": "Key_Main",
+			"from_port": 1,
+			"to_node": "Oscillator_DroneFifth",
+			"to_port": 3
+		},
+		{
+			"from_node": "Oscillator_DroneFifth",
+			"from_port": 0,
+			"to_node": "Gain_DroneFifth",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_DroneFifth",
+			"from_port": 0,
+			"to_node": "Filter_Drone",
+			"to_port": 0
+		},
+		{
+			"from_node": "Key_Main",
+			"from_port": 1,
+			"to_node": "Oscillator_DroneSub",
+			"to_port": 3
+		},
+		{
+			"from_node": "Oscillator_DroneSub",
+			"from_port": 0,
+			"to_node": "Gain_DroneSub",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_DroneSub",
+			"from_port": 0,
+			"to_node": "Gain_Drone",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Drone",
+			"from_port": 0,
+			"to_node": "Gain_Drone",
+			"to_port": 0
+		},
+		{
+			"from_node": "Clock_Pulse",
+			"from_port": 1,
+			"to_node": "SampleHold_Weather",
+			"to_port": 1
+		},
+		{
+			"from_node": "SampleHold_Weather",
+			"from_port": 0,
+			"to_node": "Slew_Weather",
+			"to_port": 0
+		},
+		{
+			"from_node": "Noise_Wind",
+			"from_port": 0,
+			"to_node": "Filter_Wind",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Wind",
+			"from_port": 0,
+			"to_node": "Gain_Wind",
+			"to_port": 0
+		},
+		{
+			"from_node": "NoteOut_Arp",
+			"from_port": 0,
+			"to_node": "Oscillator_ArpA",
+			"to_port": 0
+		},
+		{
+			"from_node": "NoteOut_Arp",
+			"from_port": 0,
+			"to_node": "Oscillator_ArpB",
+			"to_port": 0
+		},
+		{
+			"from_node": "NoteOut_Arp",
+			"from_port": 0,
+			"to_node": "Oscillator_ArpOctave",
+			"to_port": 0
+		},
+		{
+			"from_node": "NoteOut_Arp",
+			"from_port": 0,
+			"to_node": "ADSR_ArpFilter",
+			"to_port": 1
+		},
+		{
+			"from_node": "NoteOut_Arp",
+			"from_port": 0,
+			"to_node": "ADSR_Arp",
+			"to_port": 1
+		},
+		{
+			"from_node": "Clock_Arp",
+			"from_port": 0,
+			"to_node": "Chance_Arp",
+			"to_port": 0
+		},
+		{
+			"from_node": "Chance_Arp",
+			"from_port": 0,
+			"to_node": "Steps_ArpShape",
+			"to_port": 0
+		},
+		{
+			"from_node": "Chance_Arp",
+			"from_port": 0,
+			"to_node": "GateLength_Arp",
+			"to_port": 0
+		},
+		{
+			"from_node": "Steps_ArpShape",
+			"from_port": 0,
+			"to_node": "Math_ArpNote",
+			"to_port": 0
+		},
+		{
+			"from_node": "Math_ChordRoot",
+			"from_port": 0,
+			"to_node": "Math_ArpNote",
+			"to_port": 1
+		},
+		{
+			"from_node": "Math_ArpNote",
+			"from_port": 0,
+			"to_node": "Quantize_Arp",
+			"to_port": 0
+		},
+		{
+			"from_node": "Key_Main",
+			"from_port": 0,
+			"to_node": "Quantize_Arp",
+			"to_port": 2
+		},
+		{
+			"from_node": "GateLength_Arp",
+			"from_port": 0,
+			"to_node": "NoteOut_Arp",
+			"to_port": 0
+		},
+		{
+			"from_node": "Quantize_Arp",
+			"from_port": 0,
+			"to_node": "NoteOut_Arp",
+			"to_port": 1
+		},
+		{
+			"from_node": "Oscillator_ArpA",
+			"from_port": 0,
+			"to_node": "Gain_ArpA",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_ArpA",
+			"from_port": 0,
+			"to_node": "Filter_Arp",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_ArpB",
+			"from_port": 0,
+			"to_node": "Gain_ArpB",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_ArpB",
+			"from_port": 0,
+			"to_node": "Filter_Arp",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_ArpOctave",
+			"from_port": 0,
+			"to_node": "Gain_ArpOctave",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_ArpOctave",
+			"from_port": 0,
+			"to_node": "Filter_Arp",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Arp",
+			"from_port": 0,
+			"to_node": "ADSR_Arp",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Arp",
+			"from_port": 0,
+			"to_node": "Gain_Arp",
+			"to_port": 0
+		},
+		{
+			"from_node": "GateLength_Heart",
+			"from_port": 0,
+			"to_node": "ADSR_HeartPitch",
+			"to_port": 1
+		},
+		{
+			"from_node": "GateLength_Heart",
+			"from_port": 0,
+			"to_node": "ADSR_Heart",
+			"to_port": 1
+		},
+		{
+			"from_node": "Clock_Pulse",
+			"from_port": 0,
+			"to_node": "Euclid_Heart",
+			"to_port": 0
+		},
+		{
+			"from_node": "Euclid_Heart",
+			"from_port": 0,
+			"to_node": "GateLength_Heart",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Heart",
+			"from_port": 0,
+			"to_node": "ADSR_Heart",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Heart",
+			"from_port": 0,
+			"to_node": "Gain_Heart",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Lead",
+			"from_port": 0,
+			"to_node": "Delay_Lead",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Bell",
+			"from_port": 0,
+			"to_node": "Delay_Lead",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Arp",
+			"from_port": 0,
+			"to_node": "Delay_Arp",
+			"to_port": 0
+		},
+		{
+			"from_node": "Delay_Arp",
+			"from_port": 0,
+			"to_node": "Reverb_Cathedral",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Pad",
+			"from_port": 0,
+			"to_node": "Chorus_Wide",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Drone",
+			"from_port": 0,
+			"to_node": "Chorus_Wide",
+			"to_port": 0
+		},
+		{
+			"from_node": "Chorus_Wide",
+			"from_port": 0,
+			"to_node": "Reverb_Cathedral",
+			"to_port": 0
+		},
+		{
+			"from_node": "Delay_Lead",
+			"from_port": 0,
+			"to_node": "Reverb_Cathedral",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Wind",
+			"from_port": 0,
+			"to_node": "Reverb_Cathedral",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Heart",
+			"from_port": 0,
+			"to_node": "Reverb_Cathedral",
+			"to_port": 0
+		},
+		{
+			"from_node": "Reverb_Cathedral",
+			"from_port": 0,
+			"to_node": "PitchShifter_Shimmer",
+			"to_port": 0
+		},
+		{
+			"from_node": "PitchShifter_Shimmer",
+			"from_port": 0,
+			"to_node": "Stereo_Wide",
+			"to_port": 0
+		},
+		{
+			"from_node": "Stereo_Wide",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": [
+		{
+			"id": 1,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "ADSR_LeadFilter",
+			"source_port": 1,
+			"target_node": "Filter_Lead",
+			"target_port": 1,
+			"depth": 2200.0,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": 0.0,
+			"max_value": 2200.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#73c8ff",
+			"label": "lead opens",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 2,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "LFO_Beat",
+			"source_port": 0,
+			"target_node": "Oscillator_DroneLowWide",
+			"target_port": 2,
+			"depth": 0.5,
+			"is_bipolar": true,
+			"input_mode": "bipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -0.5,
+			"max_value": 0.5,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#a9b36a",
+			"label": "slow beating",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 3,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "Slew_Weather",
+			"source_port": 0,
+			"target_node": "Filter_Drone",
+			"target_port": 1,
+			"depth": 700.0,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": 0.0,
+			"max_value": 700.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#c18cff",
+			"label": "drone breathes",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 4,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "Slew_Weather",
+			"source_port": 0,
+			"target_node": "Filter_Pad",
+			"target_port": 1,
+			"depth": 900.0,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": 0.0,
+			"max_value": 900.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#ff9a6a",
+			"label": "pad breathes",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 5,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "Slew_Weather",
+			"source_port": 0,
+			"target_node": "Filter_Wind",
+			"target_port": 1,
+			"depth": 1200.0,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": 0.0,
+			"max_value": 1200.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#6ad6b0",
+			"label": "wind gusts",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 6,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "Slew_Weather",
+			"source_port": 0,
+			"target_node": "Gain_Wind",
+			"target_port": 1,
+			"depth": 0.08,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": 0.0,
+			"max_value": 0.08,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#e0c050",
+			"label": "wind swells",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 7,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "ADSR_ArpFilter",
+			"source_port": 1,
+			"target_node": "Filter_Arp",
+			"target_port": 1,
+			"depth": 2600.0,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": 0.0,
+			"max_value": 2600.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#73c8ff",
+			"label": "arp pluck",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 8,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "ADSR_HeartPitch",
+			"source_port": 1,
+			"target_node": "Oscillator_Heart",
+			"target_port": 2,
+			"depth": 70.0,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": 0.0,
+			"max_value": 70.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#a9b36a",
+			"label": "thump drop",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 9,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "Slew_Weather",
+			"source_port": 0,
+			"target_node": "Reverb_Cathedral",
+			"target_port": 5,
+			"depth": 0.3,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": 0.0,
+			"max_value": 0.3,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#c18cff",
+			"label": "the hall moves",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		}
+	]
+}

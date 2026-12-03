@@ -6,7 +6,7 @@
 	"description": "Patches that play themselves: rhythms, tunes and slow weather made from the Audio Engine's generative nodes. Load one and it starts.",
 	"homepage": "https://github.com/ilariodeangelis77/audio-engine-generative-presets",
 	"license": "CC-BY-4.0",
-	"updated": "2026-12-02T16:49:16Z",
+	"updated": "2026-12-03T00:31:31Z",
 	"presets": [
 		{
 			"path": "Module Presets/D Dorian, Two Octaves.graph",
@@ -209,6 +209,28 @@
 			"license": "CC-BY-4.0"
 		},
 		{
+			"path": "Patches/Showcase/Saw Cathedral.graph",
+			"id": "e0d61c92-54d5-5b05-b85c-fa73693790cb",
+			"version": 1,
+			"sha256": "d81abdad7f9f97208ecde336899df0a5be18ca8f537cc6bca3965b38342b36b9",
+			"size": 127174,
+			"kind": "patch",
+			"name": "Saw Cathedral",
+			"category": "Drone & Atmosphere",
+			"tags": [
+				"Evolving",
+				"Ambient",
+				"Wide",
+				"Poly",
+				"Tempo-synced",
+				"Cinematic",
+				"Generative",
+				"Lodestone"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
 			"path": "Patches/Slow Systems/Glass Rain.graph",
 			"id": "daa063a7-a136-50f9-a4af-721d2947a9ae",
 			"version": 2,
@@ -381,6 +403,32 @@
 					]
 				},
 				"accent": "#4fc4d1",
+				"credit": "Original art by Ilario De Angelis, drawn by make_demo_preset_repo.py from shapes and noise"
+			}
+		},
+		{
+			"id": "showcase",
+			"name": "Showcase",
+			"description": "One whole piece that plays itself, built from nearly every generative node and moved by the Lodestone field.",
+			"folders": [
+				"Patches/Showcase"
+			],
+			"art": {
+				"tile": {
+					"path": "packs/showcase/tile.png",
+					"sha256": "2929c5f84453a266cc003ada7058a167c7309950ea6287dd20dd36e732702964",
+					"size": 56913
+				},
+				"banner": {
+					"path": "packs/showcase/banner.png",
+					"sha256": "c88879fa4d11420b0d1ac79d9048db562c87f7980bd92bc237317ecaed3bc8b5",
+					"size": 154980,
+					"focus": [
+						0.71875,
+						0.5
+					]
+				},
+				"accent": "#d9645a",
 				"credit": "Original art by Ilario De Angelis, drawn by make_demo_preset_repo.py from shapes and noise"
 			}
 		},
