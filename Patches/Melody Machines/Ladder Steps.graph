@@ -316,6 +316,44 @@
 		"made_with": "Audio Engine (graph format 1)",
 		"license": "CC-BY-4.0"
 	},
+	"cable_pins": {
+		"pins": {
+			"pin_1": {
+				"x": 1416.0,
+				"y": 792.0
+			},
+			"pin_2": {
+				"x": 1416.0,
+				"y": 1128.0
+			},
+			"pin_3": {
+				"x": 3432.0,
+				"y": 792.0
+			}
+		},
+		"routes": [
+			{
+				"from_node": "Steps_Figure",
+				"from_port": 1,
+				"to_node": "ADSR_Filter",
+				"to_port": 1,
+				"pins": [
+					"pin_1",
+					"pin_2"
+				]
+			},
+			{
+				"from_node": "Steps_Figure",
+				"from_port": 1,
+				"to_node": "ADSR_Amp",
+				"to_port": 1,
+				"pins": [
+					"pin_1",
+					"pin_3"
+				]
+			}
+		]
+	},
 	"nodes": {
 		"Clock_Main": {
 			"type": "NodeClock",
@@ -327,7 +365,7 @@
 				"gate": 0.5,
 				"run": 0
 			},
-			"position_x": 96.0,
+			"position_x": 144.0,
 			"position_y": 816.0
 		},
 		"Steps_Figure": {
@@ -373,8 +411,8 @@
 					1.0
 				]
 			},
-			"position_x": 528.0,
-			"position_y": 432.0
+			"position_x": 576.0,
+			"position_y": 480.0
 		},
 		"Counter_Bars": {
 			"type": "NodeCounter",
@@ -382,7 +420,7 @@
 				"length": 4,
 				"direction": 0
 			},
-			"position_x": 528.0,
+			"position_x": 576.0,
 			"position_y": 1200.0
 		},
 		"Math_Ladder": {
@@ -392,7 +430,7 @@
 				"scale": 0.0833,
 				"value": 0.0
 			},
-			"position_x": 960.0,
+			"position_x": 1008.0,
 			"position_y": 816.0
 		},
 		"Quantize_Figure": {
@@ -405,13 +443,13 @@
 				"root": 9,
 				"scale": 2
 			},
-			"position_x": 1392.0,
+			"position_x": 1440.0,
 			"position_y": 816.0
 		},
 		"NoteToHz_Figure": {
 			"type": "NodeNoteToHz",
 			"params": {},
-			"position_x": 1824.0,
+			"position_x": 1872.0,
 			"position_y": 816.0
 		},
 		"Oscillator_Square": {
@@ -479,7 +517,7 @@
 				"output_scale": 1.0
 			},
 			"position_x": 2688.0,
-			"position_y": 1584.0
+			"position_y": 1536.0
 		},
 		"ADSR_Amp": {
 			"type": "NodeADSR",
@@ -515,7 +553,7 @@
 				"motion": 0.2,
 				"mix": 0.15
 			},
-			"position_x": 4416.0,
+			"position_x": 4272.0,
 			"position_y": 816.0
 		},
 		"Output_Main": {
@@ -523,7 +561,7 @@
 			"params": {
 				"volume": 0.8
 			},
-			"position_x": 4848.0,
+			"position_x": 4608.0,
 			"position_y": 816.0
 		}
 	},

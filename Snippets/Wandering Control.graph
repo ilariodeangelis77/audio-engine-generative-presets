@@ -33,7 +33,7 @@
 				"gate": 0.5,
 				"run": 0
 			},
-			"position_x": 96.0,
+			"position_x": 144.0,
 			"position_y": 48.0
 		},
 		"SampleHold_Value": {
@@ -53,7 +53,7 @@
 				"fall_ms": 2000.0,
 				"shape": 1
 			},
-			"position_x": 960.0,
+			"position_x": 912.0,
 			"position_y": 48.0
 		}
 	},

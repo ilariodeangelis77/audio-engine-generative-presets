@@ -4266,6 +4266,277 @@
 		"made_with": "Audio Engine (graph format 1)",
 		"license": "CC-BY-4.0"
 	},
+	"cable_pins": {
+		"pins": {
+			"pin_1": {
+				"x": 2568.0,
+				"y": 1560.0
+			},
+			"pin_2": {
+				"x": 2568.0,
+				"y": 1800.0
+			},
+			"pin_3": {
+				"x": 2232.0,
+				"y": 2328.0
+			},
+			"pin_4": {
+				"x": 3000.0,
+				"y": 1992.0
+			},
+			"pin_5": {
+				"x": 4812.0,
+				"y": 2592.0
+			},
+			"pin_6": {
+				"x": 5400.0,
+				"y": 2232.0
+			},
+			"pin_7": {
+				"x": 2136.0,
+				"y": 4632.0
+			},
+			"pin_8": {
+				"x": 2232.0,
+				"y": 3936.0
+			},
+			"pin_9": {
+				"x": 3528.0,
+				"y": 1872.0
+			},
+			"pin_10": {
+				"x": 3432.0,
+				"y": 1752.0
+			},
+			"pin_11": {
+				"x": 4812.0,
+				"y": 3360.0
+			},
+			"pin_12": {
+				"x": 504.0,
+				"y": 696.0
+			},
+			"pin_13": {
+				"x": 936.0,
+				"y": 1080.0
+			},
+			"pin_14": {
+				"x": 2232.0,
+				"y": 2808.0
+			},
+			"pin_15": {
+				"x": 3864.0,
+				"y": 3288.0
+			},
+			"pin_16": {
+				"x": 2136.0,
+				"y": 5016.0
+			},
+			"pin_17": {
+				"x": 3096.0,
+				"y": 8352.0
+			},
+			"pin_18": {
+				"x": 3516.0,
+				"y": 8352.0
+			},
+			"pin_19": {
+				"x": 4296.0,
+				"y": 8376.0
+			},
+			"pin_20": {
+				"x": 1368.0,
+				"y": 6456.0
+			},
+			"pin_21": {
+				"x": 2136.0,
+				"y": 7512.0
+			},
+			"pin_22": {
+				"x": 2232.0,
+				"y": 8544.0
+			},
+			"pin_23": {
+				"x": 3516.0,
+				"y": 8736.0
+			},
+			"pin_24": {
+				"x": 3516.0,
+				"y": 8472.0
+			}
+		},
+		"routes": [
+			{
+				"from_node": "Compare_PickHigh",
+				"from_port": 0,
+				"to_node": "Switch_Value",
+				"to_port": 2,
+				"pins": [
+					"pin_1"
+				]
+			},
+			{
+				"from_node": "Compare_PickHigh",
+				"from_port": 0,
+				"to_node": "Switch_Gate",
+				"to_port": 2,
+				"pins": [
+					"pin_1",
+					"pin_2"
+				]
+			},
+			{
+				"from_node": "Steps_Progression",
+				"from_port": 0,
+				"to_node": "Math_Transpose",
+				"to_port": 1,
+				"pins": [
+					"pin_3",
+					"pin_4"
+				]
+			},
+			{
+				"from_node": "Logic_LeadGate",
+				"from_port": 0,
+				"to_node": "ADSR_Lead",
+				"to_port": 1,
+				"pins": [
+					"pin_5",
+					"pin_6"
+				]
+			},
+			{
+				"from_node": "Key_Main",
+				"from_port": 0,
+				"to_node": "Quantize_Lead",
+				"to_port": 2,
+				"pins": [
+					"pin_7",
+					"pin_8",
+					"pin_9",
+					"pin_10"
+				]
+			},
+			{
+				"from_node": "GateLength_Bell",
+				"from_port": 0,
+				"to_node": "ADSR_Bell",
+				"to_port": 1,
+				"pins": [
+					"pin_11"
+				]
+			},
+			{
+				"from_node": "Clock_Pulse",
+				"from_port": 0,
+				"to_node": "ShiftRegister_Memory",
+				"to_port": 0,
+				"pins": [
+					"pin_12",
+					"pin_13",
+					"pin_14"
+				]
+			},
+			{
+				"from_node": "Clock_Pulse",
+				"from_port": 0,
+				"to_node": "Chance_Bell",
+				"to_port": 0,
+				"pins": [
+					"pin_12",
+					"pin_13",
+					"pin_14"
+				]
+			},
+			{
+				"from_node": "Key_Main",
+				"from_port": 0,
+				"to_node": "Quantize_Bell",
+				"to_port": 2,
+				"pins": [
+					"pin_15"
+				]
+			},
+			{
+				"from_node": "Key_Main",
+				"from_port": 0,
+				"to_node": "Quantize_PadThird",
+				"to_port": 2,
+				"pins": [
+					"pin_7"
+				]
+			},
+			{
+				"from_node": "Key_Main",
+				"from_port": 0,
+				"to_node": "Quantize_PadFifth",
+				"to_port": 2,
+				"pins": [
+					"pin_7"
+				]
+			},
+			{
+				"from_node": "Key_Main",
+				"from_port": 0,
+				"to_node": "Quantize_PadSeventh",
+				"to_port": 2,
+				"pins": [
+					"pin_7",
+					"pin_16"
+				]
+			},
+			{
+				"from_node": "NoteOut_Arp",
+				"from_port": 0,
+				"to_node": "ADSR_ArpFilter",
+				"to_port": 1,
+				"pins": [
+					"pin_17",
+					"pin_18"
+				]
+			},
+			{
+				"from_node": "NoteOut_Arp",
+				"from_port": 0,
+				"to_node": "ADSR_Arp",
+				"to_port": 1,
+				"pins": [
+					"pin_17",
+					"pin_18",
+					"pin_19"
+				]
+			},
+			{
+				"from_node": "Key_Main",
+				"from_port": 0,
+				"to_node": "Quantize_Arp",
+				"to_port": 2,
+				"pins": [
+					"pin_20",
+					"pin_21"
+				]
+			},
+			{
+				"from_node": "GateLength_Arp",
+				"from_port": 0,
+				"to_node": "NoteOut_Arp",
+				"to_port": 0,
+				"pins": [
+					"pin_22"
+				]
+			},
+			{
+				"from_node": "Gain_Heart",
+				"from_port": 0,
+				"to_node": "Reverb_Cathedral",
+				"to_port": 0,
+				"pins": [
+					"pin_23",
+					"pin_24"
+				]
+			}
+		]
+	},
 	"nodes": {
 		"Clock_Pulse": {
 			"type": "NodeClock",
@@ -4278,7 +4549,7 @@
 				"run": 0
 			},
 			"position_x": 96.0,
-			"position_y": 432.0
+			"position_y": 480.0
 		},
 		"Counter_Phrase": {
 			"type": "NodeCounter",
@@ -4287,7 +4558,7 @@
 				"direction": 0
 			},
 			"position_x": 528.0,
-			"position_y": 432.0
+			"position_y": 480.0
 		},
 		"Chance_NewPhrase": {
 			"type": "NodeChance",
@@ -4297,7 +4568,7 @@
 				"seed": 71
 			},
 			"position_x": 960.0,
-			"position_y": 48.0
+			"position_y": 96.0
 		},
 		"SampleHold_PickLow": {
 			"type": "NodeSampleHold",
@@ -4307,7 +4578,7 @@
 				"seed": 73
 			},
 			"position_x": 1392.0,
-			"position_y": 48.0
+			"position_y": 96.0
 		},
 		"SampleHold_PickHigh": {
 			"type": "NodeSampleHold",
@@ -4317,7 +4588,7 @@
 				"seed": 79
 			},
 			"position_x": 1392.0,
-			"position_y": 432.0
+			"position_y": 480.0
 		},
 		"Compare_PickLow": {
 			"type": "NodeCompare",
@@ -4328,7 +4599,7 @@
 				"hysteresis": 0.0
 			},
 			"position_x": 1824.0,
-			"position_y": 48.0
+			"position_y": 96.0
 		},
 		"Compare_PickHigh": {
 			"type": "NodeCompare",
@@ -4339,7 +4610,7 @@
 				"hysteresis": 0.0
 			},
 			"position_x": 1824.0,
-			"position_y": 432.0
+			"position_y": 480.0
 		},
 		"Counter_Section": {
 			"type": "NodeCounter",
@@ -4348,7 +4619,7 @@
 				"direction": 0
 			},
 			"position_x": 960.0,
-			"position_y": 816.0
+			"position_y": 864.0
 		},
 		"Latch_Section": {
 			"type": "NodeLatch",
@@ -4356,7 +4627,7 @@
 				"mode": 0
 			},
 			"position_x": 1392.0,
-			"position_y": 816.0
+			"position_y": 864.0
 		},
 		"Math_LeadAlways": {
 			"type": "NodeMath",
@@ -4366,7 +4637,7 @@
 				"value": 0.0
 			},
 			"position_x": 1392.0,
-			"position_y": 1200.0
+			"position_y": 1104.0
 		},
 		"Logic_LeadOn": {
 			"type": "NodeLogic",
@@ -4374,7 +4645,7 @@
 				"operator": 1
 			},
 			"position_x": 1824.0,
-			"position_y": 1008.0
+			"position_y": 1056.0
 		},
 		"Steps_Rise": {
 			"type": "NodeSteps",
@@ -4558,7 +4829,7 @@
 				]
 			},
 			"position_x": 960.0,
-			"position_y": 2736.0
+			"position_y": 2592.0
 		},
 		"Switch_ValueLow": {
 			"type": "NodeSwitch",
@@ -4574,7 +4845,7 @@
 				"fade_ms": 0.0
 			},
 			"position_x": 2256.0,
-			"position_y": 1968.0
+			"position_y": 1824.0
 		},
 		"Switch_Value": {
 			"type": "NodeSwitch",
@@ -4598,7 +4869,7 @@
 				"fade_ms": 0.0
 			},
 			"position_x": 2256.0,
-			"position_y": 2736.0
+			"position_y": 2592.0
 		},
 		"Switch_Gate": {
 			"type": "NodeSwitch",
@@ -4786,7 +5057,7 @@
 				"gain": 0.0,
 				"mix": 1.0
 			},
-			"position_x": 5280.0,
+			"position_x": 5088.0,
 			"position_y": 1968.0
 		},
 		"ADSR_LeadFilter": {
@@ -4812,7 +5083,7 @@
 				"amplitude": 1.0,
 				"output_scale": 1.0
 			},
-			"position_x": 5712.0,
+			"position_x": 5520.0,
 			"position_y": 1968.0
 		},
 		"Gain_Lead": {
@@ -4820,7 +5091,7 @@
 			"params": {
 				"gain": 0.55
 			},
-			"position_x": 6144.0,
+			"position_x": 5952.0,
 			"position_y": 1968.0
 		},
 		"ShiftRegister_Memory": {
@@ -4831,7 +5102,7 @@
 				"seed": 83
 			},
 			"position_x": 3552.0,
-			"position_y": 3120.0
+			"position_y": 3024.0
 		},
 		"Chance_Bell": {
 			"type": "NodeChance",
@@ -4930,7 +5201,7 @@
 				"mix": 1.0
 			},
 			"position_x": 3552.0,
-			"position_y": 4848.0
+			"position_y": 4992.0
 		},
 		"Gain_Pad": {
 			"type": "NodeGain",
@@ -4938,7 +5209,7 @@
 				"gain": 0.14
 			},
 			"position_x": 3984.0,
-			"position_y": 4848.0
+			"position_y": 4992.0
 		},
 		"Quantize_PadRoot": {
 			"type": "NodeQuantize",
@@ -5569,7 +5840,7 @@
 				"feedback": 0.45,
 				"mix": 0.3
 			},
-			"position_x": 6144.0,
+			"position_x": 5088.0,
 			"position_y": 8112.0
 		},
 		"Delay_Lead": {
@@ -5579,7 +5850,7 @@
 				"feedback": 0.5,
 				"mix": 0.28
 			},
-			"position_x": 6576.0,
+			"position_x": 6192.0,
 			"position_y": 2544.0
 		},
 		"Chorus_Wide": {
@@ -5591,7 +5862,7 @@
 				"mix": 0.35,
 				"feedback": 0.0
 			},
-			"position_x": 6144.0,
+			"position_x": 4224.0,
 			"position_y": 5424.0
 		},
 		"Reverb_Cathedral": {
@@ -5605,7 +5876,7 @@
 				"motion": 0.35,
 				"mix": 0.32
 			},
-			"position_x": 7008.0,
+			"position_x": 6576.0,
 			"position_y": 4656.0
 		},
 		"PitchShifter_Shimmer": {
@@ -5618,7 +5889,7 @@
 				"formant": 0.0,
 				"mix": 0.05
 			},
-			"position_x": 7440.0,
+			"position_x": 6912.0,
 			"position_y": 4656.0
 		},
 		"Stereo_Wide": {
@@ -5628,7 +5899,7 @@
 				"side_gain": 2.0,
 				"pan": 0.0
 			},
-			"position_x": 7872.0,
+			"position_x": 7248.0,
 			"position_y": 4656.0
 		},
 		"Output_Main": {
@@ -5636,7 +5907,7 @@
 			"params": {
 				"volume": 0.8
 			},
-			"position_x": 8304.0,
+			"position_x": 7536.0,
 			"position_y": 4656.0
 		}
 	},

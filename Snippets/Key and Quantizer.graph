@@ -48,7 +48,7 @@
 		"NoteToHz_Value": {
 			"type": "NodeNoteToHz",
 			"params": {},
-			"position_x": 960.0,
+			"position_x": 912.0,
 			"position_y": 48.0
 		}
 	},

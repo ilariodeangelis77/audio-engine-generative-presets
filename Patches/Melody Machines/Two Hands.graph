@@ -382,6 +382,43 @@
 		"made_with": "Audio Engine (graph format 1)",
 		"license": "CC-BY-4.0"
 	},
+	"cable_pins": {
+		"pins": {
+			"pin_1": {
+				"x": 984.0,
+				"y": 408.0
+			},
+			"pin_2": {
+				"x": 3432.0,
+				"y": 408.0
+			},
+			"pin_3": {
+				"x": 2652.0,
+				"y": 1920.0
+			}
+		},
+		"routes": [
+			{
+				"from_node": "Euclid_Bass",
+				"from_port": 0,
+				"to_node": "ADSR_Bass",
+				"to_port": 1,
+				"pins": [
+					"pin_1",
+					"pin_2"
+				]
+			},
+			{
+				"from_node": "GateLength_Melody",
+				"from_port": 0,
+				"to_node": "ADSR_Melody",
+				"to_port": 1,
+				"pins": [
+					"pin_3"
+				]
+			}
+		]
+	},
 	"nodes": {
 		"Clock_Main": {
 			"type": "NodeClock",
@@ -393,7 +430,7 @@
 				"gate": 0.5,
 				"run": 0
 			},
-			"position_x": 96.0,
+			"position_x": 144.0,
 			"position_y": 1200.0
 		},
 		"Key_Shared": {
@@ -403,7 +440,7 @@
 				"scale": 2,
 				"octave": 3
 			},
-			"position_x": 528.0,
+			"position_x": 576.0,
 			"position_y": 1200.0
 		},
 		"Euclid_Bass": {
@@ -413,7 +450,7 @@
 				"steps": 16,
 				"rotate": 0
 			},
-			"position_x": 528.0,
+			"position_x": 576.0,
 			"position_y": 432.0
 		},
 		"Steps_Bass": {
@@ -459,7 +496,7 @@
 					1.0
 				]
 			},
-			"position_x": 960.0,
+			"position_x": 1008.0,
 			"position_y": 432.0
 		},
 		"Quantize_Bass": {
@@ -472,13 +509,13 @@
 				"root": 0,
 				"scale": 3
 			},
-			"position_x": 1392.0,
+			"position_x": 1440.0,
 			"position_y": 432.0
 		},
 		"NoteToHz_Bass": {
 			"type": "NodeNoteToHz",
 			"params": {},
-			"position_x": 1824.0,
+			"position_x": 1872.0,
 			"position_y": 432.0
 		},
 		"Oscillator_Bass": {
@@ -545,7 +582,7 @@
 				"amplitude": 1.0,
 				"output_scale": 1.0
 			},
-			"position_x": 3552.0,
+			"position_x": 3504.0,
 			"position_y": 432.0
 		},
 		"Chance_Melody": {
@@ -555,8 +592,8 @@
 				"mode": 0,
 				"seed": 21
 			},
-			"position_x": 528.0,
-			"position_y": 1968.0
+			"position_x": 576.0,
+			"position_y": 1680.0
 		},
 		"SampleHold_Melody": {
 			"type": "NodeSampleHold",
@@ -565,8 +602,8 @@
 				"polarity": 0,
 				"seed": 37
 			},
-			"position_x": 960.0,
-			"position_y": 1968.0
+			"position_x": 1008.0,
+			"position_y": 1680.0
 		},
 		"Quantize_Melody": {
 			"type": "NodeQuantize",
@@ -578,14 +615,14 @@
 				"root": 0,
 				"scale": 3
 			},
-			"position_x": 1392.0,
-			"position_y": 1968.0
+			"position_x": 1440.0,
+			"position_y": 1680.0
 		},
 		"NoteToHz_Melody": {
 			"type": "NodeNoteToHz",
 			"params": {},
-			"position_x": 1824.0,
-			"position_y": 1968.0
+			"position_x": 1872.0,
+			"position_y": 1680.0
 		},
 		"Oscillator_Melody": {
 			"type": "NodeOscillator",
@@ -597,7 +634,7 @@
 				"retrig": false
 			},
 			"position_x": 2256.0,
-			"position_y": 1968.0
+			"position_y": 1680.0
 		},
 		"GateLength_Melody": {
 			"type": "NodeGateLength",
@@ -605,8 +642,8 @@
 				"length_ms": 140.0,
 				"retrigger": 0
 			},
-			"position_x": 960.0,
-			"position_y": 2352.0
+			"position_x": 1008.0,
+			"position_y": 2064.0
 		},
 		"ADSR_Melody": {
 			"type": "NodeADSR",
@@ -619,7 +656,7 @@
 				"output_scale": 1.0
 			},
 			"position_x": 2688.0,
-			"position_y": 1968.0
+			"position_y": 1680.0
 		},
 		"Gain_Melody": {
 			"type": "NodeGain",
@@ -627,7 +664,7 @@
 				"gain": 0.28
 			},
 			"position_x": 3120.0,
-			"position_y": 1968.0
+			"position_y": 1680.0
 		},
 		"Delay_Echo": {
 			"type": "NodeDelay",
@@ -636,8 +673,8 @@
 				"feedback": 0.4,
 				"mix": 0.3
 			},
-			"position_x": 3552.0,
-			"position_y": 1968.0
+			"position_x": 3360.0,
+			"position_y": 1680.0
 		},
 		"Reverb_Room": {
 			"type": "NodeReverb",
@@ -650,7 +687,7 @@
 				"motion": 0.2,
 				"mix": 0.18
 			},
-			"position_x": 3984.0,
+			"position_x": 3936.0,
 			"position_y": 1200.0
 		},
 		"Output_Main": {
@@ -658,7 +695,7 @@
 			"params": {
 				"volume": 0.8
 			},
-			"position_x": 4416.0,
+			"position_x": 4272.0,
 			"position_y": 1200.0
 		}
 	},

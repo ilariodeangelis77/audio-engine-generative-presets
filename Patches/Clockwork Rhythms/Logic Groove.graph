@@ -22,6 +22,48 @@
 		"made_with": "Audio Engine (graph format 1)",
 		"license": "CC-BY-4.0"
 	},
+	"cable_pins": {
+		"pins": {
+			"pin_1": {
+				"x": 1368.0,
+				"y": 1656.0
+			},
+			"pin_2": {
+				"x": 1788.0,
+				"y": 1656.0
+			},
+			"pin_3": {
+				"x": 1368.0,
+				"y": 2712.0
+			},
+			"pin_4": {
+				"x": 1704.0,
+				"y": 2712.0
+			}
+		},
+		"routes": [
+			{
+				"from_node": "GateLength_Kick",
+				"from_port": 0,
+				"to_node": "ADSR_Kick",
+				"to_port": 1,
+				"pins": [
+					"pin_1",
+					"pin_2"
+				]
+			},
+			{
+				"from_node": "GateLength_Wash",
+				"from_port": 0,
+				"to_node": "ADSR_Wash",
+				"to_port": 1,
+				"pins": [
+					"pin_3",
+					"pin_4"
+				]
+			}
+		]
+	},
 	"nodes": {
 		"Clock_Main": {
 			"type": "NodeClock",
@@ -80,7 +122,7 @@
 				"rotate": 0
 			},
 			"position_x": 528.0,
-			"position_y": 1968.0
+			"position_y": 1680.0
 		},
 		"GateLength_Kick": {
 			"type": "NodeGateLength",
@@ -89,7 +131,7 @@
 				"retrigger": 0
 			},
 			"position_x": 960.0,
-			"position_y": 1968.0
+			"position_y": 1680.0
 		},
 		"Oscillator_Kick": {
 			"type": "NodeOscillator",
@@ -101,7 +143,7 @@
 				"retrig": false
 			},
 			"position_x": 1392.0,
-			"position_y": 1968.0
+			"position_y": 1680.0
 		},
 		"ADSR_KickPitch": {
 			"type": "NodeADSR",
@@ -114,7 +156,7 @@
 				"output_scale": 1.0
 			},
 			"position_x": 1392.0,
-			"position_y": 2352.0
+			"position_y": 2064.0
 		},
 		"ADSR_Kick": {
 			"type": "NodeADSR",
@@ -127,7 +169,7 @@
 				"output_scale": 1.0
 			},
 			"position_x": 1824.0,
-			"position_y": 1968.0
+			"position_y": 1680.0
 		},
 		"Gain_Kick": {
 			"type": "NodeGain",
@@ -135,7 +177,7 @@
 				"gain": 0.7
 			},
 			"position_x": 2256.0,
-			"position_y": 1968.0
+			"position_y": 1680.0
 		},
 		"GateLength_Hat": {
 			"type": "NodeGateLength",
@@ -248,15 +290,15 @@
 				"retrigger": 0
 			},
 			"position_x": 528.0,
-			"position_y": 2736.0
+			"position_y": 2448.0
 		},
 		"Noise_Wash": {
 			"type": "NodeNoise",
 			"params": {
 				"color": 0.4
 			},
-			"position_x": 960.0,
-			"position_y": 2736.0
+			"position_x": 1104.0,
+			"position_y": 2448.0
 		},
 		"Filter_Wash": {
 			"type": "NodeFilter",
@@ -270,7 +312,7 @@
 				"mix": 1.0
 			},
 			"position_x": 1392.0,
-			"position_y": 2736.0
+			"position_y": 2448.0
 		},
 		"ADSR_Wash": {
 			"type": "NodeADSR",
@@ -283,7 +325,7 @@
 				"output_scale": 1.0
 			},
 			"position_x": 1824.0,
-			"position_y": 2736.0
+			"position_y": 2448.0
 		},
 		"Gain_Wash": {
 			"type": "NodeGain",
@@ -291,7 +333,7 @@
 				"gain": 0.12
 			},
 			"position_x": 2256.0,
-			"position_y": 2736.0
+			"position_y": 2448.0
 		},
 		"Reverb_Plate": {
 			"type": "NodeReverb",
@@ -304,7 +346,7 @@
 				"motion": 0.2,
 				"mix": 0.15
 			},
-			"position_x": 3120.0,
+			"position_x": 2928.0,
 			"position_y": 1200.0
 		},
 		"Output_Main": {
@@ -312,7 +354,7 @@
 			"params": {
 				"volume": 0.8
 			},
-			"position_x": 3552.0,
+			"position_x": 3264.0,
 			"position_y": 1200.0
 		}
 	},

@@ -264,7 +264,7 @@
 				"gate": 0.5,
 				"run": 0
 			},
-			"position_x": 96.0,
+			"position_x": 144.0,
 			"position_y": 816.0
 		},
 		"Chance_Drop": {
@@ -317,7 +317,7 @@
 				"seed": 47
 			},
 			"position_x": 960.0,
-			"position_y": 1584.0
+			"position_y": 1536.0
 		},
 		"Math_Velocity": {
 			"type": "NodeMath",
@@ -327,7 +327,7 @@
 				"value": 0.4
 			},
 			"position_x": 1392.0,
-			"position_y": 1584.0
+			"position_y": 1536.0
 		},
 		"NoteOut_Glass": {
 			"type": "NodeNoteOut",
@@ -388,7 +388,7 @@
 				"amplitude": 1.0,
 				"output_scale": 1.0
 			},
-			"position_x": 3120.0,
+			"position_x": 2880.0,
 			"position_y": 816.0
 		},
 		"Chorus_Shimmer": {
@@ -400,7 +400,7 @@
 				"mix": 0.25,
 				"feedback": 0.0
 			},
-			"position_x": 3552.0,
+			"position_x": 3360.0,
 			"position_y": 816.0
 		},
 		"Delay_Echo": {
@@ -410,7 +410,7 @@
 				"feedback": 0.45,
 				"mix": 0.3
 			},
-			"position_x": 3984.0,
+			"position_x": 3744.0,
 			"position_y": 816.0
 		},
 		"Reverb_Hall": {
@@ -424,7 +424,7 @@
 				"motion": 0.2,
 				"mix": 0.4
 			},
-			"position_x": 4416.0,
+			"position_x": 4032.0,
 			"position_y": 816.0
 		},
 		"Output_Main": {
@@ -432,7 +432,7 @@
 			"params": {
 				"volume": 0.8
 			},
-			"position_x": 4848.0,
+			"position_x": 4368.0,
 			"position_y": 816.0
 		}
 	},

@@ -23,6 +23,69 @@
 		"made_with": "Audio Engine (graph format 1)",
 		"license": "CC-BY-4.0"
 	},
+	"cable_pins": {
+		"pins": {
+			"pin_1": {
+				"x": 1368.0,
+				"y": 72.0
+			},
+			"pin_2": {
+				"x": 1788.0,
+				"y": 72.0
+			},
+			"pin_3": {
+				"x": 1788.0,
+				"y": 864.0
+			},
+			"pin_4": {
+				"x": 1788.0,
+				"y": 1632.0
+			},
+			"pin_5": {
+				"x": 1788.0,
+				"y": 2352.0
+			}
+		},
+		"routes": [
+			{
+				"from_node": "GateLength_Three",
+				"from_port": 0,
+				"to_node": "ADSR_Three",
+				"to_port": 1,
+				"pins": [
+					"pin_1",
+					"pin_2"
+				]
+			},
+			{
+				"from_node": "GateLength_Four",
+				"from_port": 0,
+				"to_node": "ADSR_Four",
+				"to_port": 1,
+				"pins": [
+					"pin_3"
+				]
+			},
+			{
+				"from_node": "GateLength_Five",
+				"from_port": 0,
+				"to_node": "ADSR_Five",
+				"to_port": 1,
+				"pins": [
+					"pin_4"
+				]
+			},
+			{
+				"from_node": "GateLength_Seven",
+				"from_port": 0,
+				"to_node": "ADSR_Seven",
+				"to_port": 1,
+				"pins": [
+					"pin_5"
+				]
+			}
+		]
+	},
 	"nodes": {
 		"Clock_Main": {
 			"type": "NodeClock",
@@ -34,7 +97,7 @@
 				"gate": 0.5,
 				"run": 0
 			},
-			"position_x": 96.0,
+			"position_x": 240.0,
 			"position_y": 1200.0
 		},
 		"Delay_Echo": {
@@ -44,7 +107,7 @@
 				"feedback": 0.4,
 				"mix": 0.3
 			},
-			"position_x": 3120.0,
+			"position_x": 2736.0,
 			"position_y": 1200.0
 		},
 		"Reverb_Hall": {
@@ -58,7 +121,7 @@
 				"motion": 0.2,
 				"mix": 0.3
 			},
-			"position_x": 3552.0,
+			"position_x": 3024.0,
 			"position_y": 1200.0
 		},
 		"Output_Main": {
@@ -66,7 +129,7 @@
 			"params": {
 				"volume": 0.8
 			},
-			"position_x": 3984.0,
+			"position_x": 3360.0,
 			"position_y": 1200.0
 		},
 		"Counter_Three": {
@@ -75,8 +138,8 @@
 				"length": 3,
 				"direction": 0
 			},
-			"position_x": 528.0,
-			"position_y": 48.0
+			"position_x": 672.0,
+			"position_y": 96.0
 		},
 		"GateLength_Three": {
 			"type": "NodeGateLength",
@@ -84,8 +147,8 @@
 				"length_ms": 20.0,
 				"retrigger": 0
 			},
-			"position_x": 960.0,
-			"position_y": 48.0
+			"position_x": 1056.0,
+			"position_y": 96.0
 		},
 		"Oscillator_Three": {
 			"type": "NodeOscillator",
@@ -97,7 +160,7 @@
 				"retrig": false
 			},
 			"position_x": 1392.0,
-			"position_y": 48.0
+			"position_y": 96.0
 		},
 		"Oscillator_ThreePartial": {
 			"type": "NodeOscillator",
@@ -109,7 +172,7 @@
 				"retrig": false
 			},
 			"position_x": 1392.0,
-			"position_y": 432.0
+			"position_y": 480.0
 		},
 		"Gain_ThreePartial": {
 			"type": "NodeGain",
@@ -117,7 +180,7 @@
 				"gain": 0.3
 			},
 			"position_x": 1824.0,
-			"position_y": 432.0
+			"position_y": 480.0
 		},
 		"ADSR_Three": {
 			"type": "NodeADSR",
@@ -129,16 +192,16 @@
 				"amplitude": 1.0,
 				"output_scale": 1.0
 			},
-			"position_x": 2256.0,
-			"position_y": 48.0
+			"position_x": 2064.0,
+			"position_y": 96.0
 		},
 		"Gain_Three": {
 			"type": "NodeGain",
 			"params": {
 				"gain": 0.22
 			},
-			"position_x": 2688.0,
-			"position_y": 48.0
+			"position_x": 2496.0,
+			"position_y": 96.0
 		},
 		"Counter_Four": {
 			"type": "NodeCounter",
@@ -146,7 +209,7 @@
 				"length": 4,
 				"direction": 0
 			},
-			"position_x": 528.0,
+			"position_x": 672.0,
 			"position_y": 816.0
 		},
 		"GateLength_Four": {
@@ -155,7 +218,7 @@
 				"length_ms": 20.0,
 				"retrigger": 0
 			},
-			"position_x": 960.0,
+			"position_x": 1056.0,
 			"position_y": 816.0
 		},
 		"Oscillator_Four": {
@@ -168,7 +231,7 @@
 				"retrig": false
 			},
 			"position_x": 1392.0,
-			"position_y": 816.0
+			"position_y": 864.0
 		},
 		"Oscillator_FourPartial": {
 			"type": "NodeOscillator",
@@ -180,7 +243,7 @@
 				"retrig": false
 			},
 			"position_x": 1392.0,
-			"position_y": 1200.0
+			"position_y": 1248.0
 		},
 		"Gain_FourPartial": {
 			"type": "NodeGain",
@@ -200,7 +263,7 @@
 				"amplitude": 1.0,
 				"output_scale": 1.0
 			},
-			"position_x": 2256.0,
+			"position_x": 2064.0,
 			"position_y": 816.0
 		},
 		"Gain_Four": {
@@ -208,7 +271,7 @@
 			"params": {
 				"gain": 0.22
 			},
-			"position_x": 2688.0,
+			"position_x": 2496.0,
 			"position_y": 816.0
 		},
 		"Counter_Five": {
@@ -217,7 +280,7 @@
 				"length": 5,
 				"direction": 0
 			},
-			"position_x": 528.0,
+			"position_x": 672.0,
 			"position_y": 1584.0
 		},
 		"GateLength_Five": {
@@ -226,7 +289,7 @@
 				"length_ms": 20.0,
 				"retrigger": 0
 			},
-			"position_x": 960.0,
+			"position_x": 1056.0,
 			"position_y": 1584.0
 		},
 		"Oscillator_Five": {
@@ -239,7 +302,7 @@
 				"retrig": false
 			},
 			"position_x": 1392.0,
-			"position_y": 1584.0
+			"position_y": 1632.0
 		},
 		"Oscillator_FivePartial": {
 			"type": "NodeOscillator",
@@ -251,7 +314,7 @@
 				"retrig": false
 			},
 			"position_x": 1392.0,
-			"position_y": 1968.0
+			"position_y": 2016.0
 		},
 		"Gain_FivePartial": {
 			"type": "NodeGain",
@@ -271,7 +334,7 @@
 				"amplitude": 1.0,
 				"output_scale": 1.0
 			},
-			"position_x": 2256.0,
+			"position_x": 2064.0,
 			"position_y": 1584.0
 		},
 		"Gain_Five": {
@@ -279,7 +342,7 @@
 			"params": {
 				"gain": 0.22
 			},
-			"position_x": 2688.0,
+			"position_x": 2496.0,
 			"position_y": 1584.0
 		},
 		"Counter_Seven": {
@@ -288,8 +351,8 @@
 				"length": 7,
 				"direction": 0
 			},
-			"position_x": 528.0,
-			"position_y": 2352.0
+			"position_x": 672.0,
+			"position_y": 2304.0
 		},
 		"GateLength_Seven": {
 			"type": "NodeGateLength",
@@ -297,8 +360,8 @@
 				"length_ms": 20.0,
 				"retrigger": 0
 			},
-			"position_x": 960.0,
-			"position_y": 2352.0
+			"position_x": 1056.0,
+			"position_y": 2304.0
 		},
 		"Oscillator_Seven": {
 			"type": "NodeOscillator",
@@ -330,7 +393,7 @@
 				"gain": 0.3
 			},
 			"position_x": 1824.0,
-			"position_y": 2736.0
+			"position_y": 2688.0
 		},
 		"ADSR_Seven": {
 			"type": "NodeADSR",
@@ -342,16 +405,16 @@
 				"amplitude": 1.0,
 				"output_scale": 1.0
 			},
-			"position_x": 2256.0,
-			"position_y": 2352.0
+			"position_x": 2064.0,
+			"position_y": 2304.0
 		},
 		"Gain_Seven": {
 			"type": "NodeGain",
 			"params": {
 				"gain": 0.28
 			},
-			"position_x": 2688.0,
-			"position_y": 2352.0
+			"position_x": 2496.0,
+			"position_y": 2304.0
 		}
 	},
 	"connections": [

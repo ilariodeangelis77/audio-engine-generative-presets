@@ -645,6 +645,30 @@
 		"made_with": "Audio Engine (graph format 1)",
 		"license": "CC-BY-4.0"
 	},
+	"cable_pins": {
+		"pins": {
+			"pin_1": {
+				"x": 3960.0,
+				"y": 1464.0
+			},
+			"pin_2": {
+				"x": 3960.0,
+				"y": 1176.0
+			}
+		},
+		"routes": [
+			{
+				"from_node": "Gain_Thunder",
+				"from_port": 0,
+				"to_node": "Reverb_Sky",
+				"to_port": 0,
+				"pins": [
+					"pin_1",
+					"pin_2"
+				]
+			}
+		]
+	},
 	"nodes": {
 		"Clock_Weather": {
 			"type": "NodeClock",
@@ -656,7 +680,7 @@
 				"gate": 0.5,
 				"run": 0
 			},
-			"position_x": 96.0,
+			"position_x": 288.0,
 			"position_y": 432.0
 		},
 		"SampleHold_Gust": {
@@ -666,7 +690,7 @@
 				"polarity": 0,
 				"seed": 3
 			},
-			"position_x": 528.0,
+			"position_x": 672.0,
 			"position_y": 432.0
 		},
 		"Slew_Gust": {
@@ -676,7 +700,7 @@
 				"fall_ms": 2500.0,
 				"shape": 1
 			},
-			"position_x": 960.0,
+			"position_x": 1056.0,
 			"position_y": 432.0
 		},
 		"Noise_Wind": {
@@ -684,7 +708,7 @@
 			"params": {
 				"color": -0.2
 			},
-			"position_x": 1392.0,
+			"position_x": 1440.0,
 			"position_y": 48.0
 		},
 		"Filter_Wind": {
@@ -698,7 +722,7 @@
 				"gain": 0.0,
 				"mix": 1.0
 			},
-			"position_x": 1824.0,
+			"position_x": 1776.0,
 			"position_y": 48.0
 		},
 		"Gain_Wind": {
@@ -706,7 +730,7 @@
 			"params": {
 				"gain": 0.2
 			},
-			"position_x": 2256.0,
+			"position_x": 2160.0,
 			"position_y": 48.0
 		},
 		"Compare_Rain": {
@@ -717,7 +741,7 @@
 				"window": 0.05,
 				"hysteresis": 0.05
 			},
-			"position_x": 1392.0,
+			"position_x": 1440.0,
 			"position_y": 816.0
 		},
 		"Clock_Rain": {
@@ -730,7 +754,7 @@
 				"gate": 0.5,
 				"run": 0
 			},
-			"position_x": 1392.0,
+			"position_x": 1440.0,
 			"position_y": 1200.0
 		},
 		"Logic_Raining": {
@@ -738,7 +762,7 @@
 			"params": {
 				"operator": 0
 			},
-			"position_x": 1824.0,
+			"position_x": 1872.0,
 			"position_y": 1200.0
 		},
 		"Chance_Rain": {
@@ -811,7 +835,7 @@
 				"window": 0.05,
 				"hysteresis": 0.05
 			},
-			"position_x": 1392.0,
+			"position_x": 1440.0,
 			"position_y": 1968.0
 		},
 		"GateLength_Thunder": {
@@ -820,7 +844,7 @@
 				"length_ms": 60.0,
 				"retrigger": 0
 			},
-			"position_x": 1824.0,
+			"position_x": 1872.0,
 			"position_y": 1968.0
 		},
 		"Noise_Thunder": {
@@ -828,7 +852,7 @@
 			"params": {
 				"color": -0.8
 			},
-			"position_x": 1824.0,
+			"position_x": 1872.0,
 			"position_y": 2352.0
 		},
 		"Filter_Thunder": {
@@ -877,7 +901,7 @@
 				"motion": 0.2,
 				"mix": 0.3
 			},
-			"position_x": 4416.0,
+			"position_x": 4224.0,
 			"position_y": 816.0
 		},
 		"Output_Main": {
@@ -885,7 +909,7 @@
 			"params": {
 				"volume": 0.8
 			},
-			"position_x": 4848.0,
+			"position_x": 4560.0,
 			"position_y": 816.0
 		}
 	},
